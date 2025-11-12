@@ -1,0 +1,1782 @@
+﻿発表ＩＤ,インデックス,セッション番号,発表番号,タイトル,著者,所属
+s10-1,698,s10,1,Design with AI assistance,Pablo Montoya Diego,Applus IDIADA
+s10-2,707,s10,2,Challenges and Innovations in Sustainable Urban Vehicle Design.,EMILIA Romero Tienda,A43581610
+s10-2,707,s10,2,Challenges and Innovations in Sustainable Urban Vehicle Design.,Ines Munoz,A43581610
+s10-3,716,s10,3,ロボットアームと差動ステアにおけるデザインと機能の融合,太田　開人,東京農工大学
+s10-4,725,s10,4,インフュージョン成形の特性を活かした意匠再現性,堂端　厚志,ファブリケーター
+s10-4,725,s10,4,インフュージョン成形の特性を活かした意匠再現性,与那覇　幹男,ファブリケーター
+s10-5,734,s10,5,生成AIが変えるデザインプロセスと知的財産権の対応,横井　康秀,Final Aim
+s10-5,734,s10,5,生成AIが変えるデザインプロセスと知的財産権の対応,朝倉　雅文,Final Aim
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,加藤　洋史,カワサキモータース
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,丸井　勇介,本田技研工業
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,丸橋　健人,カワサキモータース
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,市　聡顕,カワサキモータース
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,松本　優作,カワサキモータース
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,中尾　祥典,カワサキモータース
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,藤木　俊孝,ヤマハ発動機
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,二宮　至成,スズキ
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,有馬　一樹,カワサキモータース
+s1-1,33,s1,1,過給直噴水素エンジンの燃焼可視化,和泉　恭平,カワサキモータース
+s11-1,774,s11,1,Assessing automotive cybersecurity vulnerabilities with generative adversarial networks,Miguel Martinez,IDIADA Automotive Technology SA
+s11-2,783,s11,2,Securitization of an automotive FOTA process in compliance with UNECE R155 &amp; R156,Sergi Arjona,Applus+ IDIADA
+s11-3,792,s11,3,WPA3 technology in Automotive: Enhancing security for connected vehicles.,Ismael Vera,Applus+ IDIADA
+s11-4,801,s11,4,End-to-End Secure Automotive IoT Applications,Dennis Kengo Oka,TBD
+s1-2,42,s1,2,筒内直噴水素エンジンと吸気ポート噴射水素エンジンの排気NOx等の比較,香川　祐太,スズキ
+s1-2,42,s1,2,筒内直噴水素エンジンと吸気ポート噴射水素エンジンの排気NOx等の比較,山杢　敦,ヤマハ発動機
+s1-2,42,s1,2,筒内直噴水素エンジンと吸気ポート噴射水素エンジンの排気NOx等の比較,松下　耕一郎,本田技研工業
+s1-2,42,s1,2,筒内直噴水素エンジンと吸気ポート噴射水素エンジンの排気NOx等の比較,神尾　朋彦,ヤマハ発動機
+s1-2,42,s1,2,筒内直噴水素エンジンと吸気ポート噴射水素エンジンの排気NOx等の比較,平本　成実,ヤマハ発動機
+s1-2,42,s1,2,筒内直噴水素エンジンと吸気ポート噴射水素エンジンの排気NOx等の比較,和泉　恭平,カワサキモータース
+s12-1,841,s12,1,Firmware Security Module,Claude-Pascal Stoeber-Schmidt,IAV
+s12-1,841,s12,1,Firmware Security Module,Jonas Rummel,IAV Japan Co. Ltd.
+s12-1,841,s12,1,Firmware Security Module,Marco Siebert,IAV
+s12-1,841,s12,1,Firmware Security Module,Philipp Jungklass,IAV
+s12-1,841,s12,1,Firmware Security Module,Taigan Lee,IAV Japan Co. Ltd.
+s12-2,850,s12,2,Secure agile software development in the automotive industry,Carsten Elvers,IAV
+s12-2,850,s12,2,Secure agile software development in the automotive industry,Claude-Pascal Stoeber-Schmidt,IAV
+s12-2,850,s12,2,Secure agile software development in the automotive industry,Jonas Rummel,IAV Japan Co. Ltd.
+s12-2,850,s12,2,Secure agile software development in the automotive industry,Philipp Jungklass,IAV
+s12-2,850,s12,2,Secure agile software development in the automotive industry,Taigan Lee,IAV Japan Co. Ltd.
+s12-3,859,s12,3,Penetration testing of automotive systems,Claude-Pascal Stoeber-Schmidt,IAV
+s12-3,859,s12,3,Penetration testing of automotive systems,Jonas Rummel,IAV Japan Co. Ltd.
+s12-3,859,s12,3,Penetration testing of automotive systems,Marco Siebert,IAV
+s12-3,859,s12,3,Penetration testing of automotive systems,Philipp Jungklass,IAV
+s12-3,859,s12,3,Penetration testing of automotive systems,Taigan Lee,IAV Japan Co. Ltd.
+s1-3,51,s1,3,水素噴流モデルによる筒内水素混合気形成の水素燃焼への影響調査,久野　篤志,川崎重工業
+s1-3,51,s1,3,水素噴流モデルによる筒内水素混合気形成の水素燃焼への影響調査,桜井　洋太,川崎重工業
+s1-3,51,s1,3,水素噴流モデルによる筒内水素混合気形成の水素燃焼への影響調査,市　聡顕,カワサキモータース
+s1-3,51,s1,3,水素噴流モデルによる筒内水素混合気形成の水素燃焼への影響調査,齋藤　将仁,川崎重工業
+s13-1,899,s13,1,部材一体化を実現するホットスタンプブロー成形工法の開発,吉田　博司,日本製鉄
+s13-1,899,s13,1,部材一体化を実現するホットスタンプブロー成形工法の開発,久保　雅寛,日本製鉄
+s13-1,899,s13,1,部材一体化を実現するホットスタンプブロー成形工法の開発,西嶋　学,株式会社　今西製作所
+s13-1,899,s13,1,部材一体化を実現するホットスタンプブロー成形工法の開発,白神　聡,日本製鉄
+s13-1,899,s13,1,部材一体化を実現するホットスタンプブロー成形工法の開発,板垣　昂,住友重機械工業
+s13-2,908,s13,2,ホットスタンプによる大規模部品一体化技術開発,吉田　博司,日本製鉄
+s13-2,908,s13,2,ホットスタンプによる大規模部品一体化技術開発,久保　雅寛,日本製鉄
+s13-2,908,s13,2,ホットスタンプによる大規模部品一体化技術開発,銭谷　佑,日本製鉄
+s13-2,908,s13,2,ホットスタンプによる大規模部品一体化技術開発,大野　敦史,日本製鉄
+s13-2,908,s13,2,ホットスタンプによる大規模部品一体化技術開発,池上　健太,日本製鉄
+s13-2,908,s13,2,ホットスタンプによる大規模部品一体化技術開発,米林　亮,日本製鉄
+s13-3,917,s13,3,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その1）<br>-CDC新スポット溶接技術-,斉藤　仁,本田技研工業
+s13-3,917,s13,3,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その1）<br>-CDC新スポット溶接技術-,池田　倫正,大阪大学
+s13-3,917,s13,3,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その1）<br>-CDC新スポット溶接技術-,渡邉　信也,本田技研工業
+s13-3,917,s13,3,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その1）<br>-CDC新スポット溶接技術-,豊田　紘樹,大阪大学
+s13-3,917,s13,3,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その1）<br>-CDC新スポット溶接技術-,譚　錫昊,本田技研工業
+s13-4,926,s13,4,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その2）<br>-CDC新スポット溶接技術-,斎藤　仁,本田技研工業
+s13-4,926,s13,4,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その2）<br>-CDC新スポット溶接技術-,池田　倫正,大阪大学
+s13-4,926,s13,4,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その2）<br>-CDC新スポット溶接技術-,渡邉　信也,本田技研工業
+s13-4,926,s13,4,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その2）<br>-CDC新スポット溶接技術-,豊田　紘樹,大阪大学
+s13-4,926,s13,4,パルス電流の波形制御と休止時間自動制御による高板厚比三枚重ねスポット溶接技術の開発（その2）<br>-CDC新スポット溶接技術-,譚　錫昊,本田技研工業
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,Kishal Saxena,ヤマハ発動機
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,顧　浩銘,東京大学
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,市　聡顕,カワサキモータース
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,松下　耕一朗,本田技研工業
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,上沼　大介,東京大学
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,中谷　辰爾,東京大学
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,津江　光洋,東京大学
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,二宮　至成,スズキ
+s1-4,60,s1,4,急速圧縮機を用いた水素空気予混合火炎における燃焼過程の近赤外二色法温度計測と数値解析,任　方思,東京大学
+s14-1,966,s14,1,内装インパネへのスエード材貼り込み技術構築<br>-Development of Suede Material Application Technology for Interior Instrument Panels.-,今井　健斗,本田技研工業
+s14-1,966,s14,1,内装インパネへのスエード材貼り込み技術構築<br>-Development of Suede Material Application Technology for Interior Instrument Panels.-,新野　雄史,本田技研工業
+s14-2,975,s14,2,高絶縁・高耐熱を両立したジアリルフタレート樹脂成形材料の開発,井上　智晴,住友ベークライト
+s14-2,975,s14,2,高絶縁・高耐熱を両立したジアリルフタレート樹脂成形材料の開発,井川　亮一,住友ベークライト
+s14-3,984,s14,3,水系塗料を用いた樹脂グレージング用ハードコート材の開発,岩井　和史,株式会社レニアス
+s14-3,984,s14,3,水系塗料を用いた樹脂グレージング用ハードコート材の開発,高野橋　寛朗,旭化成
+s14-3,984,s14,3,水系塗料を用いた樹脂グレージング用ハードコート材の開発,丹羽　三冬,旭化成
+s14-3,984,s14,3,水系塗料を用いた樹脂グレージング用ハードコート材の開発,渡橋　汰介,株式会社レニアス
+s14-3,984,s14,3,水系塗料を用いた樹脂グレージング用ハードコート材の開発,白石　健太郎,旭化成
+s14-4,993,s14,4,画像解析を用いた工程解析システムの開発（第1報）<br>-物流工程効率に対する自動解析システムの実用性検証-,Gianpiero Francesca,トヨタ モーター ヨーロッパ
+s14-4,993,s14,4,画像解析を用いた工程解析システムの開発（第1報）<br>-物流工程効率に対する自動解析システムの実用性検証-,Sven Meier,トヨタ モーター ヨーロッパ
+s14-4,993,s14,4,画像解析を用いた工程解析システムの開発（第1報）<br>-物流工程効率に対する自動解析システムの実用性検証-,新谷　和宏,トヨタ自動車
+s14-4,993,s14,4,画像解析を用いた工程解析システムの開発（第1報）<br>-物流工程効率に対する自動解析システムの実用性検証-,森下　浩文,トヨタ自動車
+s14-4,993,s14,4,画像解析を用いた工程解析システムの開発（第1報）<br>-物流工程効率に対する自動解析システムの実用性検証-,杉野　択真,トヨタ自動車
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,横森　蒼司,東京都市大学
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,加賀　裕貴,東京都市大学
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,岩田　拓実,東京都市大学
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,及川　昌訓,東京都市大学
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,佐野　堅一,本田技研工業
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,三原　雄司,東京都市大学
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,山杢　淳,ヤマハ発動機
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,神尾　朋彦,ヤマハ発動機
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,二宮　至成,スズキ
+s1-5,69,s1,5,モーターサイクル用水素エンジンの空気過剰率と回転速度が瞬時熱流束に与える影響,尾鷲　道康,株式会社モトラ
+s15-1,1033,s15,1,エンジンの燃費を向上する燃焼室高応答遮熱材料技術の開発（第4報）<br>-遮熱膜の密着モデルと下地加工モデルの構築-,山村　海,マツダ
+s15-2,1042,s15,2,鋼材内部の簡易的な残留応力評価・半切法の提案,小林　叡記,秋山精鋼
+s15-2,1042,s15,2,鋼材内部の簡易的な残留応力評価・半切法の提案,西田　智,秋山精鋼
+s15-2,1042,s15,2,鋼材内部の簡易的な残留応力評価・半切法の提案,西野　創一郎,茨城大学
+s15-3,1051,s15,3,ボディ熱変形CAEの活用によるマスチック適用部の品質向上,安江　萌恵,スズキ
+s15-3,1051,s15,3,ボディ熱変形CAEの活用によるマスチック適用部の品質向上,樫山　武士,スズキ
+s15-3,1051,s15,3,ボディ熱変形CAEの活用によるマスチック適用部の品質向上,大井　宏一郎,スズキ
+s15-3,1051,s15,3,ボディ熱変形CAEの活用によるマスチック適用部の品質向上,大堀　敏郎,スズキ
+s15-4,1060,s15,4,水平リサイクルに向けた廃車より回収したシートベルトウェビングの製造年分布と汚れ・劣化状態の分析(第1報),小川　留美,住化分析センター
+s15-4,1060,s15,4,水平リサイクルに向けた廃車より回収したシートベルトウェビングの製造年分布と汚れ・劣化状態の分析(第1報),小林　正俊,本田技術研究所
+s15-4,1060,s15,4,水平リサイクルに向けた廃車より回収したシートベルトウェビングの製造年分布と汚れ・劣化状態の分析(第1報),藤原　豊,住化分析センター
+s15-4,1060,s15,4,水平リサイクルに向けた廃車より回収したシートベルトウェビングの製造年分布と汚れ・劣化状態の分析(第1報),福田　猛,本田技術研究所
+s16-1,1100,s16,1,シート特性違いによるドライバ遅れ時間（τL）の確認,奥田　哲大,トヨタ紡織
+s16-1,1100,s16,1,シート特性違いによるドライバ遅れ時間（τL）の確認,加藤　朋弥,トヨタ紡織
+s16-2,1109,s16,2,ドライバ着座位置が操舵特性評価に及ぼす影響,安部　正人,神奈川工科大学
+s16-2,1109,s16,2,ドライバ着座位置が操舵特性評価に及ぼす影響,山本　真規,神奈川工科大学大学院工学研究科機械システム工学専攻
+s16-2,1109,s16,2,ドライバ着座位置が操舵特性評価に及ぼす影響,山門　誠,神奈川工科大学工学部機械工学科
+s16-2,1109,s16,2,ドライバ着座位置が操舵特性評価に及ぼす影響,狩野　芳郎,神奈川工科大学工学部機械工学科
+s16-2,1109,s16,2,ドライバ着座位置が操舵特性評価に及ぼす影響,西村　直哉,神奈川工科大学大学院工学研究機械システム工学専攻
+s16-2,1109,s16,2,ドライバ着座位置が操舵特性評価に及ぼす影響,服部　元治,神奈川工科大学大学院工学研究機械システム工学専攻
+s16-3,1118,s16,3,車両運動力学と制御設計理論に基づく曲線完全追従を目指したパーフェクト・トラッキング・ドライバモデル<br>-混ぜるな危険！近藤モデルとフィードフォワード-,酒井　英樹,近畿大学
+s16-4,1127,s16,4,深層学習座標変換を用いた車両運動の解析,原田　正範,防衛大学校
+s16-4,1127,s16,4,深層学習座標変換を用いた車両運動の解析,植山　祐樹,防衛大学校
+s16-5,1136,s16,5,サスペンションの上下摩擦が車両平面運動に及ぼす影響 (第2報),安部　正人,神奈川工科大学
+s16-5,1136,s16,5,サスペンションの上下摩擦が車両平面運動に及ぼす影響 (第2報),皆川　正明,神奈川工科大学
+s16-5,1136,s16,5,サスペンションの上下摩擦が車両平面運動に及ぼす影響 (第2報),山本　真規,神奈川工科大学
+s16-5,1136,s16,5,サスペンションの上下摩擦が車両平面運動に及ぼす影響 (第2報),山門　誠,神奈川工科大学
+s16-5,1136,s16,5,サスペンションの上下摩擦が車両平面運動に及ぼす影響 (第2報),芝端　康二,神奈川工科大学
+s16-5,1136,s16,5,サスペンションの上下摩擦が車両平面運動に及ぼす影響 (第2報),狩野　芳郎,神奈川工科大学
+s16-5,1136,s16,5,サスペンションの上下摩擦が車両平面運動に及ぼす影響 (第2報),田中　歩武,神奈川工科大学
+s17-1,1176,s17,1,大型車の自動運転の実用化に向けた空気ブレーキ系を考慮した車両運動シミュレーション,山崎　大生,UDトラックス
+s17-1,1176,s17,1,大型車の自動運転の実用化に向けた空気ブレーキ系を考慮した車両運動シミュレーション,渡邊　貴生,UDトラックス
+s17-1,1176,s17,1,大型車の自動運転の実用化に向けた空気ブレーキ系を考慮した車両運動シミュレーション,八代　勝也,UDトラックス
+s17-2,1185,s17,2,インホイールモーターの回転数変動情報に基づくトラクション制御手法の開発,安島　俊幸,日立製作所
+s17-2,1185,s17,2,インホイールモーターの回転数変動情報に基づくトラクション制御手法の開発,山崎　勝,日立製作所
+s17-2,1185,s17,2,インホイールモーターの回転数変動情報に基づくトラクション制御手法の開発,初瀬　渉,日立製作所
+s17-3,1194,s17,3,インホイールモーターの制駆動力を用いた乗り心地を向上させる車両上下振動の制御技術の開発,安島　俊幸,日立製作所
+s17-3,1194,s17,3,インホイールモーターの制駆動力を用いた乗り心地を向上させる車両上下振動の制御技術の開発,永井　栄寿,東京大学
+s17-3,1194,s17,3,インホイールモーターの制駆動力を用いた乗り心地を向上させる車両上下振動の制御技術の開発,山崎　勝,日立製作所
+s17-3,1194,s17,3,インホイールモーターの制駆動力を用いた乗り心地を向上させる車両上下振動の制御技術の開発,藤本　博志,東京大学
+s17-3,1194,s17,3,インホイールモーターの制駆動力を用いた乗り心地を向上させる車両上下振動の制御技術の開発,八田　直樹,日立製作所
+s17-4,1203,s17,4,目標車両モデルを内包するモデル予測制御を用いた走行安定化技術,園田　大樹,日立Astemo
+s17-4,1203,s17,4,目標車両モデルを内包するモデル予測制御を用いた走行安定化技術,横山　篤,日立Astemo
+s17-4,1203,s17,4,目標車両モデルを内包するモデル予測制御を用いた走行安定化技術,小原　大輝,日立製作所
+s17-4,1203,s17,4,目標車両モデルを内包するモデル予測制御を用いた走行安定化技術,水口　祐一郎,日立Astemo
+s17-4,1203,s17,4,目標車両モデルを内包するモデル予測制御を用いた走行安定化技術,石原　新士,日立製作所
+s17-4,1203,s17,4,目標車両モデルを内包するモデル予測制御を用いた走行安定化技術,本荘　佑介,日立Astemo
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,Peeie Heerwan Bin Mohamad,University Malaysia Pahang
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,加藤　英晃,東海大学
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,吉田　郁也,東海大学
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,呉　文宝,東海大学
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,黒田　純平,東海大学
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,小川　和輝,愛知工科大学
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,小林　一景,東海大学
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,成田　正敬,東海大学
+s17-5,1212,s17,5,トレイルブレーキング操作による車両旋回挙動への影響,傅　李汀,東海大学
+s17-6,1221,s17,6,多重連結車の蛇行運動解析,近森　順,元　成蹊大学
+s18-1,1261,s18,1,Verification of PBV driving performance for universal mobility using suspension module test rig,David Song,Hyundai Motor
+s18-1,1261,s18,1,Verification of PBV driving performance for universal mobility using suspension module test rig,Hyunjae Lee,Hyundai Motor
+s18-1,1261,s18,1,Verification of PBV driving performance for universal mobility using suspension module test rig,Jongho Ko,Hyundai Motor
+s18-1,1261,s18,1,Verification of PBV driving performance for universal mobility using suspension module test rig,Seonghun Kim,Hyundai Motor
+s18-1,1261,s18,1,Verification of PBV driving performance for universal mobility using suspension module test rig,Seungmin Kwon,Hyundai Motor
+s18-1,1261,s18,1,Verification of PBV driving performance for universal mobility using suspension module test rig,Yongsub Yi,Hyundai Motor
+s18-2,1270,s18,2,Development of MF(Magic Formula) Tire Model Application Technique,Jinhee Lee,Hyundai Motor
+s18-3,1279,s18,3,A Study on Harmonic Performance for EV SUV Aftershock Improvement<br>-In View of Frequency Seperation and Bushing Cahracteristics-,DAE-UN SUNG,Hyundai Motor
+s18-3,1279,s18,3,A Study on Harmonic Performance for EV SUV Aftershock Improvement<br>-In View of Frequency Seperation and Bushing Cahracteristics-,JIN-HWAN OH,DH R&amp;T Company
+s18-3,1279,s18,3,A Study on Harmonic Performance for EV SUV Aftershock Improvement<br>-In View of Frequency Seperation and Bushing Cahracteristics-,SU-HYUN LIM,PH Company
+s18-3,1279,s18,3,A Study on Harmonic Performance for EV SUV Aftershock Improvement<br>-In View of Frequency Seperation and Bushing Cahracteristics-,TAEHEE LEE,Hyundai Motor
+s18-3,1279,s18,3,A Study on Harmonic Performance for EV SUV Aftershock Improvement<br>-In View of Frequency Seperation and Bushing Cahracteristics-,YONG-HYUN RYU,Hyundai Motor
+s18-4,1288,s18,4,Vehicle Motion Control on Electric Vehicles<br>-Capabilities on connecting Chassis and Powertrain Features-,Frank Schummers,FEV
+s18-4,1288,s18,4,Vehicle Motion Control on Electric Vehicles<br>-Capabilities on connecting Chassis and Powertrain Features-,Martin Dorn,FEV
+s18-4,1288,s18,4,Vehicle Motion Control on Electric Vehicles<br>-Capabilities on connecting Chassis and Powertrain Features-,Michael Struth,FEV
+s18-4,1288,s18,4,Vehicle Motion Control on Electric Vehicles<br>-Capabilities on connecting Chassis and Powertrain Features-,Thomas Reckeweg,FEV
+s18-4,1288,s18,4,Vehicle Motion Control on Electric Vehicles<br>-Capabilities on connecting Chassis and Powertrain Features-,Tobias Vosshall,FEV
+s18-5,1297,s18,5,Mechanism Design of Suspension and Steering Systems for Balancing Mobility and Maneuverability,Mengjian Tian,Shenzhen Technology University
+s19-1,1337,s19,1,ロードノイズ低減のための機械学習による車両各部の目標特性決定手法（第2報）<br>-複数解探索手法の構築-,海老澤　弘道,エステック
+s19-1,1337,s19,1,ロードノイズ低減のための機械学習による車両各部の目標特性決定手法（第2報）<br>-複数解探索手法の構築-,市川　佳,本田技研工業
+s19-1,1337,s19,1,ロードノイズ低減のための機械学習による車両各部の目標特性決定手法（第2報）<br>-複数解探索手法の構築-,堤　純,本田技研工業
+s19-1,1337,s19,1,ロードノイズ低減のための機械学習による車両各部の目標特性決定手法（第2報）<br>-複数解探索手法の構築-,島村　雄太,本田技研工業
+s19-1,1337,s19,1,ロードノイズ低減のための機械学習による車両各部の目標特性決定手法（第2報）<br>-複数解探索手法の構築-,立岡　宏治,エステック
+s19-2,1346,s19,2,Asymmetry of tire vibration as a source of road noise,Masao Ishihama,Ishihamagiken Consulting
+s19-3,1355,s19,3,平面構造物における瞬時振動インテンシティの計測手法,阿部　啓介,SUBARU / 神奈川大学
+s19-3,1355,s19,3,平面構造物における瞬時振動インテンシティの計測手法,山崎　徹,神奈川大学
+s19-3,1355,s19,3,平面構造物における瞬時振動インテンシティの計測手法,山田　宏典,SUBARU
+s19-4,1364,s19,4,主成分寄与分析手法を用いたラゲッジルーム空間モデル高寄与音響モード抽出手法について,吉田　準史,大阪工業大学
+s19-4,1364,s19,4,主成分寄与分析手法を用いたラゲッジルーム空間モデル高寄与音響モード抽出手法について,松井　玲央,大阪工業大学
+s19-4,1364,s19,4,主成分寄与分析手法を用いたラゲッジルーム空間モデル高寄与音響モード抽出手法について,中島　憲久,河西工業
+s19-4,1364,s19,4,主成分寄与分析手法を用いたラゲッジルーム空間モデル高寄与音響モード抽出手法について,福本　一朗,河西工業
+s19-4,1364,s19,4,主成分寄与分析手法を用いたラゲッジルーム空間モデル高寄与音響モード抽出手法について,野口　翔矢,河西工業
+s19-5,1373,s19,5,シャシダイナモメータを用いた走行音の測定条件に関する実験的検討,市川　友己,林テレンプ
+s19-5,1373,s19,5,シャシダイナモメータを用いた走行音の測定条件に関する実験的検討,村上　直弥,林テレンプ
+s19-5,1373,s19,5,シャシダイナモメータを用いた走行音の測定条件に関する実験的検討,中村　利幸,林テレンプ
+s19-5,1373,s19,5,シャシダイナモメータを用いた走行音の測定条件に関する実験的検討,林　洋匡,林テレンプ
+s19-6,1382,s19,6,FEMを用いた変位加振による振動応答エネルギー最小化の板厚変動による構造最適化に関する研究(第2報：評価点音圧への影響について),黒田　勝彦,長崎総合科学大学
+s20-1,1422,s20,1,機構解析・機械学習のハイブリッドモデル構築と駆動系捩り振動開発での適用,Roberto Gonzalez Flores,マツダ
+s20-1,1422,s20,1,機構解析・機械学習のハイブリッドモデル構築と駆動系捩り振動開発での適用,近末　竜,マツダ
+s20-1,1422,s20,1,機構解析・機械学習のハイブリッドモデル構築と駆動系捩り振動開発での適用,工藤　健志,マツダ
+s20-1,1422,s20,1,機構解析・機械学習のハイブリッドモデル構築と駆動系捩り振動開発での適用,森田　聖惇,マツダ
+s20-1,1422,s20,1,機構解析・機械学習のハイブリッドモデル構築と駆動系捩り振動開発での適用,田中　和宏,マツダ
+s20-2,1431,s20,2,HEVダンパ特性によるTHSエンジン起動時振動メカニズム解析,金子　広孝,トヨタ自動車
+s20-2,1431,s20,2,HEVダンパ特性によるTHSエンジン起動時振動メカニズム解析,佐川　正記,トヨタ自動車
+s20-2,1431,s20,2,HEVダンパ特性によるTHSエンジン起動時振動メカニズム解析,清水　聡,トヨタ自動車
+s20-2,1431,s20,2,HEVダンパ特性によるTHSエンジン起動時振動メカニズム解析,末益　賢治,トヨタ自動車
+s20-2,1431,s20,2,HEVダンパ特性によるTHSエンジン起動時振動メカニズム解析,野竹　勇貴,トヨタ自動車
+s20-3,1440,s20,3,半無響環境PT-VRSの車両振動騒音開発への適用,駒田　匡史,トヨタ自動車
+s20-3,1440,s20,3,半無響環境PT-VRSの車両振動騒音開発への適用,小鍜治　純,トヨタ自動車
+s20-3,1440,s20,3,半無響環境PT-VRSの車両振動騒音開発への適用,森田　英憲,トヨタ自動車
+s20-3,1440,s20,3,半無響環境PT-VRSの車両振動騒音開発への適用,成田　善英,トヨタ自動車
+s20-4,1449,s20,4,接合面で生じる摩擦減衰の振幅依存性とその簡易推定手法に関する検討,田尻　聡太郎,ニュートンワークス
+s20-5,1458,s20,5,NVH性能目標を車両音圧からコンポーネント固有値に分解する手法の提案,園田　拓郎,アルテアエンジニアリング
+s20-5,1458,s20,5,NVH性能目標を車両音圧からコンポーネント固有値に分解する手法の提案,斉藤　浩司,アルテアエンジニアリング
+s20-5,1458,s20,5,NVH性能目標を車両音圧からコンポーネント固有値に分解する手法の提案,中上　麻里,ダイハツ工業
+s2-1,109,s2,1,λ=1過給直噴水素エンジンの開発,Paul Kapus,AVL List
+s2-1,109,s2,1,λ=1過給直噴水素エンジンの開発,Peter Poetscher,AVL List
+s2-1,109,s2,1,λ=1過給直噴水素エンジンの開発,Philipp Kapus,AVL List
+s2-1,109,s2,1,λ=1過給直噴水素エンジンの開発,臼井　雄太郎,スズキ
+s2-1,109,s2,1,λ=1過給直噴水素エンジンの開発,吉村　佳,スズキ
+s2-1,109,s2,1,λ=1過給直噴水素エンジンの開発,中間　健二郎,スズキ
+s2-1,109,s2,1,λ=1過給直噴水素エンジンの開発,渡邉　直人,スズキ
+s21-1,1498,s21,1,ラジエター用バイオニッククーリングファンの開発,Laurent Art,マーレベーア
+s21-1,1498,s21,1,ラジエター用バイオニッククーリングファンの開発,Peter Kroner,マーレベーア
+s21-1,1498,s21,1,ラジエター用バイオニッククーリングファンの開発,土屋　穂高,マーレベーアジャパン
+s21-2,1507,s21,2,様々な負荷スペクトル下でのeMotorのNVHシミュレーションプロセス全体の提案と測定値との相関性,Anton Plank,Magna Powertrain Engineering Center Steyr GmbH
+s21-2,1507,s21,2,様々な負荷スペクトル下でのeMotorのNVHシミュレーションプロセス全体の提案と測定値との相関性,Oliver Grieshofer,Magna Powertrain Engineering Center Steyr GmbH
+s21-2,1507,s21,2,様々な負荷スペクトル下でのeMotorのNVHシミュレーションプロセス全体の提案と測定値との相関性,加藤　一正,マグナ・インターナショナル・ジャパン
+s21-2,1507,s21,2,様々な負荷スペクトル下でのeMotorのNVHシミュレーションプロセス全体の提案と測定値との相関性,沼田　史雄,マグナ・インターナショナル・ジャパン
+s21-3,1516,s21,3,高減衰化によって体の動きを低減させるシート構造,稲葉　修,本田技研工業
+s21-3,1516,s21,3,高減衰化によって体の動きを低減させるシート構造,小柳　浩汰,ホンダテクノフォート
+s21-3,1516,s21,3,高減衰化によって体の動きを低減させるシート構造,小林　幸夫,本田技研工業
+s21-3,1516,s21,3,高減衰化によって体の動きを低減させるシート構造,人見　英樹,ホンダテクノフォート
+s21-3,1516,s21,3,高減衰化によって体の動きを低減させるシート構造,田村　直春,ホンダテクノフォート
+s21-3,1516,s21,3,高減衰化によって体の動きを低減させるシート構造,富田　孝文,本田技研工業
+s21-3,1516,s21,3,高減衰化によって体の動きを低減させるシート構造,豊島　貴行,ホンダ・レーシング
+s21-4,1525,s21,4,EPS作動音予測に向けたDynamic Substructuringの活用,鎌野　寛隆,トヨタ自動車
+s21-5,1534,s21,5,ボルト締結部の振動特性に及ぼす接合界面の介在物の影響,井上　惠介,東京都市大学大学院
+s21-5,1534,s21,5,ボルト締結部の振動特性に及ぼす接合界面の介在物の影響,磯部　将豪,東京都市大学大学院
+s21-5,1534,s21,5,ボルト締結部の振動特性に及ぼす接合界面の介在物の影響,岸本　喜直,東京都市大学
+s21-5,1534,s21,5,ボルト締結部の振動特性に及ぼす接合界面の介在物の影響,久我　聡,東京都市大学大学院
+s21-5,1534,s21,5,ボルト締結部の振動特性に及ぼす接合界面の介在物の影響,小林　志好,東京都市大学
+s21-5,1534,s21,5,ボルト締結部の振動特性に及ぼす接合界面の介在物の影響,川原橋　優希,東京都市大学大学院
+s21-5,1534,s21,5,ボルト締結部の振動特性に及ぼす接合界面の介在物の影響,藤森　トリスタンサミュエル,東京都市大学大学院
+s2-2,118,s2,2,Commercial Hydrogen Engines: Methodologies for rapid mechanical development and validation,Anton Arnberger,AVL List
+s2-2,118,s2,2,Commercial Hydrogen Engines: Methodologies for rapid mechanical development and validation,Gottfried Lurf,AVL List
+s2-2,118,s2,2,Commercial Hydrogen Engines: Methodologies for rapid mechanical development and validation,Michael Schneider,Technical University Graz
+s2-2,118,s2,2,Commercial Hydrogen Engines: Methodologies for rapid mechanical development and validation,Peter Grabner,Technical University Graz
+s22-1,1574,s22,1,熱弾性温度変動を用いたC-SMCの疲労損傷度評価,佐藤　康元,豊田中央研究所
+s22-1,1574,s22,1,熱弾性温度変動を用いたC-SMCの疲労損傷度評価,三国　敦,トヨタ自動車
+s22-1,1574,s22,1,熱弾性温度変動を用いたC-SMCの疲労損傷度評価,赤井　淳嗣,京都教育大学
+s22-1,1574,s22,1,熱弾性温度変動を用いたC-SMCの疲労損傷度評価,濱田　幸宏,トヨタ自動車
+s22-2,1583,s22,2,ステンレス鋼板の疲労下限界における引張および曲げ負荷の影響（第2報）<br>-応力比による変化-,王　暁光,東京濾器
+s22-2,1583,s22,2,ステンレス鋼板の疲労下限界における引張および曲げ負荷の影響（第2報）<br>-応力比による変化-,梅澤　篤志,東京濾器
+s22-3,1592,s22,3,複数の破壊形態を考慮した点接合部の疲労強度予測手法<br>-Flow Drilling Screw (FDS)の疲労強度予測手法-,磯野　志之,トヨタ自動車
+s22-3,1592,s22,3,複数の破壊形態を考慮した点接合部の疲労強度予測手法<br>-Flow Drilling Screw (FDS)の疲労強度予測手法-,浦川　和士,トヨタ自動車
+s22-3,1592,s22,3,複数の破壊形態を考慮した点接合部の疲労強度予測手法<br>-Flow Drilling Screw (FDS)の疲労強度予測手法-,河村　拓昌,トヨタ自動車
+s22-3,1592,s22,3,複数の破壊形態を考慮した点接合部の疲労強度予測手法<br>-Flow Drilling Screw (FDS)の疲労強度予測手法-,後藤　卓,トヨタ自動車
+s22-3,1592,s22,3,複数の破壊形態を考慮した点接合部の疲労強度予測手法<br>-Flow Drilling Screw (FDS)の疲労強度予測手法-,新里　映太,トヨタ自動車
+s22-3,1592,s22,3,複数の破壊形態を考慮した点接合部の疲労強度予測手法<br>-Flow Drilling Screw (FDS)の疲労強度予測手法-,宅野　聡悟,トヨタ自動車
+s22-4,1601,s22,4,重ね合わせ継ぎ手に対する接合部を考慮した強度評価シミュレーション,岡澤　重信,山梨大学
+s22-4,1601,s22,4,重ね合わせ継ぎ手に対する接合部を考慮した強度評価シミュレーション,杉山　裕文,山梨大学
+s22-4,1601,s22,4,重ね合わせ継ぎ手に対する接合部を考慮した強度評価シミュレーション,野村　友貴,山梨大学
+s22-5,1610,s22,5,密閉鍛造方式による異種金属パイプ材回転摩擦接合(RFW)の解析的検討<br>-MBD手法を用いた工法条件の適正化-,有吉　智彦,アトリCAE
+s22-6,1619,s22,6,A Study on Vaporizing foil actuator welding (VFAW) for steel-aluminum dissimilar metals joining without hardware,Changyeol Yoo,Hyundai Motor
+s22-6,1619,s22,6,A Study on Vaporizing foil actuator welding (VFAW) for steel-aluminum dissimilar metals joining without hardware,Hyuckmin Kwon,Hyundai Motor
+s22-6,1619,s22,6,A Study on Vaporizing foil actuator welding (VFAW) for steel-aluminum dissimilar metals joining without hardware,Junyeong Jeong,Hyundai Motor
+s22-6,1619,s22,6,A Study on Vaporizing foil actuator welding (VFAW) for steel-aluminum dissimilar metals joining without hardware,Taeseon Lee,Incheon National University
+s22-6,1619,s22,6,A Study on Vaporizing foil actuator welding (VFAW) for steel-aluminum dissimilar metals joining without hardware,Younil Jung,Hyundai Motor
+s2-3,127,s2,3,Hydrogen Combustion Engine : Performance Fuel Efficiency and Emissions optimisation,Badr-Din Lahmoumi,OPmobility
+s2-3,127,s2,3,Hydrogen Combustion Engine : Performance Fuel Efficiency and Emissions optimisation,Jezer Costa,OPmobility
+s2-3,127,s2,3,Hydrogen Combustion Engine : Performance Fuel Efficiency and Emissions optimisation,Joel Op de Beeck,OPmobility
+s2-3,127,s2,3,Hydrogen Combustion Engine : Performance Fuel Efficiency and Emissions optimisation,Krzysztof Potaczek,OPmobility
+s2-3,127,s2,3,Hydrogen Combustion Engine : Performance Fuel Efficiency and Emissions optimisation,Marcos Carvalho-Barreto,OPmobility
+s2-3,127,s2,3,Hydrogen Combustion Engine : Performance Fuel Efficiency and Emissions optimisation,Nissrine Harbil,OPmobility
+s2-3,127,s2,3,Hydrogen Combustion Engine : Performance Fuel Efficiency and Emissions optimisation,Toshihiko Minami,OPmobility
+s23-1,1659,s23,1,Research on securing the formability of aluminum 7000 series 3D printing alloy and optimizing heat treatment through adding Zr inoculant and refining crystal grains to achieve high strength and elongation of body structure,Hyomoon Joo,Hyndai Motor Group
+s23-2,1668,s23,2,アルミ部品の衝突解析におけるモデル化の影響検討,幸重　良平,コベルコ科研
+s23-2,1668,s23,2,アルミ部品の衝突解析におけるモデル化の影響検討,中島　伸吾,コベルコ科研
+s23-3,1677,s23,3,Advanced numerical method for weight optimization under consideration of integrated and innovative design trends,Christian Kuerten,FEV Vehicle GmbH
+s23-3,1677,s23,3,Advanced numerical method for weight optimization under consideration of integrated and innovative design trends,Jan Ophey,FEV Vehicle GmbH
+s23-3,1677,s23,3,Advanced numerical method for weight optimization under consideration of integrated and innovative design trends,Max Krause,FEV Vehicle GmbH
+s23-3,1677,s23,3,Advanced numerical method for weight optimization under consideration of integrated and innovative design trends,Michael Hog,FEV Group
+s23-3,1677,s23,3,Advanced numerical method for weight optimization under consideration of integrated and innovative design trends,Noriyuki Muramatsu,FEV Japan
+s23-4,1686,s23,4,AIサロゲートを用いた構造体強度開発のプロセス効率化,Bisser Raytchev,広島大学
+s23-4,1686,s23,4,AIサロゲートを用いた構造体強度開発のプロセス効率化,胡木　隆,マツダ
+s23-4,1686,s23,4,AIサロゲートを用いた構造体強度開発のプロセス効率化,西川　潤,マツダ
+s23-4,1686,s23,4,AIサロゲートを用いた構造体強度開発のプロセス効率化,川口　幹祐,マツダ
+s23-4,1686,s23,4,AIサロゲートを用いた構造体強度開発のプロセス効率化,中野　徹,マツダ
+s23-4,1686,s23,4,AIサロゲートを用いた構造体強度開発のプロセス効率化,田中　元基,マツダ
+s23-5,1695,s23,5,簡易試験体を用いた衝突性能評価手法の開発と破断予測技術の検証,下田　絵里子,日本製鉄
+s23-5,1695,s23,5,簡易試験体を用いた衝突性能評価手法の開発と破断予測技術の検証,河内　毅,日本製鉄
+s23-5,1695,s23,5,簡易試験体を用いた衝突性能評価手法の開発と破断予測技術の検証,相藤　孝博,日本製鉄
+s2-4,136,s2,4,火花点火式水素エンジンの異常燃焼抑制に向けた水素と水の気液二相流噴射装置に関する研究,松村　恵理子,同志社大学
+s2-4,136,s2,4,火花点火式水素エンジンの異常燃焼抑制に向けた水素と水の気液二相流噴射装置に関する研究,千田　二郎,同志社大学
+s2-4,136,s2,4,火花点火式水素エンジンの異常燃焼抑制に向けた水素と水の気液二相流噴射装置に関する研究,日吉　太一,同志社大学大学院
+s2-4,136,s2,4,火花点火式水素エンジンの異常燃焼抑制に向けた水素と水の気液二相流噴射装置に関する研究,武田　啓壮,アネブル
+s24-1,1735,s24,1,A Study on the Optimization of Door BIW Structure Using Thin Casting Method,DongHa Kang,Hyundai Motor
+s24-1,1735,s24,1,A Study on the Optimization of Door BIW Structure Using Thin Casting Method,HeeBeom Yang,Hyundai Motor
+s24-1,1735,s24,1,A Study on the Optimization of Door BIW Structure Using Thin Casting Method,JeongMin Kang,Hyundai Motor
+s24-1,1735,s24,1,A Study on the Optimization of Door BIW Structure Using Thin Casting Method,JungHan Kim,Hyundai Motor
+s24-1,1735,s24,1,A Study on the Optimization of Door BIW Structure Using Thin Casting Method,SANGJIN LEE,Hyundai Motor
+s24-1,1735,s24,1,A Study on the Optimization of Door BIW Structure Using Thin Casting Method,SangYoung Im,Hyundai Motor
+s24-1,1735,s24,1,A Study on the Optimization of Door BIW Structure Using Thin Casting Method,SeongHwan Seo,Hyundai Motor
+s24-2,1744,s24,2,The Development of the TPV Door Inner Belt WeatherStrip meets Wind Noise Targets and Prevents Glass Sliding Squeak Noise Simultaneously,Boram Kang,Hyundai Motor
+s24-2,1744,s24,2,The Development of the TPV Door Inner Belt WeatherStrip meets Wind Noise Targets and Prevents Glass Sliding Squeak Noise Simultaneously,Jaehoon Kim,Hyundai Motor
+s24-2,1744,s24,2,The Development of the TPV Door Inner Belt WeatherStrip meets Wind Noise Targets and Prevents Glass Sliding Squeak Noise Simultaneously,Jeehoon Seong,Hyundai Motor
+s24-2,1744,s24,2,The Development of the TPV Door Inner Belt WeatherStrip meets Wind Noise Targets and Prevents Glass Sliding Squeak Noise Simultaneously,Jungdae Kim,Hyundai Motor
+s24-2,1744,s24,2,The Development of the TPV Door Inner Belt WeatherStrip meets Wind Noise Targets and Prevents Glass Sliding Squeak Noise Simultaneously,Sanghyun Lee,Hyundai Motor
+s24-2,1744,s24,2,The Development of the TPV Door Inner Belt WeatherStrip meets Wind Noise Targets and Prevents Glass Sliding Squeak Noise Simultaneously,Youngchel Sin,Hyundai Motor
+s24-3,1753,s24,3,Package and design study for application of B pillar less door,CHUNG SIK YIM,Hyundai Motor
+s24-3,1753,s24,3,Package and design study for application of B pillar less door,HYONG DON KIM,Hyundai Motor
+s24-3,1753,s24,3,Package and design study for application of B pillar less door,KYU HOON CHO,Hyundai Motor
+s24-3,1753,s24,3,Package and design study for application of B pillar less door,YONG HYUN NAM,Hyundai Motor
+s24-4,1762,s24,4,Development of PBV powergate system<br>-High durability powergate mechanism-,Dong wuk Choi,Hyundai Motor
+s24-4,1762,s24,4,Development of PBV powergate system<br>-High durability powergate mechanism-,Doo young Jung,Hyundai Motor
+s24-4,1762,s24,4,Development of PBV powergate system<br>-High durability powergate mechanism-,Duck young Kim,Hyundai Motor
+s24-4,1762,s24,4,Development of PBV powergate system<br>-High durability powergate mechanism-,Hyun seok Choi,PHA
+s24-4,1762,s24,4,Development of PBV powergate system<br>-High durability powergate mechanism-,Jung hoon Park,Hyundai Motor
+s24-4,1762,s24,4,Development of PBV powergate system<br>-High durability powergate mechanism-,Kwang hun Hong,PHA
+s24-4,1762,s24,4,Development of PBV powergate system<br>-High durability powergate mechanism-,Seong tae Hong,PHA
+s24-5,1771,s24,5,樹脂部材を含むボルト締結構造体の減衰性能,井上　惠介,東京都市大学大学院
+s24-5,1771,s24,5,樹脂部材を含むボルト締結構造体の減衰性能,磯部　将豪,東京都市大学大学院
+s24-5,1771,s24,5,樹脂部材を含むボルト締結構造体の減衰性能,岸本　喜直,東京都市大学
+s24-5,1771,s24,5,樹脂部材を含むボルト締結構造体の減衰性能,久我　聡,東京都市大学大学院
+s24-5,1771,s24,5,樹脂部材を含むボルト締結構造体の減衰性能,小林　志好,東京都市大学
+s24-5,1771,s24,5,樹脂部材を含むボルト締結構造体の減衰性能,川原橋　優希,東京都市大学大学院
+s24-5,1771,s24,5,樹脂部材を含むボルト締結構造体の減衰性能,藤森　トリスタンサミュエル,東京都市大学大学院
+s2-5,145,s2,5,低圧直噴水素エンジンにおける高噴射率化が熱効率に与える影響,及川　昌訓,東京都市大学
+s2-5,145,s2,5,低圧直噴水素エンジンにおける高噴射率化が熱効率に与える影響,宮本　世界,川崎重工業
+s2-5,145,s2,5,低圧直噴水素エンジンにおける高噴射率化が熱効率に与える影響,高木　靖雄,東京都市大学
+s2-5,145,s2,5,低圧直噴水素エンジンにおける高噴射率化が熱効率に与える影響,三原　雄司,東京都市大学
+s2-5,145,s2,5,低圧直噴水素エンジンにおける高噴射率化が熱効率に与える影響,山田　聖哉,東京都市大学
+s2-5,145,s2,5,低圧直噴水素エンジンにおける高噴射率化が熱効率に与える影響,新村　暢大,川崎重工業
+s2-5,145,s2,5,低圧直噴水素エンジンにおける高噴射率化が熱効率に与える影響,畑　航太朗,東京都市大学
+s25-1,1811,s25,1,Novel AD/ADAS Virtual Validation with Integration of LLM and Digital Twin Technologies,Carsten Simon,IAV
+s25-1,1811,s25,1,Novel AD/ADAS Virtual Validation with Integration of LLM and Digital Twin Technologies,Dr. Alexander Bradler,IAV
+s25-1,1811,s25,1,Novel AD/ADAS Virtual Validation with Integration of LLM and Digital Twin Technologies,Dr. Christian Lang,IAV
+s25-1,1811,s25,1,Novel AD/ADAS Virtual Validation with Integration of LLM and Digital Twin Technologies,Prof. Dr. Reza Rezaei,IAV
+s25-1,1811,s25,1,Novel AD/ADAS Virtual Validation with Integration of LLM and Digital Twin Technologies,Thorsten Scheibe,IAV
+s25-1,1811,s25,1,Novel AD/ADAS Virtual Validation with Integration of LLM and Digital Twin Technologies,Yassine Neifer,IAV
+s25-2,1820,s25,2,Building trust in collaborative simulations,Henri Sohier,IRT SystemX
+s25-2,1820,s25,2,Building trust in collaborative simulations,Julien Silande,ESI
+s25-2,1820,s25,2,Building trust in collaborative simulations,Romain Barbedienne,IRT SystemX
+s25-3,1829,s25,3,Simulation verification and validation: the challenge we all face,Henri Sohier,IRT SystemX
+s25-3,1829,s25,3,Simulation verification and validation: the challenge we all face,Julien Silande,ESI
+s25-3,1829,s25,3,Simulation verification and validation: the challenge we all face,Romain Barbedienne,IRT SystemX
+s25-4,1838,s25,4,MBD推進向けたシステムズエンジニアリングの取り組み,町田　拓也,スバル
+s25-4,1838,s25,4,MBD推進向けたシステムズエンジニアリングの取り組み,湯村　洋典,スバル
+s25-4,1838,s25,4,MBD推進向けたシステムズエンジニアリングの取り組み,平山　友貴,スバル
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,安達　幸弘,トヨタ自動車
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,遠藤　裕,Astemo
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,岩松　俊介,トヨタ自動車
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,森　和生,トヨタ自動車
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,星　利勝,トヨタ自動車
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,牧野　光徳,トヨタ自動車
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,鈴木　柊太,Astemo
+s26-1,1878,s26,1,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-リアルタイム性を有するダンパーモデルの開発とOEM車両モデルの社内開発への活用-,呂　鵬,Astemo
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,安達　幸弘,トヨタ自動車
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,遠藤　裕,Astemo
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,岩松　俊介,トヨタ自動車
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,森　和生,トヨタ自動車
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,星　利勝,トヨタ自動車
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,牧野　光徳,トヨタ自動車
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,鈴木　柊太,Astemo
+s26-2,1887,s26,2,OEM-サプライヤ間のモデル流通によるダンパー特性と車両運動性能のモデルベース開発<br>-ドライビングシミュレータを用いた評価手法検討-,呂　鵬,Astemo
+s26-3,1896,s26,3,SIL環境とHIL環境を使用したバッテリマネジメントシステム（BMS）開発の効率化,Fabian Bronner,dSPACE GmbH
+s26-3,1896,s26,3,SIL環境とHIL環境を使用したバッテリマネジメントシステム（BMS）開発の効率化,Thomas Paradowsk,dSPACE GmbH
+s26-3,1896,s26,3,SIL環境とHIL環境を使用したバッテリマネジメントシステム（BMS）開発の効率化,都築　勝也,dSPACE Japan
+s26-4,1905,s26,4,MBSE/MBD連携と生成AI(LLM)活用によるe-Axleシステム開発の効率化,河住　拓郎,ジヤトコ
+s26-4,1905,s26,4,MBSE/MBD連携と生成AI(LLM)活用によるe-Axleシステム開発の効率化,樫谷　純治,パナソニック システムデザイン
+s26-4,1905,s26,4,MBSE/MBD連携と生成AI(LLM)活用によるe-Axleシステム開発の効率化,佐藤　正太,Lightblue
+s26-4,1905,s26,4,MBSE/MBD連携と生成AI(LLM)活用によるe-Axleシステム開発の効率化,勝城　勝,ジヤトコ
+s26-4,1905,s26,4,MBSE/MBD連携と生成AI(LLM)活用によるe-Axleシステム開発の効率化,川島　一訓,ジヤトコ
+s27-1,1945,s27,1,AIフォーミュラ開催に向けた取り組み,Kota Sakazaki,本田技術研究所
+s27-1,1945,s27,1,AIフォーミュラ開催に向けた取り組み,安井　裕司,本田技術研究所
+s27-1,1945,s27,1,AIフォーミュラ開催に向けた取り組み,岡田　眞也,本田技術研究所
+s27-1,1945,s27,1,AIフォーミュラ開催に向けた取り組み,加藤　敦,本田技術研究所
+s27-1,1945,s27,1,AIフォーミュラ開催に向けた取り組み,秋元　優輝,本田技術研究所
+s27-1,1945,s27,1,AIフォーミュラ開催に向けた取り組み,大村　一櫻,本田技術研究所
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,Phearamony Phan,群馬大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,近藤　瑠紀,工学院大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,栗原　旺愛,工学院大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,根本　暁都,群馬大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,星野　奨吾,群馬大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,浅賀　祐希,工学院大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,樽井　駿典,工学院大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,野手　建希,工学院大学
+s27-2,1954,s27,2,AI-Formulaにおける自動走行システムのための視覚ベース制御,老沼　誉大,工学院大学
+s27-3,1963,s27,3,Optimization of price plan for a smart satellite city with price sensitivity considered,Shota Zenke,Sophia University
+s27-3,1963,s27,3,Optimization of price plan for a smart satellite city with price sensitivity considered,Takehito Kobayashi,Sophia University
+s27-3,1963,s27,3,Optimization of price plan for a smart satellite city with price sensitivity considered,Wenjing Cao,Sophia University
+s27-3,1963,s27,3,Optimization of price plan for a smart satellite city with price sensitivity considered,Zhenlong Wu,Sophia University
+s27-4,1972,s27,4,複数のアプローチによる自動緊急回避ベンチマーク問題の解法探索,安井　裕司,本田技術研究所
+s27-4,1972,s27,4,複数のアプローチによる自動緊急回避ベンチマーク問題の解法探索,熊野　孝保,本田技術研究所
+s27-4,1972,s27,4,複数のアプローチによる自動緊急回避ベンチマーク問題の解法探索,謝　思暘,本田技術研究所
+s27-5,1981,s27,5,振動抑制項を加えた多項式回帰による車両の軌道追従制御,戸田　耕佑,本田技術研究所
+s27-5,1981,s27,5,振動抑制項を加えた多項式回帰による車両の軌道追従制御,後藤　建,本田技術研究所
+s27-5,1981,s27,5,振動抑制項を加えた多項式回帰による車両の軌道追従制御,小川　和樹,本田技術研究所
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,伊藤　倫,名古屋大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,山内　さつき,名古屋大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,小嶋　理江,名古屋大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,青木　宏文,名古屋大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,青木　邦友,名古屋大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,島崎　敢,近畿大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,平野昭夫　平野昭夫,名古屋大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,米川　隆,名古屋大学
+s28-1,2021,s28,1,運転指導員による高齢ドライバの市街地運転評価と認知身体特性・運転意識の関係<br>-運転寿命延伸を目指したドライバ運転特性研究(44)-,名切　末晴,名古屋大学
+s28-2,2030,s28,2,運転者の受容性を考慮した会話の覚醒効果と事故リスク評価,松木　裕二,福岡工業大学
+s28-2,2030,s28,2,運転者の受容性を考慮した会話の覚醒効果と事故リスク評価,大橋　秀幸,福岡工業大学
+s28-3,2039,s28,3,危険性評価のための統合的運転者モデルの開発<br>-運転者の視覚機能と認知機能の再現-,松木　裕二,福岡工業大学
+s28-3,2039,s28,3,危険性評価のための統合的運転者モデルの開発<br>-運転者の視覚機能と認知機能の再現-,早島　未來,福岡工業大学
+s28-4,2048,s28,4,高齢ドライバのフレイル，運転経験および安全欲求の実態<br>-運転寿命延伸を目指したドライバ運転特性研究（45）-,井上　愛子,名古屋大学
+s28-4,2048,s28,4,高齢ドライバのフレイル，運転経験および安全欲求の実態<br>-運転寿命延伸を目指したドライバ運転特性研究（45）-,小出　直史,大阪大学
+s28-4,2048,s28,4,高齢ドライバのフレイル，運転経験および安全欲求の実態<br>-運転寿命延伸を目指したドライバ運転特性研究（45）-,青木　宏文,名古屋大学
+s28-4,2048,s28,4,高齢ドライバのフレイル，運転経験および安全欲求の実態<br>-運転寿命延伸を目指したドライバ運転特性研究（45）-,谷口　俊治,名古屋大学
+s28-4,2048,s28,4,高齢ドライバのフレイル，運転経験および安全欲求の実態<br>-運転寿命延伸を目指したドライバ運転特性研究（45）-,梅垣　宏行,名古屋大学
+s28-5,2057,s28,5,タッチパネルディスプレイを用いた運転リスク評価と画像解析から推定された運転リスクの関係,寺山　麻純,名古屋大学
+s28-5,2057,s28,5,タッチパネルディスプレイを用いた運転リスク評価と画像解析から推定された運転リスクの関係,清水　政行,名古屋大学
+s28-5,2057,s28,5,タッチパネルディスプレイを用いた運転リスク評価と画像解析から推定された運転リスクの関係,青木　宏文,名古屋大学
+s28-6,2066,s28,6,異常運転の検知手法開発,伊藤　隆文,デンソー
+s28-6,2066,s28,6,異常運転の検知手法開発,山岡　将綺,デンソー
+s28-6,2066,s28,6,異常運転の検知手法開発,山高　大乗,デンソー
+s28-6,2066,s28,6,異常運転の検知手法開発,中村　典雅,デンソー
+s29-1,2106,s29,1,自動車の視界性能開発におけるバーチャルリアリティ(VR)の活用に関する研究<br>-VR評価と実車評価の比較検証-,恩田　和征,スズキ
+s29-1,2106,s29,1,自動車の視界性能開発におけるバーチャルリアリティ(VR)の活用に関する研究<br>-VR評価と実車評価の比較検証-,山﨑　拓真,スズキ
+s29-1,2106,s29,1,自動車の視界性能開発におけるバーチャルリアリティ(VR)の活用に関する研究<br>-VR評価と実車評価の比較検証-,堀田　英則,スズキ
+s29-1,2106,s29,1,自動車の視界性能開発におけるバーチャルリアリティ(VR)の活用に関する研究<br>-VR評価と実車評価の比較検証-,髙津　幸広,スズキ
+s29-2,2115,s29,2,HUD虚像の振動補正における脳機能解析,加藤　輝生,新潟大学
+s29-2,2115,s29,2,HUD虚像の振動補正における脳機能解析,白石　直幸,日本精機
+s29-2,2115,s29,2,HUD虚像の振動補正における脳機能解析,飯島　淳彦,新潟大学
+s29-2,2115,s29,2,HUD虚像の振動補正における脳機能解析,片桐　雅貴,日本精機
+s29-2,2115,s29,2,HUD虚像の振動補正における脳機能解析,牧野　忠慈,日本精機
+s29-2,2115,s29,2,HUD虚像の振動補正における脳機能解析,堀　潤一,新潟大学
+s29-3,2124,s29,3,HUD虚像の振動補正における眼球機能解析,小野　磨りあ,新潟大学
+s29-3,2124,s29,3,HUD虚像の振動補正における眼球機能解析,白石　直幸,日本精機
+s29-3,2124,s29,3,HUD虚像の振動補正における眼球機能解析,飯島　淳彦,新潟大学
+s29-3,2124,s29,3,HUD虚像の振動補正における眼球機能解析,片桐　雅貴,日本精機
+s29-3,2124,s29,3,HUD虚像の振動補正における眼球機能解析,牧野　忠慈,日本精機
+s29-3,2124,s29,3,HUD虚像の振動補正における眼球機能解析,堀　潤一,新潟大学
+s29-4,2133,s29,4,視線推定AIモデルによるAR-HUD表示内容の煩わしさの定量評価,加藤　正隆,株
+s29-4,2133,s29,4,視線推定AIモデルによるAR-HUD表示内容の煩わしさの定量評価,江村　恒一（パナソニック オートモーティブシステムズ,株
+s29-4,2133,s29,4,視線推定AIモデルによるAR-HUD表示内容の煩わしさの定量評価,張　嶼城,株
+s29-4,2133,s29,4,視線推定AIモデルによるAR-HUD表示内容の煩わしさの定量評価,渡辺　英治,自然科学研究機構 基礎生物学研究所
+s29-5,2142,s29,5,前庭感覚サプライズモデルによる車両挙動評価,岡本　宜久,マツダ
+s29-5,2142,s29,5,前庭感覚サプライズモデルによる車両挙動評価,梶川　浩子,マツダ
+s29-5,2142,s29,5,前庭感覚サプライズモデルによる車両挙動評価,佐藤　大地,マツダ
+s29-5,2142,s29,5,前庭感覚サプライズモデルによる車両挙動評価,手嶋　啓太,マツダ
+s29-5,2142,s29,5,前庭感覚サプライズモデルによる車両挙動評価,石井　秀和,マツダ
+s29-5,2142,s29,5,前庭感覚サプライズモデルによる車両挙動評価,竹村　和紘,マツダ
+s29-5,2142,s29,5,前庭感覚サプライズモデルによる車両挙動評価,渡邊　雅之,マツダ
+s29-6,2151,s29,6,対話型ユーザインタフェースの認知負荷の簡便な計測法の開発(第2報),岸　浩司,名古屋大学
+s29-6,2151,s29,6,対話型ユーザインタフェースの認知負荷の簡便な計測法の開発(第2報),青木　宏文,名古屋大学
+s29-7,2160,s29,7,A Study on the change of bio-signals under driver stress,Baekhee Lee,Hyundai Motor
+s29-7,2160,s29,7,A Study on the change of bio-signals under driver stress,Donghyun Song,UNIST
+s29-7,2160,s29,7,A Study on the change of bio-signals under driver stress,Gwanseob Shin,UNIST
+s29-7,2160,s29,7,A Study on the change of bio-signals under driver stress,Yoseob Lee,Hyundai Motor
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,加戸　貴洋,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,垣内　晴也,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,山本　晃二,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,宋　敬錫,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,鄭　聖超,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,田口　智之,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,藤岡　威吹,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,別府　太郎,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,由井　達哉,ソニーセミコンダクタソリューションズ
+s30-1,2200,s30,1,積層型SPAD距離センサーを用いた長距離高分解能LiDAR,鈴木　俊平,ソニーセミコンダクタソリューションズ
+s30-2,2209,s30,2,Automotive towards SDV - Challenges and opportunities in ADAS&amp;AV features,Xavier Sellart Ortega,IDIADA Automotive
+s30-3,2218,s30,3,Trustworthy Multimodal Generative AI for ADAS Development,Balakrishnan Ayyanar,Siemens Digital Industries Software
+s30-3,2218,s30,3,Trustworthy Multimodal Generative AI for ADAS Development,Kohei Noma,Siemens Digital Industries Software
+s30-3,2218,s30,3,Trustworthy Multimodal Generative AI for ADAS Development,Reiji Takeuchi,Siemens Digital Industries Software
+s30-3,2218,s30,3,Trustworthy Multimodal Generative AI for ADAS Development,Satoshi Sekine,Siemens Digital Industries Software
+s30-3,2218,s30,3,Trustworthy Multimodal Generative AI for ADAS Development,Shiye Fang,Siemens Digital Industries Software
+s30-3,2218,s30,3,Trustworthy Multimodal Generative AI for ADAS Development,Son Tong,Siemens Digital Industries Software
+s30-3,2218,s30,3,Trustworthy Multimodal Generative AI for ADAS Development,Theo Geluk,Siemens Digital Industries Software
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,Pongsathorn Raksincharoensak,東京農工大学
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,井上　秀彦,農研機構
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,原田　一郎,農研機構
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,酒井　憲司,東京農工大学
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,松井　正実,宇都宮大学
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,青柳　悠也,琉球大学
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,滝元　弘樹,農研機構
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,田村　隆浩,宇都宮大学
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,渡辺　将央,東京農工大学
+s30-4,2227,s30,4,農業のスマート安全に資するトラクタドライビングシミュレータ,風間　恵介,日本大学
+s3-1,185,s3,1,筒内直接噴射式火花点火機関の非定常筒内流動場における噴霧形成過程の解明,原口　茂則,本田技研工業
+s3-1,185,s3,1,筒内直接噴射式火花点火機関の非定常筒内流動場における噴霧形成過程の解明,佐藤　義久,本田技研工業
+s3-1,185,s3,1,筒内直接噴射式火花点火機関の非定常筒内流動場における噴霧形成過程の解明,松村　恵理子,同志社大学
+s3-1,185,s3,1,筒内直接噴射式火花点火機関の非定常筒内流動場における噴霧形成過程の解明,石黒　智大,同志社大学大学院
+s3-1,185,s3,1,筒内直接噴射式火花点火機関の非定常筒内流動場における噴霧形成過程の解明,千田　二郎,同志社大学
+s3-1,185,s3,1,筒内直接噴射式火花点火機関の非定常筒内流動場における噴霧形成過程の解明,南　将太,同志社大学大学院
+s31-1,2267,s31,1,先進安全技術の進化と事故低減効果解析 （第3報）,三田　友紀子,トヨタ自動車
+s31-1,2267,s31,1,先進安全技術の進化と事故低減効果解析 （第3報）,池田　幸洋,トヨタ自動車
+s31-1,2267,s31,1,先進安全技術の進化と事故低減効果解析 （第3報）,長谷川　俊,トヨタ自動車
+s31-2,2276,s31,2,ドライブレコーダー映像を活用した一時停止交差点における出会い頭事故の解析,Raksincharoensak Pongsathorn,東京農工大学
+s31-2,2276,s31,2,ドライブレコーダー映像を活用した一時停止交差点における出会い頭事故の解析,阿賀　正己,東京農工大学
+s31-2,2276,s31,2,ドライブレコーダー映像を活用した一時停止交差点における出会い頭事故の解析,山﨑　翔太郎,あいおいニッセイ同和損害保険
+s31-2,2276,s31,2,ドライブレコーダー映像を活用した一時停止交差点における出会い頭事故の解析,張　興国,東京農工大学
+s31-2,2276,s31,2,ドライブレコーダー映像を活用した一時停止交差点における出会い頭事故の解析,北條　陽子,東京農工大学
+s31-3,2285,s31,3,車対車の信号なし交差点出会い頭事故におけるタクシードライバ・一般ドライバの行動比較,Raksincharoensak Pongsathorn,東京農工大学
+s31-3,2285,s31,3,車対車の信号なし交差点出会い頭事故におけるタクシードライバ・一般ドライバの行動比較,阿賀　正己,東京農工大学
+s31-3,2285,s31,3,車対車の信号なし交差点出会い頭事故におけるタクシードライバ・一般ドライバの行動比較,永井　正夫,東京農工大学
+s31-3,2285,s31,3,車対車の信号なし交差点出会い頭事故におけるタクシードライバ・一般ドライバの行動比較,山崎　翔太郎,あいおいニッセイ同和損害保険
+s31-3,2285,s31,3,車対車の信号なし交差点出会い頭事故におけるタクシードライバ・一般ドライバの行動比較,北條　陽子,東京農工大学
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,Nihan Karatas,名古屋大学
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,横井　康伸,トヨタ自動車
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,吉原　祐器,名古屋大学
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,金森　等,名古屋大学
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,原田　あすか,名古屋大学
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,山田　健一,トヨタ自動車
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,水間　隼人,トヨタ自動車
+s31-4,2294,s31,4,出会い頭事故防止のための運転介入による減速支援の方法検討,田中　貴紘,名古屋大学
+s31-5,2303,s31,5,スマートフォンを活用した横断児童接近通知システムの効果評価,安井　智子,トヨタ自動車
+s31-5,2303,s31,5,スマートフォンを活用した横断児童接近通知システムの効果評価,横井　康伸,トヨタ自動車
+s31-5,2303,s31,5,スマートフォンを活用した横断児童接近通知システムの効果評価,黒澤　研吾,KDDI株式会社
+s31-5,2303,s31,5,スマートフォンを活用した横断児童接近通知システムの効果評価,北原　武,KDDI株式会社
+s3-2,194,s3,2,内燃機関の設計計算に適用可能な粒径分布予測モデルの開発（第3報）<br>-5成分ガソリンサロゲートに対する検証-,伊藤　千将,大分大学大学院
+s3-2,194,s3,2,内燃機関の設計計算に適用可能な粒径分布予測モデルの開発（第3報）<br>-5成分ガソリンサロゲートに対する検証-,橋本　淳,大分大学
+s3-2,194,s3,2,内燃機関の設計計算に適用可能な粒径分布予測モデルの開発（第3報）<br>-5成分ガソリンサロゲートに対する検証-,窪山　達也,千葉大学大学院
+s3-2,194,s3,2,内燃機関の設計計算に適用可能な粒径分布予測モデルの開発（第3報）<br>-5成分ガソリンサロゲートに対する検証-,酒井　康行,茨城大学 カーボンリサイクルエネルギー研究センター
+s3-2,194,s3,2,内燃機関の設計計算に適用可能な粒径分布予測モデルの開発（第3報）<br>-5成分ガソリンサロゲートに対する検証-,秋濱　一弘,日本大学
+s32-1,2343,s32,1,V2N技術を用いた危険回避ブレーキ制御システムの成立性検証,Dror Elbaz,アイネット株式会社
+s32-1,2343,s32,1,V2N技術を用いた危険回避ブレーキ制御システムの成立性検証,Tal Lavi,アイネット株式会社
+s32-1,2343,s32,1,V2N技術を用いた危険回避ブレーキ制御システムの成立性検証,伊勢　史章,テクノコ株式会社
+s32-1,2343,s32,1,V2N技術を用いた危険回避ブレーキ制御システムの成立性検証,伊藤　潤樹,ソフトバンク株式会社
+s32-1,2343,s32,1,V2N技術を用いた危険回避ブレーキ制御システムの成立性検証,山本　幸裕,テクノコ株式会社
+s32-1,2343,s32,1,V2N技術を用いた危険回避ブレーキ制御システムの成立性検証,入江　喜朗,トヨタ自動車
+s32-1,2343,s32,1,V2N技術を用いた危険回避ブレーキ制御システムの成立性検証,有田　恵太,ソフトバンク株式会社
+s32-2,2352,s32,2,路肩堆雪を要因とする市街地におけるハザードの情報提示に関する検討,高橋　翔,北海道大学大学院
+s32-2,2352,s32,2,路肩堆雪を要因とする市街地におけるハザードの情報提示に関する検討,萩原　亨,北海道大学大学院
+s32-2,2352,s32,2,路肩堆雪を要因とする市街地におけるハザードの情報提示に関する検討,浜岡　秀勝,秋田大学大学院理工学研究科 システムデザイン工学専攻
+s32-2,2352,s32,2,路肩堆雪を要因とする市街地におけるハザードの情報提示に関する検討,福井　千菜美,北海道大学大学院工学院
+s32-3,2361,s32,3,自己位置推定に不確実性を持つ車両から観測される周辺交通参加者の位置推定の初期検討,伊藤　太久磨,東京大学
+s32-3,2361,s32,3,自己位置推定に不確実性を持つ車両から観測される周辺交通参加者の位置推定の初期検討,渡辺　航太,東京大学
+s32-4,2370,s32,4,生活道路における速度決定機械学習モデル改良のための潜在リスク地点抽出手法の初期検討,伊藤　太久磨,東京大学
+s32-4,2370,s32,4,生活道路における速度決定機械学習モデル改良のための潜在リスク地点抽出手法の初期検討,定仲　勇希,東京大学
+s32-4,2370,s32,4,生活道路における速度決定機械学習モデル改良のための潜在リスク地点抽出手法の初期検討,堀　恵大,東京大学
+s32-5,2379,s32,5,自動運転車の行動セーフティの評価のための接近度と余裕度の指標提案,井上　秀雄,神奈川工科大学
+s32-5,2379,s32,5,自動運転車の行動セーフティの評価のための接近度と余裕度の指標提案,下鳥　翔平,筑波大学
+s32-5,2379,s32,5,自動運転車の行動セーフティの評価のための接近度と余裕度の指標提案,齊藤　裕一,筑波大学
+s3-3,203,s3,3,Design and simulation of ignition-compression combustion system for gasoline engine,Cong Yao,Dong Feng Motor
+s3-3,203,s3,3,Design and simulation of ignition-compression combustion system for gasoline engine,Gen Chen,Dong Feng Motor
+s3-3,203,s3,3,Design and simulation of ignition-compression combustion system for gasoline engine,Wenxin Cai,Dong Feng Motor
+s3-3,203,s3,3,Design and simulation of ignition-compression combustion system for gasoline engine,Yang Song,Dong Feng Motor
+s33-1,2409,s33,1,水素専焼エンジン油圧パワーショベルの実証試験に基づく排気特性と燃費性能の評価,伊東　明美,東京都市大学
+s33-1,2409,s33,1,水素専焼エンジン油圧パワーショベルの実証試験に基づく排気特性と燃費性能の評価,榎本　忠,フラットフィールド
+s33-1,2409,s33,1,水素専焼エンジン油圧パワーショベルの実証試験に基づく排気特性と燃費性能の評価,山浦　卓也,フラットフィールド
+s33-1,2409,s33,1,水素専焼エンジン油圧パワーショベルの実証試験に基づく排気特性と燃費性能の評価,長沼　要,金沢工業大学
+s33-1,2409,s33,1,水素専焼エンジン油圧パワーショベルの実証試験に基づく排気特性と燃費性能の評価,二宮　侑基,株式会社オリエンタルコンサルタンツ
+s33-1,2409,s33,1,水素専焼エンジン油圧パワーショベルの実証試験に基づく排気特性と燃費性能の評価,名畑　晴琉,金沢工業大学
+s33-2,2418,s33,2,アルゴン循環型2サイクル水素エンジンの研究,阿部　貴大,東海大学
+s33-2,2418,s33,2,アルゴン循環型2サイクル水素エンジンの研究,王　喆,東海大学
+s33-2,2418,s33,2,アルゴン循環型2サイクル水素エンジンの研究,陳　之立,東海大学
+s33-3,2427,s33,3,アルゴン循環型水素エンジンにおける循環系加圧の研究,近藤　憂樂,東海大学
+s33-3,2427,s33,3,アルゴン循環型水素エンジンにおける循環系加圧の研究,清川　凌太,東海大学
+s33-3,2427,s33,3,アルゴン循環型水素エンジンにおける循環系加圧の研究,陳　之立,東海大学
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,伊藤　明美,東京都市大
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,榎本　忠,フラットフィールド
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,吉岡　雅也,堀場製作所
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,佐々木　竜一,株式会社リケン
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,坂根　悠平,金沢工業大学
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,山浦　卓也,フラットフィールド
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,山崎　元,金沢工業大学
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,市川　航大,日本ガイシ
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,長沼　要,金沢工業大学
+s33-4,2436,s33,4,高過給ポート噴射式水素エンジンの熱効率最大化に関する考察,良知　聖淳,金沢工業大学
+s33-5,2445,s33,5,Clarification of the Mechanism of Abnormal Combustion in Hydrogen Engines (Part I: Investigation of Abnormal Combustion Location by Numerical Analysis),Kei Yoshimura,Suzuki Motor
+s33-5,2445,s33,5,Clarification of the Mechanism of Abnormal Combustion in Hydrogen Engines (Part I: Investigation of Abnormal Combustion Location by Numerical Analysis),Keiji Muramatsu,Suzuki Motor
+s33-5,2445,s33,5,Clarification of the Mechanism of Abnormal Combustion in Hydrogen Engines (Part I: Investigation of Abnormal Combustion Location by Numerical Analysis),Kenjiro Nakama,Suzuki Motor
+s33-5,2445,s33,5,Clarification of the Mechanism of Abnormal Combustion in Hydrogen Engines (Part I: Investigation of Abnormal Combustion Location by Numerical Analysis),Pravin Ananta Kadu,Suzuki Motor
+s33-5,2445,s33,5,Clarification of the Mechanism of Abnormal Combustion in Hydrogen Engines (Part I: Investigation of Abnormal Combustion Location by Numerical Analysis),Takao Nakayama,Suzuki Motor
+s33-5,2445,s33,5,Clarification of the Mechanism of Abnormal Combustion in Hydrogen Engines (Part I: Investigation of Abnormal Combustion Location by Numerical Analysis),Takuya Kosugi,Suzuki Motor
+s33-6,2454,s33,6,水素エンジンの異常燃焼のメカニズム解明（第二報　可視化による異常燃焼箇所の調査）,Pravin Ananta Kadu,スズキ
+s33-6,2454,s33,6,水素エンジンの異常燃焼のメカニズム解明（第二報　可視化による異常燃焼箇所の調査）,吉村　佳,スズキ
+s33-6,2454,s33,6,水素エンジンの異常燃焼のメカニズム解明（第二報　可視化による異常燃焼箇所の調査）,村松　恵治,スズキ
+s33-6,2454,s33,6,水素エンジンの異常燃焼のメカニズム解明（第二報　可視化による異常燃焼箇所の調査）,中間　健二郎,スズキ
+s33-6,2454,s33,6,水素エンジンの異常燃焼のメカニズム解明（第二報　可視化による異常燃焼箇所の調査）,徳原　聡,スズキ
+s3-4,212,s3,4,Experimental study of gasoline engine on the test-bench base on SICI combustion model,Cong Yao,Dong Feng Motor
+s3-4,212,s3,4,Experimental study of gasoline engine on the test-bench base on SICI combustion model,Gen Chen,Dong Feng Motor
+s3-4,212,s3,4,Experimental study of gasoline engine on the test-bench base on SICI combustion model,Wenxin Cai,Dong Feng Motor
+s3-4,212,s3,4,Experimental study of gasoline engine on the test-bench base on SICI combustion model,Yang Song,Dong Feng Motor
+s34-1,2494,s34,1,ディーゼルエンジンのピストン圧縮によるメタノール混合バイオガスの改質,加藤　広夢,北海道大学
+s34-1,2494,s34,1,ディーゼルエンジンのピストン圧縮によるメタノール混合バイオガスの改質,柴田　元,北海道大学
+s34-1,2494,s34,1,ディーゼルエンジンのピストン圧縮によるメタノール混合バイオガスの改質,小川　英之,北海道大学
+s34-1,2494,s34,1,ディーゼルエンジンのピストン圧縮によるメタノール混合バイオガスの改質,川邊　研,ヤンマーホールディングス
+s34-1,2494,s34,1,ディーゼルエンジンのピストン圧縮によるメタノール混合バイオガスの改質,陳　登沛,北海道大学
+s34-1,2494,s34,1,ディーゼルエンジンのピストン圧縮によるメタノール混合バイオガスの改質,南埜　良太,ヤンマーホールディングス
+s34-1,2494,s34,1,ディーゼルエンジンのピストン圧縮によるメタノール混合バイオガスの改質,劉　昌祺,北海道大学
+s34-2,2503,s34,2,Development of fixed speed spark ignited hydrogen internal combustion engine for heavy duty non-road applications,Cemil Bekdemir,TNO
+s34-2,2503,s34,2,Development of fixed speed spark ignited hydrogen internal combustion engine for heavy duty non-road applications,Erik Doosje,TNO
+s34-2,2503,s34,2,Development of fixed speed spark ignited hydrogen internal combustion engine for heavy duty non-road applications,Peter Wezenbeek,NPS Driven B.V.
+s34-2,2503,s34,2,Development of fixed speed spark ignited hydrogen internal combustion engine for heavy duty non-road applications,Xander Seykens,TNO
+s34-3,2512,s34,3,産業用エンジンをベースとした水素エンジンシステムの研究開発,葛岡　浩平,産業技術総合研究所
+s34-3,2512,s34,3,産業用エンジンをベースとした水素エンジンシステムの研究開発,山本　浩史,ダイヤゼブラ電機
+s34-3,2512,s34,3,産業用エンジンをベースとした水素エンジンシステムの研究開発,田中　耕太,豊田自動織機
+s34-4,2521,s34,4,水素エンジンの異常燃焼に関する研究<br>-ノッキング予測モデルの構築-,神戸　浩揮,豊田自動織機
+s34-4,2521,s34,4,水素エンジンの異常燃焼に関する研究<br>-ノッキング予測モデルの構築-,増田　糧,豊田中央研究所
+s35-1,2561,s35,1,SDVの実現に向けたAUTOSARの取り組み（第3報）,後藤　正博,AUTOSAR
+s35-2,2570,s35,2,自動運転モビリティにおけるモデル予測制御による複数サービス指標の改善,長谷島　範安,日立製作所
+s35-2,2570,s35,2,自動運転モビリティにおけるモデル予測制御による複数サービス指標の改善,齋藤　哲平,日立製作所
+s35-3,2579,s35,3,都市自動運転に向けた強化学習とその獲得モデルの検証,坂本　伸,NTTデータオートモビリジェンス研究所
+s35-3,2579,s35,3,都市自動運転に向けた強化学習とその獲得モデルの検証,泉名　克郎,NTTデータオートモビリジェンス研究所
+s35-3,2579,s35,3,都市自動運転に向けた強化学習とその獲得モデルの検証,渡辺　政彦,NTTデータオートモビリジェンス研究所
+s35-4,2588,s35,4,車載カメラ映像とマルチモーダル大規模言語モデルによる先進運転支援システムの改善支援技術,新　吉高,日立Astemo
+s35-4,2588,s35,4,車載カメラ映像とマルチモーダル大規模言語モデルによる先進運転支援システムの改善支援技術,冨田　民則,日立Astemo
+s35-4,2588,s35,4,車載カメラ映像とマルチモーダル大規模言語モデルによる先進運転支援システムの改善支援技術,羅　智圓,日立製作所
+s35-4,2588,s35,4,車載カメラ映像とマルチモーダル大規模言語モデルによる先進運転支援システムの改善支援技術,露木　雅文,日立製作所
+s35-5,2597,s35,5,雪の，Camera・LiDAR・ミリ波Radarに対する反射・統計係数の測定,井上　秀雄,神奈川工科大学
+s35-5,2597,s35,5,雪の，Camera・LiDAR・ミリ波Radarに対する反射・統計係数の測定,黒田　浩,神奈川工科大学
+s35-5,2597,s35,5,雪の，Camera・LiDAR・ミリ波Radarに対する反射・統計係数の測定,佐藤　研吾,防災科学技術研究所
+s35-5,2597,s35,5,雪の，Camera・LiDAR・ミリ波Radarに対する反射・統計係数の測定,水越　雅,神奈川工科大学
+s35-5,2597,s35,5,雪の，Camera・LiDAR・ミリ波Radarに対する反射・統計係数の測定,天野　義久,神奈川工科大学
+s35-5,2597,s35,5,雪の，Camera・LiDAR・ミリ波Radarに対する反射・統計係数の測定,日比野　愛子,神奈川工科大学
+s35-6,2606,s35,6,光ファイバセンシング技術を用いた降雪環境下における協調型自動運転の開発,今井　道男,鹿島建設
+s35-6,2606,s35,6,光ファイバセンシング技術を用いた降雪環境下における協調型自動運転の開発,山口　史人,SUBARU
+s35-6,2606,s35,6,光ファイバセンシング技術を用いた降雪環境下における協調型自動運転の開発,小山　哉,SUBARU
+s35-6,2606,s35,6,光ファイバセンシング技術を用いた降雪環境下における協調型自動運転の開発,青鹿　弘行,鹿島建設
+s35-6,2606,s35,6,光ファイバセンシング技術を用いた降雪環境下における協調型自動運転の開発,中道　釈夫,SUBARU
+s36-1,2646,s36,1,ステレオマッチングによるマルチカメラ向けBEVモデルの高精度化,奥山　義隆,日立Astemo
+s36-1,2646,s36,1,ステレオマッチングによるマルチカメラ向けBEVモデルの高精度化,城戸　英彰,日立製作所
+s36-1,2646,s36,1,ステレオマッチングによるマルチカメラ向けBEVモデルの高精度化,田仲　結衣,日立製作所
+s36-1,2646,s36,1,ステレオマッチングによるマルチカメラ向けBEVモデルの高精度化,土屋　舜太郎,日立製作所
+s36-1,2646,s36,1,ステレオマッチングによるマルチカメラ向けBEVモデルの高精度化,二宮　洸,日立製作所
+s36-1,2646,s36,1,ステレオマッチングによるマルチカメラ向けBEVモデルの高精度化,入江　耕太,日立Astemo
+s36-2,2655,s36,2,LiDARによる雨天時でのロバストな3D物体検出,針屋　慶吾,金沢大学
+s36-2,2655,s36,2,LiDARによる雨天時でのロバストな3D物体検出,菅沼　直樹,金沢大学
+s36-2,2655,s36,2,LiDARによる雨天時でのロバストな3D物体検出,福田　有輝也,金沢大学
+s36-2,2655,s36,2,LiDARによる雨天時でのロバストな3D物体検出,米陀　佳祐,金沢大学
+s36-3,2664,s36,3,LiDAR点群を用いた深層学習による自己位置推定の実現,菅沼　直樹,金沢大学
+s36-3,2664,s36,3,LiDAR点群を用いた深層学習による自己位置推定の実現,川原　健吾,金沢大学
+s36-3,2664,s36,3,LiDAR点群を用いた深層学習による自己位置推定の実現,米陀　佳祐,金沢大学
+s36-3,2664,s36,3,LiDAR点群を用いた深層学習による自己位置推定の実現,木下　周,金沢大学
+s36-3,2664,s36,3,LiDAR点群を用いた深層学習による自己位置推定の実現,柳瀬　龍,金沢大学
+s36-4,2673,s36,4,CARLAによるインフラLiDARのシミュレーションと歩行者の検出,針屋　慶吾,金沢大学
+s36-4,2673,s36,4,CARLAによるインフラLiDARのシミュレーションと歩行者の検出,菅沼　直樹,金沢大学
+s36-4,2673,s36,4,CARLAによるインフラLiDARのシミュレーションと歩行者の検出,二階堂　大陸,金沢大学
+s36-4,2673,s36,4,CARLAによるインフラLiDARのシミュレーションと歩行者の検出,米陀　佳祐,金沢大学
+s37-1,2703,s37,1,コーティング技術を利用したFSWツールの耐久性向上,角谷　行崇,日本コーティングセンター
+s37-1,2703,s37,1,コーティング技術を利用したFSWツールの耐久性向上,吉浦　龍,茨城大学大学院
+s37-1,2703,s37,1,コーティング技術を利用したFSWツールの耐久性向上,柴田　紗里奈,茨城大学大学院
+s37-1,2703,s37,1,コーティング技術を利用したFSWツールの耐久性向上,西野　創一郎,茨城大学大学院
+s37-2,2712,s37,2,ステンレス箔材の抵抗シーム溶接における溶接速度の影響,吉川　誠也,ART-HIKARI
+s37-2,2712,s37,2,ステンレス箔材の抵抗シーム溶接における溶接速度の影響,荒谷　玲那,野上技研
+s37-2,2712,s37,2,ステンレス箔材の抵抗シーム溶接における溶接速度の影響,小山　紫温,茨城大学大学院
+s37-2,2712,s37,2,ステンレス箔材の抵抗シーム溶接における溶接速度の影響,西野　創一郎,茨城大学大学院
+s37-2,2712,s37,2,ステンレス箔材の抵抗シーム溶接における溶接速度の影響,大塚　智貴,茨城大学大学院
+s37-2,2712,s37,2,ステンレス箔材の抵抗シーム溶接における溶接速度の影響,野上　哲也,野上技研
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,伊藤　孝憲,日産アーク
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,稲葉　雅之,日産アーク
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,熊本　隆,日産アーク
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,戸田　裕之,九州大学
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,向井　絵美,日産アーク
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,佐田　侑樹,高輝度光科学研究センター
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,上椙　真之,高輝度光科学研究センター
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,宋　哲昊,日産アーク
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,竹内　晃久,高輝度光科学研究センター
+s37-3,2721,s37,3,Al-接着剤界面の引張試験中でのマルチスケールCT観察,藤原　比呂,九州大学
+s37-4,2730,s37,4,リチウムイオン電池環境におけるステンレス鋼の耐食性評価,三平　啓,日鉄ステンレス
+s37-4,2730,s37,4,リチウムイオン電池環境におけるステンレス鋼の耐食性評価,林　篤剛,日鉄ステンレス
+s37-4,2730,s37,4,リチウムイオン電池環境におけるステンレス鋼の耐食性評価,濱田　純一,日鉄ステンレス
+s37-5,2739,s37,5,ブレーキディスク用ステンレス鋼の摩擦摩耗特性,加藤　孝憲,日本製鉄
+s37-5,2739,s37,5,ブレーキディスク用ステンレス鋼の摩擦摩耗特性,吉澤　俊希,日鉄ステンレス
+s37-5,2739,s37,5,ブレーキディスク用ステンレス鋼の摩擦摩耗特性,阪山　由衣子,日本製鉄
+s37-5,2739,s37,5,ブレーキディスク用ステンレス鋼の摩擦摩耗特性,林　篤剛,日鉄ステンレス
+s37-5,2739,s37,5,ブレーキディスク用ステンレス鋼の摩擦摩耗特性,濱田　純一,日鉄ステンレス
+s37-6,2748,s37,6,Smart lightweight and performance solutions for structural parts by Tailor Rolled Blanks,Christoph Hahn,Muhr und Bender KG
+s37-6,2748,s37,6,Smart lightweight and performance solutions for structural parts by Tailor Rolled Blanks,Taranjeet Singh,Mubea Japan Co. ltd
+s38-1,2788,s38,1,中古部品・再生資源の越境移動と静脈ビジネスの新展開,浅妻　裕,北海学園大学
+s38-1,2788,s38,1,中古部品・再生資源の越境移動と静脈ビジネスの新展開,木村　眞実,長崎大学
+s38-2,2797,s38,2,エアテーブル選別機によるASRからの有価物の回収における選別成績についての調査,吉田　勝,東北公益文科大学
+s38-2,2797,s38,2,エアテーブル選別機によるASRからの有価物の回収における選別成績についての調査,古山　隆,東北公益文科大学
+s38-3,2806,s38,3,サーキュラーエコノミーにおける自動車リサイクルの未来：資源循環の新しい価値創造,宮川　英樹,ヴェオリア・ジャパン合同会社
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,永井　隆之,トヨタ自動車
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,岩田　隆道,豊田中央研究所
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,原　昌司,豊田中央研究所
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,高尾　尚史,豊田中央研究所
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,山田　大介,豊田中央研究所
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,小林　哲郎,豊田中央研究所
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,松本　光崇,産業技術総合研究所
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,石田　栄治,トヨタ自動車
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,増田　仁郎,トヨタ自動車
+s38-4,2815,s38,4,自動車のサーキュラーエコノミー指標の提案 第2報<br>-資源価値と資源循環の質を考慮したサーキュラーエコノミー指標の試算-,田原　聖隆,産業技術総合研究所
+s39-1,2855,s39,1,3次元燃料電池シミュレーションによるセル設計と性能・耐久性予測,高山　務,みずほリサーチ&amp;テクノロジーズ
+s39-1,2855,s39,1,3次元燃料電池シミュレーションによるセル設計と性能・耐久性予測,小宮山　敬介,みずほリサーチ&amp;テクノロジーズ
+s39-1,2855,s39,1,3次元燃料電池シミュレーションによるセル設計と性能・耐久性予測,菅原　瑠偉,みずほリサーチ&amp;テクノロジーズ
+s39-1,2855,s39,1,3次元燃料電池シミュレーションによるセル設計と性能・耐久性予測,塚本　貴志,みずほリサーチ&amp;テクノロジーズ
+s39-1,2855,s39,1,3次元燃料電池シミュレーションによるセル設計と性能・耐久性予測,辻村　一平,みずほリサーチ&amp;テクノロジーズ
+s39-2,2864,s39,2,PEFCの単セル評価における高温運転条件の影響,加賀谷　賢,堀場製作所
+s39-2,2864,s39,2,PEFCの単セル評価における高温運転条件の影響,金坂　浩行,技術研究組合FC-Cubic
+s39-2,2864,s39,2,PEFCの単セル評価における高温運転条件の影響,酒井　智一,トヨタ自動車
+s39-2,2864,s39,2,PEFCの単セル評価における高温運転条件の影響,日下部　弘樹,技術研究組合FC-Cubic
+s39-3,2873,s39,3,Comparison of multi-fuel cylinder head concepts for heavy duty engine running on alternative fuels with Charge Motion Design (CMD) process,Avnish Jagdeesh Dhongde,FEV Europe
+s39-3,2873,s39,3,Comparison of multi-fuel cylinder head concepts for heavy duty engine running on alternative fuels with Charge Motion Design (CMD) process,Bastian Morcinkowski,FEV Europe
+s39-3,2873,s39,3,Comparison of multi-fuel cylinder head concepts for heavy duty engine running on alternative fuels with Charge Motion Design (CMD) process,Dieter van der Put,FEV Group GmbH
+s39-3,2873,s39,3,Comparison of multi-fuel cylinder head concepts for heavy duty engine running on alternative fuels with Charge Motion Design (CMD) process,Li Zhengling,TME RWTH Aachen University
+s39-3,2873,s39,3,Comparison of multi-fuel cylinder head concepts for heavy duty engine running on alternative fuels with Charge Motion Design (CMD) process,Lukas Virnich,FEV Europe
+s39-3,2873,s39,3,Comparison of multi-fuel cylinder head concepts for heavy duty engine running on alternative fuels with Charge Motion Design (CMD) process,Max Mally,FEV Europe
+s39-3,2873,s39,3,Comparison of multi-fuel cylinder head concepts for heavy duty engine running on alternative fuels with Charge Motion Design (CMD) process,Moritz Lueckerath,TME RWTH Aachen University
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Axel Seiffert,IAV
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Florian Sobek,Fraunhofer Institut
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Hein Beier,IAV
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Hubertus Christian Ulmer,IAV
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Lorenz von Roemer,IAV
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Martin Weber,IAV
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Nils Bronder,IAV
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Thaddaeus Delebinski,IAV
+s39-4,2882,s39,4,H2 Internal Combustion Engines for Commercial Vehicles<br>-Increasing Power Density by Low Pressure Direct Injection-,Thomas Kemski,IAV
+s39-5,2891,s39,5,小型水冷式燃料電池システム開発,犬飼　亮弘,トヨタ紡織
+s39-5,2891,s39,5,小型水冷式燃料電池システム開発,荒井　安成,トヨタ紡織
+s39-5,2891,s39,5,小型水冷式燃料電池システム開発,市古　勇太,トヨタ紡織
+s39-5,2891,s39,5,小型水冷式燃料電池システム開発,中島　夏澄,トヨタ紡織
+s39-5,2891,s39,5,小型水冷式燃料電池システム開発,辻村　暁史,トヨタ紡織
+s39-5,2891,s39,5,小型水冷式燃料電池システム開発,土井　健介,トヨタ紡織
+s40-1,2931,s40,1,稼働データによる車載電池の健全度推定手法（第4報）,丸地　康平,東芝
+s40-1,2931,s40,1,稼働データによる車載電池の健全度推定手法（第4報）,山本　幸洋,東芝
+s40-1,2931,s40,1,稼働データによる車載電池の健全度推定手法（第4報）,波田野　寿昭,東芝
+s40-2,2940,s40,2,Demonstrating non-destructive safety diagnosis for lithium-ion battery modules based on charging curve analysis data,Hideki TSURUGA,JET
+s40-2,2940,s40,2,Demonstrating non-destructive safety diagnosis for lithium-ion battery modules based on charging curve analysis data,Keizoh HONDA,JET
+s40-2,2940,s40,2,Demonstrating non-destructive safety diagnosis for lithium-ion battery modules based on charging curve analysis data,Kenichiroh KOSHIKA,NTSEL
+s40-2,2940,s40,2,Demonstrating non-destructive safety diagnosis for lithium-ion battery modules based on charging curve analysis data,Tomokazu MORITA,TOSHIBA
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,加藤　維識,本田技術研究所
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,三枝　大城,本田技研工業
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,山田　直,トヨタ自動車
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,杉山　和靖,大阪大学
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,川村　隆文,数値流体力学コンサルティング
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,中島　聖,マツダ
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,渡村　友昭,東京大学
+s4-1,252,s4,1,ギヤ撹拌における各種計算法の比較(第2報)<br>-飛沫の予測精度に対する考察と実用的な改善方法の提案-,島田　勝,ジヤトコエンジニアリング
+s41-1,2980,s41,1,Smart Microgrid-Integrated Dynamic Fast Charging Station,Handong Li,UCL
+s41-1,2980,s41,1,Smart Microgrid-Integrated Dynamic Fast Charging Station,Mohammed A. Alharbi,Taibah University
+s41-1,2980,s41,1,Smart Microgrid-Integrated Dynamic Fast Charging Station,Saleh A. Ali,Newcastle University
+s41-1,2980,s41,1,Smart Microgrid-Integrated Dynamic Fast Charging Station,Volker Pickert,Newcastle University
+s41-3,2998,s41,3,450kW走行中充電インフラのバス高速輸送システム（BRT）への適用方法の研究,田宮　日奈,日本自動車研究所
+s41-3,2998,s41,3,450kW走行中充電インフラのバス高速輸送システム（BRT）への適用方法の研究,田島　孝光,本田技術研究所
+s41-3,2998,s41,3,450kW走行中充電インフラのバス高速輸送システム（BRT）への適用方法の研究,島村　和樹,日本自動車研究所
+s41-4,3007,s41,4,商用車における車載太陽光発電システムの実現可能性に関する研究<br>-小型配送車を対象とした太陽光発電システムの車載効果の見積もり-,紙屋　雄史,早稲田大学
+s41-4,3007,s41,4,商用車における車載太陽光発電システムの実現可能性に関する研究<br>-小型配送車を対象とした太陽光発電システムの車載効果の見積もり-,小林　王義,早稲田大学
+s41-4,3007,s41,4,商用車における車載太陽光発電システムの実現可能性に関する研究<br>-小型配送車を対象とした太陽光発電システムの車載効果の見積もり-,水野　英範,産業技術総合研究所
+s41-4,3007,s41,4,商用車における車載太陽光発電システムの実現可能性に関する研究<br>-小型配送車を対象とした太陽光発電システムの車載効果の見積もり-,大関　崇,産業技術総合研究所
+s41-4,3007,s41,4,商用車における車載太陽光発電システムの実現可能性に関する研究<br>-小型配送車を対象とした太陽光発電システムの車載効果の見積もり-,廣田　壽男,早稲田大学
+s41-4,3007,s41,4,商用車における車載太陽光発電システムの実現可能性に関する研究<br>-小型配送車を対象とした太陽光発電システムの車載効果の見積もり-,彭　エイケン,早稲田大学
+s41-4,3007,s41,4,商用車における車載太陽光発電システムの実現可能性に関する研究<br>-小型配送車を対象とした太陽光発電システムの車載効果の見積もり-,裴　帥,早稲田大学
+s4-2,261,s4,2,高回転トラクションドライブの研究<br>-大減速比実験とユニット構成-,山本　建,東海大学
+s4-2,261,s4,2,高回転トラクションドライブの研究<br>-大減速比実験とユニット構成-,賈　悦辰,東海大学
+s42-1,3047,s42,1,高速道路における走行中の間欠充電に適用するバッテリーの耐久試験方法,北条　善久,東洋電機製造
+s42-2,3056,s42,2,鉱山ダンプトラックのEV化におけるトロリー技術の実証実験,佐籐　隆之,日立建機株式会社
+s42-2,3056,s42,2,鉱山ダンプトラックのEV化におけるトロリー技術の実証実験,池田　純,日立建機株式会社
+s42-2,3056,s42,2,鉱山ダンプトラックのEV化におけるトロリー技術の実証実験,美濃島　俊和,日立建機株式会社
+s42-3,3065,s42,3,太陽光発電システム搭載EV（PVEV）評価ツールの開発,Pawita Bunme,産業技術総合研究所
+s42-3,3065,s42,3,太陽光発電システム搭載EV（PVEV）評価ツールの開発,水野　英範,産業技術総合研究所
+s42-3,3065,s42,3,太陽光発電システム搭載EV（PVEV）評価ツールの開発,大関　崇,産業技術総合研究所
+s42-3,3065,s42,3,太陽光発電システム搭載EV（PVEV）評価ツールの開発,髙島　工,産業技術総合研究所
+s42-4,3074,s42,4,The importance of ERS for COI2 reduction from road vehicles,Mats Alakula,Lund University
+s4-3,270,s4,3,Electrified Motorcycle Powertrains - Hybrid Concepts Paving the Way to Future Technologies,Christian Hubmann,AVL List
+s4-3,270,s4,3,Electrified Motorcycle Powertrains - Hybrid Concepts Paving the Way to Future Technologies,Christian Martin,AVL List
+s4-3,270,s4,3,Electrified Motorcycle Powertrains - Hybrid Concepts Paving the Way to Future Technologies,Gernot Fuckar,AVL List
+s4-3,270,s4,3,Electrified Motorcycle Powertrains - Hybrid Concepts Paving the Way to Future Technologies,Wolfgang Johann Schoeffmann,AVL List
+s43-1,3114,s43,1,高解像度LESによる壁面衝突ディーゼル火炎の熱伝達解析,角畑　徹,千葉大学
+s43-1,3114,s43,1,高解像度LESによる壁面衝突ディーゼル火炎の熱伝達解析,窪山　達也,千葉大学
+s43-1,3114,s43,1,高解像度LESによる壁面衝突ディーゼル火炎の熱伝達解析,森吉　泰生,千葉大学
+s43-1,3114,s43,1,高解像度LESによる壁面衝突ディーゼル火炎の熱伝達解析,木村　真,サステナブル・エンジン・リサーチセンター
+s43-2,3123,s43,2,過渡対応温調機を用いた車両熱マネジメントシステム実験手法の提案,伊関　博臣,堀場製作所
+s43-2,3123,s43,2,過渡対応温調機を用いた車両熱マネジメントシステム実験手法の提案,吉村　遼,堀場製作所
+s43-2,3123,s43,2,過渡対応温調機を用いた車両熱マネジメントシステム実験手法の提案,道北　俊行,堀場製作所
+s43-2,3123,s43,2,過渡対応温調機を用いた車両熱マネジメントシステム実験手法の提案,平井　誠治,堀場製作所
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Emir Yilmaz,Sophia University
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Kodai Kato,Sophia University
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Kota Suzuki,Sophia University
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Mayu Watanabe,Sophia University
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Minato Suzuki,Sophia University
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Mitsuhisa Ichiyanagi,Sophia University
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Shota Ishii,Sophia University
+s43-3,3132,s43,3,Comparison of Nucleate Flow Boiling Heat Transfer on Aluminum Heating Surface Using Distilled Water Ethylene Glycol Aqueous Solution and Long-Life Coolant for IC Engine Cooling System,Takashi Suzuki,Sophia University
+s43-4,3141,s43,4,構成機器をコンパクトに一体化したランキンサイクル発電機の開発<br>-第8報 金属製化と冷媒による実験-,大塚　賢哉,日本大学
+s43-4,3141,s43,4,構成機器をコンパクトに一体化したランキンサイクル発電機の開発<br>-第8報 金属製化と冷媒による実験-,中川　千種,日本大学
+s43-4,3141,s43,4,構成機器をコンパクトに一体化したランキンサイクル発電機の開発<br>-第8報 金属製化と冷媒による実験-,殿岡　奈々,日本大学
+s43-4,3141,s43,4,構成機器をコンパクトに一体化したランキンサイクル発電機の開発<br>-第8報 金属製化と冷媒による実験-,田中　勝之,日本大学
+s43-4,3141,s43,4,構成機器をコンパクトに一体化したランキンサイクル発電機の開発<br>-第8報 金属製化と冷媒による実験-,脇山　哲広,日本大学
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,加藤　大貴,日本大学
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,小櫃　竜太郎,日本大学
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,上遠野　和佳,日本大学
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,成毛　政貴,日本自動車研究所
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,大塚　賢哉,日本大学
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,田中　勝之,日本大学
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,北村　高明,日本自動車研究所
+s43-5,3150,s43,5,重量車のエンジン排熱を用いた5kW級ランキンサイクル発電機によるエネルギー回収の実験<br>-第1報　実験装置の構築と動作確認試験-,齋藤　真成,日本大学
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,Kishor Kumar Johari,産業技術総合研究所
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,Philipp Sauerschnig,産業技術総合研究所
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,宮田　全展,産業技術総合研究所
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,今里　和樹,産業技術総合研究所
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,山本　淳,産業技術総合研究所
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,成毛　政貴,日本自動車研究所
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,石田　敬雄,産業技術総合研究所
+s43-6,3159,s43,6,リーンバーンエンジン搭載ハイブリッド車のための熱電変換材料の開発,太田　道広,産業技術総合研究所
+s43-7,3168,s43,7,排ガスからの熱回収による熱電発電性能評価,見野　弘泰,東京電機大学
+s43-7,3168,s43,7,排ガスからの熱回収による熱電発電性能評価,小山　寿恵,東京電機大学
+s43-7,3168,s43,7,排ガスからの熱回収による熱電発電性能評価,染矢　聡,東京電機大学
+s44-1,3208,s44,1,タイヤ車外騒音の評価技術開発と発生メカニズム検討,宗　虎太郎,株式会社セキソー
+s44-1,3208,s44,1,タイヤ車外騒音の評価技術開発と発生メカニズム検討,谷本　隆一,株式会社セキソー
+s44-2,3217,s44,2,MBDを活用したPBN(Pass-By Noise)モデル構築(第2報)<br>-加速性能向上のためのHEV 1Dシステムモデルと連携したPBNモデル構築-,遠藤　剛,本田技研工業
+s44-2,3217,s44,2,MBDを活用したPBN(Pass-By Noise)モデル構築(第2報)<br>-加速性能向上のためのHEV 1Dシステムモデルと連携したPBNモデル構築-,岩瀬　裕夢,本田技研工業
+s44-2,3217,s44,2,MBDを活用したPBN(Pass-By Noise)モデル構築(第2報)<br>-加速性能向上のためのHEV 1Dシステムモデルと連携したPBNモデル構築-,緒方　健一郎,本田技研工業
+s44-2,3217,s44,2,MBDを活用したPBN(Pass-By Noise)モデル構築(第2報)<br>-加速性能向上のためのHEV 1Dシステムモデルと連携したPBNモデル構築-,中澤　信太,本田技研工業
+s44-2,3217,s44,2,MBDを活用したPBN(Pass-By Noise)モデル構築(第2報)<br>-加速性能向上のためのHEV 1Dシステムモデルと連携したPBNモデル構築-,鎮田　和哉,本田技研工業
+s44-3,3226,s44,3,A Hybrid BEM-SEA Approach to Assess and Mitigate AVAS-Induced Cabin Noise: Balancing Safety and Comfort,Massimiliano Calloni,ESI Group a part of Keysight Technologies
+s44-3,3226,s44,3,A Hybrid BEM-SEA Approach to Assess and Mitigate AVAS-Induced Cabin Noise: Balancing Safety and Comfort,Robert Fiedler,ESI Group a part of Keysight Technologies
+s44-4,3235,s44,4,部品公差による車両音感度分散範囲の高速予測手法開発,奥野　正嗣,日産自動車
+s44-4,3235,s44,4,部品公差による車両音感度分散範囲の高速予測手法開発,高橋　成光,日産自動車
+s44-4,3235,s44,4,部品公差による車両音感度分散範囲の高速予測手法開発,松岡　久祥,日産自動車
+s44-4,3235,s44,4,部品公差による車両音感度分散範囲の高速予測手法開発,星加　慧,日産自動車
+s44-4,3235,s44,4,部品公差による車両音感度分散範囲の高速予測手法開発,長島　弘幸,日産自動車
+s44-4,3235,s44,4,部品公差による車両音感度分散範囲の高速予測手法開発,内村　浩隆,日本CDH
+s44-5,3244,s44,5,Virtual Mount Design Framework for Component-Based TPA,Andrea Serni,Siemens Digital Industries Software
+s44-5,3244,s44,5,Virtual Mount Design Framework for Component-Based TPA,Domenico Minervini,Siemens Digital Industries Software
+s44-5,3244,s44,5,Virtual Mount Design Framework for Component-Based TPA,Theo Geluk,Siemens Digital Industries Software
+s44-6,3253,s44,6,Virtual Point Transformationを用いた実稼働時6自由度寄与分離手法について<br>-簡易自動車模型を用いた寄与分析-,吉田　準史,大阪工業大学
+s44-6,3253,s44,6,Virtual Point Transformationを用いた実稼働時6自由度寄与分離手法について<br>-簡易自動車模型を用いた寄与分析-,原　健太,大阪工業大学
+s45-1,3293,s45,1,聴覚的注意モデルによる情報伝達音の聴こえやすさ評価,井野　寿信,マツダ
+s45-1,3293,s45,1,聴覚的注意モデルによる情報伝達音の聴こえやすさ評価,大杉　郁代,マツダ
+s45-1,3293,s45,1,聴覚的注意モデルによる情報伝達音の聴こえやすさ評価,中谷　裕紀,マツダ
+s45-1,3293,s45,1,聴覚的注意モデルによる情報伝達音の聴こえやすさ評価,渡邊　雅之,マツダ
+s45-1,3293,s45,1,聴覚的注意モデルによる情報伝達音の聴こえやすさ評価,萬　菜穂子,マツダ
+s45-2,3302,s45,2,乗用車空調音におけるSD法による音質評価,高尾　秀男,セキソー
+s45-3,3311,s45,3,エンジン背景音を用いたピストン打音評価技術の開発,菊池　正和,マツダ
+s45-3,3311,s45,3,エンジン背景音を用いたピストン打音評価技術の開発,山本　彩斗,マツダ
+s45-3,3311,s45,3,エンジン背景音を用いたピストン打音評価技術の開発,松岡　和洋,マツダ
+s45-3,3311,s45,3,エンジン背景音を用いたピストン打音評価技術の開発,森　恒寛,マツダ
+s45-3,3311,s45,3,エンジン背景音を用いたピストン打音評価技術の開発,中西　潤二郎,マツダ
+s45-3,3311,s45,3,エンジン背景音を用いたピストン打音評価技術の開発,野中　康宏,マツダ
+s45-4,3320,s45,4,Subjective Ride Comfort Evaluation Based on CAE Simulation Results,Rabah Hadjit,ESI
+s46-1,3360,s46,1,Next generation xEV modular platforms powered by ProteanDrive In-Wheel Motor,Stephen Lambert,Protean Electric
+s46-2,3369,s46,2,Optimization of laminated stacks for electrified vehicle drives,Andreas Herzberger,Robert Bosch
+s46-2,3369,s46,2,Optimization of laminated stacks for electrified vehicle drives,Benny Seitzinger,Bosch Transmission Technology BV
+s46-2,3369,s46,2,Optimization of laminated stacks for electrified vehicle drives,Emile Kruijswijk,Bosch Transmission Technology BV
+s46-2,3369,s46,2,Optimization of laminated stacks for electrified vehicle drives,Francis van der Sluis,Bosch Transmission Technology BV
+s46-2,3369,s46,2,Optimization of laminated stacks for electrified vehicle drives,Oleg Alexandrov,Bosch Transmission Technology BV
+s46-2,3369,s46,2,Optimization of laminated stacks for electrified vehicle drives,Sander de Vet,Bosch Transmission Technology BV
+s46-3,3378,s46,3,連続出力向上を達成するコイル浸漬油冷技術の開発,戸谷　章人,Astemo
+s46-3,3378,s46,3,連続出力向上を達成するコイル浸漬油冷技術の開発,後藤　英明,Astemo
+s46-3,3378,s46,3,連続出力向上を達成するコイル浸漬油冷技術の開発,高橋　暁史,Astemo
+s46-3,3378,s46,3,連続出力向上を達成するコイル浸漬油冷技術の開発,板谷　隆樹,Astemo
+s46-4,3387,s46,4,Impact of Advanced Control Techniques on Electromagnetic Torque Generation Using a Multiphysics Simulation,Carlos Moya,Applus IDIADA
+s46-4,3387,s46,4,Impact of Advanced Control Techniques on Electromagnetic Torque Generation Using a Multiphysics Simulation,Daniela de-Lima,Applus IDIADA
+s46-4,3387,s46,4,Impact of Advanced Control Techniques on Electromagnetic Torque Generation Using a Multiphysics Simulation,Francisco Ramiro Ulloa-Herrera,Applus IDIADA
+s46-4,3387,s46,4,Impact of Advanced Control Techniques on Electromagnetic Torque Generation Using a Multiphysics Simulation,Javier Arturo Corea-Araujo,Applus IDIADA
+s46-4,3387,s46,4,Impact of Advanced Control Techniques on Electromagnetic Torque Generation Using a Multiphysics Simulation,Kuntal Mandal,Universitat Rovira i Virgili
+s46-4,3387,s46,4,Impact of Advanced Control Techniques on Electromagnetic Torque Generation Using a Multiphysics Simulation,Xavier Genaro-Munoz,Applus IDIADA
+s46-5,3396,s46,5,A Review on Inverter Testing Methodologies for Electric Vehicle Industry,Francisco Ulloa-Herrera,Applus IDIADA
+s46-5,3396,s46,5,A Review on Inverter Testing Methodologies for Electric Vehicle Industry,Javier Arturo Corea-Araujo,Applus IDIADA
+s46-5,3396,s46,5,A Review on Inverter Testing Methodologies for Electric Vehicle Industry,Xavier Genaro-Munoz,Applus IDIADA
+s47-1,3436,s47,1,電動化機器を搭載したxEVの効率的なHILS検証手法について<br>--因果モデルを用いたリアルタイム検証--,黒川　和彦,MCOR
+s47-1,3436,s47,1,電動化機器を搭載したxEVの効率的なHILS検証手法について<br>--因果モデルを用いたリアルタイム検証--,塚原　賢祐,MCOR
+s47-1,3436,s47,1,電動化機器を搭載したxEVの効率的なHILS検証手法について<br>--因果モデルを用いたリアルタイム検証--,矢島　祐二,MCOR
+s47-2,3445,s47,2,電動車冷却システムにおけるポンプ起動の効率化技術,山本　武,株式会社アイシン
+s47-2,3445,s47,2,電動車冷却システムにおけるポンプ起動の効率化技術,小野坂　直城,株式会社アイシン
+s47-3,3454,s47,3,充電機能を統合した電気自動車用eAxleの性能向上,梓沢　慶介,本田技術研究所
+s47-3,3454,s47,3,充電機能を統合した電気自動車用eAxleの性能向上,久保田　芳永,本田技術研究所
+s47-3,3454,s47,3,充電機能を統合した電気自動車用eAxleの性能向上,轟　拓海,本田技術研究所
+s47-3,3454,s47,3,充電機能を統合した電気自動車用eAxleの性能向上,大矢　聡義,本田技術研究所
+s47-3,3454,s47,3,充電機能を統合した電気自動車用eAxleの性能向上,中富　奏明,本田技術研究所
+s47-3,3454,s47,3,充電機能を統合した電気自動車用eAxleの性能向上,内藤　直也,本田技術研究所
+s47-3,3454,s47,3,充電機能を統合した電気自動車用eAxleの性能向上,二村　圭哉,本田技術研究所
+s47-4,3463,s47,4,電界結合方式による複数台のAGVへの走行中ワイヤレス給電,岩本　藤行,ミライズテクノロジーズ
+s47-4,3463,s47,4,電界結合方式による複数台のAGVへの走行中ワイヤレス給電,近藤　尚弥,ミライズテクノロジーズ
+s47-4,3463,s47,4,電界結合方式による複数台のAGVへの走行中ワイヤレス給電,笹谷　卓也,ミライズテクノロジーズ
+s47-4,3463,s47,4,電界結合方式による複数台のAGVへの走行中ワイヤレス給電,柴田　貴行,ミライズテクノロジーズ
+s47-4,3463,s47,4,電界結合方式による複数台のAGVへの走行中ワイヤレス給電,平野　哲夫,ミライズテクノロジーズ
+s48-1,3493,s48,1,A Research for AI driven Advanced Performance Evaluation of Exterior Closure System,BYUNG SUNG PARK,Hyundai Motor
+s48-1,3493,s48,1,A Research for AI driven Advanced Performance Evaluation of Exterior Closure System,MINHYUNG BYUN,Hyundai Motor
+s48-1,3493,s48,1,A Research for AI driven Advanced Performance Evaluation of Exterior Closure System,SOONHO HER,Hyundai Motor
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,安岡　志朗,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,伊藤　祐太,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,山下　裕矢,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,森國　洋平,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,深尾　勇也,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,菅井　友駿,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,西川　幸治,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,谷口　真潮,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,池内　大貴,トヨタ自動車
+s48-2,3502,s48,2,3次元形状生成AIの解釈性に基づく自動車空力開発の検討,土山　稔,トヨタ自動車
+s48-3,3511,s48,3,Tesla Cybertruck Aerodynamics - A fully automated reverse engineering methodology using 3D Scanning and OpenFOAM,Nikola Majksner,AirShaper
+s48-3,3511,s48,3,Tesla Cybertruck Aerodynamics - A fully automated reverse engineering methodology using 3D Scanning and OpenFOAM,Wouter Remmerie,AirShaper
+s48-4,3520,s48,4,6 Bar Link Operation Analysis Using Multi-body Dynamics,Jaehyun Seo,DAEDONG HI-LEX
+s48-4,3520,s48,4,6 Bar Link Operation Analysis Using Multi-body Dynamics,Kihyun Choi,Hyundai Motors Namyang Laboratory
+s48-4,3520,s48,4,6 Bar Link Operation Analysis Using Multi-body Dynamics,Minsu Kim,DAEDONG HI-LEX
+s48-4,3520,s48,4,6 Bar Link Operation Analysis Using Multi-body Dynamics,Sungwon Hong,DAEDONG HI-LEX
+s48-4,3520,s48,4,6 Bar Link Operation Analysis Using Multi-body Dynamics,woosik Yoon,DAEDONG HI-LEX
+s48-5,3529,s48,5,ディスクブレーキの引きずりトルク低減に関する考察 （第2報）,井上　卓巳,アドヴィックス
+s48-5,3529,s48,5,ディスクブレーキの引きずりトルク低減に関する考察 （第2報）,宮原　直也,アドヴィックス
+s48-5,3529,s48,5,ディスクブレーキの引きずりトルク低減に関する考察 （第2報）,山崎　悠平,アドヴィックス
+s48-5,3529,s48,5,ディスクブレーキの引きずりトルク低減に関する考察 （第2報）,清水　貴之,アドヴィックス
+s48-6,3538,s48,6,Establishment of target aero drag and investment criteria considering vehicle characteristics,KWANG CHAN KO,Hyundai Motor
+s48-6,3538,s48,6,Establishment of target aero drag and investment criteria considering vehicle characteristics,WOOKHYUN HAN,Hyundai Motor
+s49-1,3568,s49,1,Development Of Indoor Lighting Optimization Through Customer Preference Clinic,DAESEON LEE,Hyundai Motor
+s49-2,3577,s49,2,格納式ステアリングコラムにおける剛性不足とNVH改善のためのリニアベアリング適応,Herbert Erhardt,SCHAEFFLER Technologies
+s49-2,3577,s49,2,格納式ステアリングコラムにおける剛性不足とNVH改善のためのリニアベアリング適応,Matthias Beck,SCHAEFFLER Technologies
+s49-2,3577,s49,2,格納式ステアリングコラムにおける剛性不足とNVH改善のためのリニアベアリング適応,Seryas Mohammad,SCHAEFFLER Technologies
+s49-2,3577,s49,2,格納式ステアリングコラムにおける剛性不足とNVH改善のためのリニアベアリング適応,湯　文珊,シェフラージャパン
+s49-3,3586,s49,3,Seat Comfort Strategy considering High Performance Vehicle Package Factors,Mert Kocoglu,Hyundai Motor Europe Technical Center
+s49-3,3586,s49,3,Seat Comfort Strategy considering High Performance Vehicle Package Factors,Peter Classen,Hyundai Motor Europe Technical Center
+s49-3,3586,s49,3,Seat Comfort Strategy considering High Performance Vehicle Package Factors,Sebastian Schumann,Hyundai Motor Europe Technical Center
+s49-3,3586,s49,3,Seat Comfort Strategy considering High Performance Vehicle Package Factors,Sunwoo Choi,Hyundai Motor
+s49-3,3586,s49,3,Seat Comfort Strategy considering High Performance Vehicle Package Factors,Thomas Schenke,Hyundai Motor Europe Technical Center
+s49-4,3595,s49,4,Impact Energy Absorption and Safety Evaluation of Glass Fiber Reinforced Plastic Composite Leaf Springs for Automotive Applications,SOO SIK CHUNG,Hyundai Motor
+s49-5,3604,s49,5,A Study on the Multifunctional Protection Bumper cover of Autonomous Driving Sensor,HONGHEUI LEE,Hyundai Motor
+s50-1,3644,s50,1,側面衝突事故時の車両の回転挙動を考慮したΔV算出方法の検討,安藤　貴裕,トヨタ自動車
+s50-1,3644,s50,1,側面衝突事故時の車両の回転挙動を考慮したΔV算出方法の検討,吉田　朋巳,トヨタ自動車
+s50-1,3644,s50,1,側面衝突事故時の車両の回転挙動を考慮したΔV算出方法の検討,勝間田　静江,トヨタ自動車
+s50-1,3644,s50,1,側面衝突事故時の車両の回転挙動を考慮したΔV算出方法の検討,棚瀬　昇,トヨタ自動車
+s50-1,3644,s50,1,側面衝突事故時の車両の回転挙動を考慮したΔV算出方法の検討,長岡　靖,トヨタ自動車
+s50-2,3653,s50,2,深層学習による車両損壊程度の自動検知に関する研究,Giulio Ponte,アデレード大学
+s50-2,3653,s50,2,深層学習による車両損壊程度の自動検知に関する研究,Martion Elsegood,アデレード大学
+s50-2,3653,s50,2,深層学習による車両損壊程度の自動検知に関する研究,Sam Doecke,アデレード大学
+s50-2,3653,s50,2,深層学習による車両損壊程度の自動検知に関する研究,久保田　和広,日本大学
+s50-2,3653,s50,2,深層学習による車両損壊程度の自動検知に関する研究,西本　哲也,日本大学
+s50-2,3653,s50,2,深層学習による車両損壊程度の自動検知に関する研究,中尾　賢人,日本大学
+s50-2,3653,s50,2,深層学習による車両損壊程度の自動検知に関する研究,本村　友一,日本医科大学
+s50-3,3662,s50,3,How does pre-crash environment affect injury risk? Injury prediction and analysis based on graph neural network,Fusako Sato,JARI
+s50-3,3662,s50,3,How does pre-crash environment affect injury risk? Injury prediction and analysis based on graph neural network,JUNHAO WEI,Institute of Science Tokyo
+s50-3,3662,s50,3,How does pre-crash environment affect injury risk? Injury prediction and analysis based on graph neural network,Yusuke Miyazaki,Institute of Science Tokyo
+s50-4,3671,s50,4,Investigation of Severe Injury Probability Prediction Models by Body Parts Through Decision Tree-Based Machine Learning Approach,Fusako Sato,JARI
+s50-4,3671,s50,4,Investigation of Severe Injury Probability Prediction Models by Body Parts Through Decision Tree-Based Machine Learning Approach,Haruhiro Fukushima,Institute of Science Tokyo
+s50-4,3671,s50,4,Investigation of Severe Injury Probability Prediction Models by Body Parts Through Decision Tree-Based Machine Learning Approach,YIMENG MEI,Institute of Science Tokyo
+s50-4,3671,s50,4,Investigation of Severe Injury Probability Prediction Models by Body Parts Through Decision Tree-Based Machine Learning Approach,Yusuke Miyazaki,Institute of Science Tokyo
+s5-1,310,s5,1,湿式多板クラッチの高回転における引き摺りトルク上昇の検討（第3報）,為貝　仁志,マツダ
+s5-1,310,s5,1,湿式多板クラッチの高回転における引き摺りトルク上昇の検討（第3報）,吉末　知弘,マツダ
+s5-1,310,s5,1,湿式多板クラッチの高回転における引き摺りトルク上昇の検討（第3報）,胡本　博史,マツダ
+s51-1,3701,s51,1,コロナ患者の移送をEV車で実施する際の換気量の研究（その4）,押野　幸一,無
+s51-2,3710,s51,2,Enhancing Vehicle Safety Through AI-based Motion Prediction and Drivable Space Estimation,Emilia Silvas,Netherlands Organisation for Applied Scientific Research
+s51-2,3710,s51,2,Enhancing Vehicle Safety Through AI-based Motion Prediction and Drivable Space Estimation,Koichi Kawaguchi,TNO Japan
+s51-2,3710,s51,2,Enhancing Vehicle Safety Through AI-based Motion Prediction and Drivable Space Estimation,Manuel Munoz Sanchez (Eindhoven University of Technology,TU/e
+s51-2,3710,s51,2,Enhancing Vehicle Safety Through AI-based Motion Prediction and Drivable Space Estimation,Robin Smit (TNO,Netherlands Organisation for Applied Scientific Research
+s51-3,3719,s51,3,車両デザイン検討のための自然言語駆動型3Dデザイン生成技術の研究,伊藤　修,本田技研工業
+s51-3,3719,s51,3,車両デザイン検討のための自然言語駆動型3Dデザイン生成技術の研究,佐伯　晋,本田技研工業
+s51-3,3719,s51,3,車両デザイン検討のための自然言語駆動型3Dデザイン生成技術の研究,中川　善和,本田技研工業
+s51-3,3719,s51,3,車両デザイン検討のための自然言語駆動型3Dデザイン生成技術の研究,白石　淳,本田技研工業
+s51-3,3719,s51,3,車両デザイン検討のための自然言語駆動型3Dデザイン生成技術の研究,片桐　章彦,本田技研工業
+s51-4,3728,s51,4,EU landscape for safety assessment of Connected and Automated Driving,Olaf Op den Camp,TNO
+s5-2,319,s5,2,駆動モータ用ベアリングの電食未然防止設計,桑原　隆宏,日産自動車
+s5-2,319,s5,2,駆動モータ用ベアリングの電食未然防止設計,竹本　怜史,日産自動車
+s52-1,3768,s52,1,貨物運送事業における商用電動車の普及に対する課題となる外的要因の調査分析,三好　正太,自動車技術総合機構
+s52-1,3768,s52,1,貨物運送事業における商用電動車の普及に対する課題となる外的要因の調査分析,小林　雅行,環境優良車普及機構
+s52-1,3768,s52,1,貨物運送事業における商用電動車の普及に対する課題となる外的要因の調査分析,杉本　岳史,環境優良車普及機構
+s52-1,3768,s52,1,貨物運送事業における商用電動車の普及に対する課題となる外的要因の調査分析,長谷川　智紀,自動車技術総合機構
+s52-2,3777,s52,2,低速車両における経路追従制御（第3報）,Kirill Peljuh,FUTU-RE(フューチャー
+s52-2,3777,s52,2,低速車両における経路追従制御（第3報）,土屋　査大,FUTU-RE(フューチャー
+s52-3,3786,s52,3,電動小型低速車両(LLV)における加速・減速時の乗員挙動と主観評価,甲斐　学,ヤマハ発動機
+s52-3,3786,s52,3,電動小型低速車両(LLV)における加速・減速時の乗員挙動と主観評価,青木　宏文,名古屋大学
+s52-3,3786,s52,3,電動小型低速車両(LLV)における加速・減速時の乗員挙動と主観評価,大隅　宗紘,ヤマハ発動機
+s52-3,3786,s52,3,電動小型低速車両(LLV)における加速・減速時の乗員挙動と主観評価,大庭　裕也,ヤマハ発動機
+s52-3,3786,s52,3,電動小型低速車両(LLV)における加速・減速時の乗員挙動と主観評価,米川　隆,名古屋大学
+s52-3,3786,s52,3,電動小型低速車両(LLV)における加速・減速時の乗員挙動と主観評価,名切　末晴,名古屋大学
+s52-4,3795,s52,4,Development of a Container-Based Yocto Build System for an Infotainment SW Platform,Joonhyung Kim,Hyundai Motor
+s5-3,328,s5,3,金属Vベルト式CVTの定常条件下でのプーリ間滑り率に及ぼす変速比の影響<br>-ー走行軌跡および相対ピッチ角の変化ー-,小武内　清貴,同志社大学
+s5-3,328,s5,3,金属Vベルト式CVTの定常条件下でのプーリ間滑り率に及ぼす変速比の影響<br>-ー走行軌跡および相対ピッチ角の変化ー-,松田　涼汰,同志社大学大学院
+s5-3,328,s5,3,金属Vベルト式CVTの定常条件下でのプーリ間滑り率に及ぼす変速比の影響<br>-ー走行軌跡および相対ピッチ角の変化ー-,大窪　和也,同志社大学
+s53-1,3835,s53,1,動的死角がある場面や自転車を追い越す場面での注意深いドライバの運転行動,児島　亨,自動車技術総合機構
+s53-1,3835,s53,1,動的死角がある場面や自転車を追い越す場面での注意深いドライバの運転行動,森崎　憲治,自動車技術総合機構
+s53-1,3835,s53,1,動的死角がある場面や自転車を追い越す場面での注意深いドライバの運転行動,真鍋　裕輝,自動車技術総合機構
+s53-1,3835,s53,1,動的死角がある場面や自転車を追い越す場面での注意深いドライバの運転行動,北田　幸一,自動車技術総合機構
+s53-2,3844,s53,2,実車と没入型ドライビングシミュレータにおける交差点右折時の視認行動の評価,岩瀬　勉,群馬大学 / SUBARU
+s53-2,3844,s53,2,実車と没入型ドライビングシミュレータにおける交差点右折時の視認行動の評価,吉田　壮徹,SUBARU
+s53-2,3844,s53,2,実車と没入型ドライビングシミュレータにおける交差点右折時の視認行動の評価,香西　俊彦,群馬大学 / SUBARU
+s53-2,3844,s53,2,実車と没入型ドライビングシミュレータにおける交差点右折時の視認行動の評価,佐藤　健一,SUBARU
+s53-2,3844,s53,2,実車と没入型ドライビングシミュレータにおける交差点右折時の視認行動の評価,武井　優人,群馬大学
+s53-2,3844,s53,2,実車と没入型ドライビングシミュレータにおける交差点右折時の視認行動の評価,福田　悠人,群馬大学
+s53-2,3844,s53,2,実車と没入型ドライビングシミュレータにおける交差点右折時の視認行動の評価,野尻　日向,群馬大学
+s53-3,3853,s53,3,PLATEAU 3D 都市モデルを用いた追突事故防止教育用ドライビングシミュレータの改良,宮崎　恒志,九州産業大学大学院
+s53-3,3853,s53,3,PLATEAU 3D 都市モデルを用いた追突事故防止教育用ドライビングシミュレータの改良,隅田　康明,九州産業大学
+s53-3,3853,s53,3,PLATEAU 3D 都市モデルを用いた追突事故防止教育用ドライビングシミュレータの改良,合志　和晃,九州産業大学
+s53-3,3853,s53,3,PLATEAU 3D 都市モデルを用いた追突事故防止教育用ドライビングシミュレータの改良,松永　勝也,九州大学
+s53-3,3853,s53,3,PLATEAU 3D 都市モデルを用いた追突事故防止教育用ドライビングシミュレータの改良,林　政喜,九州産業大学
+s53-4,3862,s53,4,ドライバの頭部移動によるミラー視界拡大範囲の分析,五十嵐　智貴,日本自動車工業会
+s53-4,3862,s53,4,ドライバの頭部移動によるミラー視界拡大範囲の分析,細川　崇,日本自動車研究所
+s53-4,3862,s53,4,ドライバの頭部移動によるミラー視界拡大範囲の分析,平尾　章成,芝浦工業大学
+s53-5,3871,s53,5,ペダル踏み間違い発生メカニズムとしての不適切なスキーマと注意欠損の相互作用,伊藤　誠,筑波大学
+s53-5,3871,s53,5,ペダル踏み間違い発生メカニズムとしての不適切なスキーマと注意欠損の相互作用,下鳥　翔平,筑波大学
+s53-5,3871,s53,5,ペダル踏み間違い発生メカニズムとしての不適切なスキーマと注意欠損の相互作用,佐藤　稔久,産業技術総合研究所
+s53-5,3871,s53,5,ペダル踏み間違い発生メカニズムとしての不適切なスキーマと注意欠損の相互作用,齊藤　裕一,筑波大学
+s53-6,3880,s53,6,飲酒の運転に対する影響評価,伊藤　隆文,デンソー
+s53-6,3880,s53,6,飲酒の運転に対する影響評価,山岡　将綺,デンソー
+s53-6,3880,s53,6,飲酒の運転に対する影響評価,山高　大乗,デンソー
+s53-6,3880,s53,6,飲酒の運転に対する影響評価,中村　典雅,デンソー
+s53-7,3889,s53,7,潜在リスクに対するドライバの構え行動を促す情報提供,河内　泰司,株式会社デンソー 先端技術研究所
+s53-7,3889,s53,7,潜在リスクに対するドライバの構え行動を促す情報提供,金森　等,名古屋大学
+s53-7,3889,s53,7,潜在リスクに対するドライバの構え行動を促す情報提供,原田　あすか,名古屋大学
+s53-7,3889,s53,7,潜在リスクに対するドライバの構え行動を促す情報提供,田中　貴紘,名古屋大学
+s53-7,3889,s53,7,潜在リスクに対するドライバの構え行動を促す情報提供,浜田　康司,株式会社デンソー 先端技術研究所
+s53-7,3889,s53,7,潜在リスクに対するドライバの構え行動を促す情報提供,野田　早織,株式会社デンソー 先端技術研究所
+s5-4,337,s5,4,駆動系浸炭部品におけるオーステナイト粒径の異常成長要因の影響度検討,伊藤　靖朗,ジヤトコ
+s5-4,337,s5,4,駆動系浸炭部品におけるオーステナイト粒径の異常成長要因の影響度検討,加藤　豪,ジヤトコ
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,Swarn Singh Rathour,日立製作所
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,横山　篤,日立Astemo
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,高僧　美樹,日立Astemo
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,佐藤　宏樹,日立Astemo
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,瀬戸　信治,日立製作所
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,前田　健太,日立製作所
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,田代　直之,日立製作所
+s54-1,3929,s54,1,駐車支援システムの違和感低減に向けた駐車傾向の個人適合及び操舵アシスト,都賀　大輔,日立Astemo
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,DANIEL GABRIEL,日立製作所
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,伊藤　哲司,日立Astemo
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,稲葉　龍,日立製作所
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,今井　正人,日立製作所
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,小森谷　佑一,日立Astemo
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,土屋　舜太郎,日立製作所
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,豊田　英弘,日立Astemo
+s54-2,3938,s54,2,自動運転による狭路すれ違いのための対向車進行軌跡予測手法および軌道計画技術の開発,櫻井　諒,日立Astemo
+s54-3,3947,s54,3,機会制約付きモデル予測制御を用いた進路変更可否判断のための軌道生成技術,大倉　優一,三菱電機
+s54-3,3947,s54,3,機会制約付きモデル予測制御を用いた進路変更可否判断のための軌道生成技術,富永　健太,三菱電機
+s54-3,3947,s54,3,機会制約付きモデル予測制御を用いた進路変更可否判断のための軌道生成技術,北野　弘明,三菱電機
+s5-5,346,s5,5,ベイジアンネットワークによる駆動系浸炭部品の異常粒成長発生予測,井上　純哉,東京大学
+s5-5,346,s5,5,ベイジアンネットワークによる駆動系浸炭部品の異常粒成長発生予測,加藤　豪,ジヤトコ
+s5-5,346,s5,5,ベイジアンネットワークによる駆動系浸炭部品の異常粒成長発生予測,吉田　拓未,エムアイシックス
+s5-5,346,s5,5,ベイジアンネットワークによる駆動系浸炭部品の異常粒成長発生予測,山下　翼,エムアイシックス
+s5-5,346,s5,5,ベイジアンネットワークによる駆動系浸炭部品の異常粒成長発生予測,小島　秀平,エムアイシックス
+s5-5,346,s5,5,ベイジアンネットワークによる駆動系浸炭部品の異常粒成長発生予測,水野　朗,ジヤトコ
+s5-5,346,s5,5,ベイジアンネットワークによる駆動系浸炭部品の異常粒成長発生予測,前田　誠,ジヤトコ
+s55-1,3987,s55,1,石油連盟－日本自動車工業会間のCO2低減に関する共同研究（AOIプロジェクト）について<br>-（第3報）-,菊池　勉,日産自動車
+s55-1,3987,s55,1,石油連盟－日本自動車工業会間のCO2低減に関する共同研究（AOIプロジェクト）について<br>-（第3報）-,金子　タカシ,ENEOS
+s55-1,3987,s55,1,石油連盟－日本自動車工業会間のCO2低減に関する共同研究（AOIプロジェクト）について<br>-（第3報）-,佐野　貴司,いすゞ自動車
+s55-1,3987,s55,1,石油連盟－日本自動車工業会間のCO2低減に関する共同研究（AOIプロジェクト）について<br>-（第3報）-,山口　勝彦,トヨタ自動車
+s55-1,3987,s55,1,石油連盟－日本自動車工業会間のCO2低減に関する共同研究（AOIプロジェクト）について<br>-（第3報）-,小代　寛範,出光興産
+s55-1,3987,s55,1,石油連盟－日本自動車工業会間のCO2低減に関する共同研究（AOIプロジェクト）について<br>-（第3報）-,菅野　秀昭,ENEOS
+s55-1,3987,s55,1,石油連盟－日本自動車工業会間のCO2低減に関する共同研究（AOIプロジェクト）について<br>-（第3報）-,林　倫,トヨタ自動車
+s55-2,3996,s55,2,AOIプロジェクト燃料を使った希釈・希薄燃焼時のWLTC走行時の車両燃費予測,王　志遠,千葉大学
+s55-2,3996,s55,2,AOIプロジェクト燃料を使った希釈・希薄燃焼時のWLTC走行時の車両燃費予測,窪山　達也,千葉大学
+s55-2,3996,s55,2,AOIプロジェクト燃料を使った希釈・希薄燃焼時のWLTC走行時の車両燃費予測,徐　福国,千葉大学
+s55-2,3996,s55,2,AOIプロジェクト燃料を使った希釈・希薄燃焼時のWLTC走行時の車両燃費予測,森吉　泰生,千葉大学
+s55-2,3996,s55,2,AOIプロジェクト燃料を使った希釈・希薄燃焼時のWLTC走行時の車両燃費予測,田中　光太郎,茨城大学
+s55-3,4005,s55,3,ペンテン，エタノール，イソオクタン予混合乱流火炎の伝播特性,Ekenechukwu Chijioke Okafor,九州大学
+s55-3,4005,s55,3,ペンテン，エタノール，イソオクタン予混合乱流火炎の伝播特性,吉川　友梧,九州大学
+s55-3,4005,s55,3,ペンテン，エタノール，イソオクタン予混合乱流火炎の伝播特性,前山　紘史,九州大学
+s55-3,4005,s55,3,ペンテン，エタノール，イソオクタン予混合乱流火炎の伝播特性,片岡　嵩都,九州大学
+s55-3,4005,s55,3,ペンテン，エタノール，イソオクタン予混合乱流火炎の伝播特性,北川　敏明,九州大学
+s55-4,4014,s55,4,エタノール着火抑制作用のベース燃料依存性に関する衝撃波管研究,高橋　和夫,上智大学
+s55-4,4014,s55,4,エタノール着火抑制作用のベース燃料依存性に関する衝撃波管研究,三好　明,広島大学大学院
+s55-4,4014,s55,4,エタノール着火抑制作用のベース燃料依存性に関する衝撃波管研究,杉浦　里玖,上智大学大学院
+s55-4,4014,s55,4,エタノール着火抑制作用のベース燃料依存性に関する衝撃波管研究,浜崎　智大,上智大学大学院
+s55-4,4014,s55,4,エタノール着火抑制作用のベース燃料依存性に関する衝撃波管研究,平井　涼平,上智大学大学院
+s55-4,4014,s55,4,エタノール着火抑制作用のベース燃料依存性に関する衝撃波管研究,里川　健,上智大学大学院
+s55-5,4023,s55,5,含酸素燃料を添加した軽質オレフィンを含むガソリンサロゲート燃料の層流燃焼速度,伊藤　祐槻,大阪公立大学
+s55-5,4023,s55,5,含酸素燃料を添加した軽質オレフィンを含むガソリンサロゲート燃料の層流燃焼速度,水谷　太久,大阪公立大学
+s55-5,4023,s55,5,含酸素燃料を添加した軽質オレフィンを含むガソリンサロゲート燃料の層流燃焼速度,瀬川　大資,大阪公立大学
+s55-5,4023,s55,5,含酸素燃料を添加した軽質オレフィンを含むガソリンサロゲート燃料の層流燃焼速度,川西　風冴,大阪府立大学
+s55-5,4023,s55,5,含酸素燃料を添加した軽質オレフィンを含むガソリンサロゲート燃料の層流燃焼速度,増井　健斗,大阪公立大学
+s55-5,4023,s55,5,含酸素燃料を添加した軽質オレフィンを含むガソリンサロゲート燃料の層流燃焼速度,片岡　秀文,大阪公立大学
+s55-6,4032,s55,6,パラフィン系燃料を用いた燃料性状の大型圧縮着火エンジンの燃焼および排出ガス特性に及ぼす影響,篠崎　俊秋,新エィシーイー
+s55-6,4032,s55,6,パラフィン系燃料を用いた燃料性状の大型圧縮着火エンジンの燃焼および排出ガス特性に及ぼす影響,辛　秉柱,新エィシーイー
+s55-6,4032,s55,6,パラフィン系燃料を用いた燃料性状の大型圧縮着火エンジンの燃焼および排出ガス特性に及ぼす影響,内田　登,新エィシーイー
+s56-1,4072,s56,1,電気自動車の導入に伴うO3とPM2.5の地表面濃度への影響<br>-ヒートアイランド緩和効果の重要性とヒト健康リスク評価-,井原　智彦,東京大学大学院
+s56-1,4072,s56,1,電気自動車の導入に伴うO3とPM2.5の地表面濃度への影響<br>-ヒートアイランド緩和効果の重要性とヒト健康リスク評価-,秦　寛夫,産業技術総合研究所
+s56-1,4072,s56,1,電気自動車の導入に伴うO3とPM2.5の地表面濃度への影響<br>-ヒートアイランド緩和効果の重要性とヒト健康リスク評価-,水嶋　教文,産業技術総合研究所
+s56-2,4081,s56,2,自動車給油時における燃料タンク内圧が空気巻き込み現象に与える影響とその算出モデル,Juan C. Gonzalez Palencia,群馬大学大学院理工学府
+s56-2,4081,s56,2,自動車給油時における燃料タンク内圧が空気巻き込み現象に与える影響とその算出モデル,横山　昇太,群馬大学大学院理工学府
+s56-2,4081,s56,2,自動車給油時における燃料タンク内圧が空気巻き込み現象に与える影響とその算出モデル,岩川　季樹,群馬大学大学院理工学府
+s56-2,4081,s56,2,自動車給油時における燃料タンク内圧が空気巻き込み現象に与える影響とその算出モデル,荒木　幹也,群馬大学大学院理工学府
+s56-2,4081,s56,2,自動車給油時における燃料タンク内圧が空気巻き込み現象に与える影響とその算出モデル,山口　慶喜,群馬大学大学院理工学府
+s56-3,4090,s56,3,コールドスタート排出ガス規制対応重量車からのPN排出挙動,岡部　順,数理計画
+s56-3,4090,s56,3,コールドスタート排出ガス規制対応重量車からのPN排出挙動,今野　秀徳,東計エンジニアリング
+s56-3,4090,s56,3,コールドスタート排出ガス規制対応重量車からのPN排出挙動,佐藤　厚,数理計画
+s56-3,4090,s56,3,コールドスタート排出ガス規制対応重量車からのPN排出挙動,山田　裕之,東京電機大学
+s56-3,4090,s56,3,コールドスタート排出ガス規制対応重量車からのPN排出挙動,城　陽也,数理計画
+s56-3,4090,s56,3,コールドスタート排出ガス規制対応重量車からのPN排出挙動,大島　夏瑞,東京電機大学
+s56-4,4099,s56,4,Brake Emission Reduction Approaches under the impact of EU7,Christof Danner,AVL List GmbH Graz
+s56-4,4099,s56,4,Brake Emission Reduction Approaches under the impact of EU7,Kinzo Takahashi,AVL Japan K.K.
+s56-4,4099,s56,4,Brake Emission Reduction Approaches under the impact of EU7,Toru Nishizawa,AVL Japan K.K.
+s56-5,4108,s56,5,欧州新規制に対応した非排気ブレーキ粒子エミッション計測システムの開発,近藤　謙次,HORIBA Europe GmbH
+s57-1,4148,s57,1,A simulative investigation for transient engine development involving methanol and ammonia fuel blends,Bhawandeep Sharma,Guangdong Technion Israel Institute of Technology
+s57-1,4148,s57,1,A simulative investigation for transient engine development involving methanol and ammonia fuel blends,Madan Kumar,Guangdong Technion Israel Institute of Technology
+s57-2,4157,s57,2,エタノール含有燃料を用いた要素技術開発,伊藤　佑樹,SUBARU
+s57-2,4157,s57,2,エタノール含有燃料を用いた要素技術開発,岩下　亮,SUBARU
+s57-2,4157,s57,2,エタノール含有燃料を用いた要素技術開発,高橋　賢羽,SUBARU
+s57-2,4157,s57,2,エタノール含有燃料を用いた要素技術開発,志岐　昌美,SUBARU
+s57-2,4157,s57,2,エタノール含有燃料を用いた要素技術開発,松岡　祥平,SUBARU
+s57-2,4157,s57,2,エタノール含有燃料を用いた要素技術開発,清野　高央,SUBARU
+s57-2,4157,s57,2,エタノール含有燃料を用いた要素技術開発,中山　智裕,SUBARU
+s57-3,4166,s57,3,リアルタイム燃料改質を用いた副室式希薄ガソリン燃焼システムの多気筒実証,金子　誠,千葉大学
+s57-3,4166,s57,3,リアルタイム燃料改質を用いた副室式希薄ガソリン燃焼システムの多気筒実証,窪山　達也,千葉大学
+s57-3,4166,s57,3,リアルタイム燃料改質を用いた副室式希薄ガソリン燃焼システムの多気筒実証,山田　敏生,㈱サステナブル・エンジン・リサーチセンター
+s57-3,4166,s57,3,リアルタイム燃料改質を用いた副室式希薄ガソリン燃焼システムの多気筒実証,森吉　泰生,千葉大学
+s57-4,4175,s57,4,小型2ストローク対向ピストン型パワーユニットの研究,山崎　良明,日本大学大学院
+s57-4,4175,s57,4,小型2ストローク対向ピストン型パワーユニットの研究,大川原　育未,日本大学
+s57-4,4175,s57,4,小型2ストローク対向ピストン型パワーユニットの研究,大滝　夕介,日本大学大学院
+s57-4,4175,s57,4,小型2ストローク対向ピストン型パワーユニットの研究,渡邊　操,日本大学
+s57-4,4175,s57,4,小型2ストローク対向ピストン型パワーユニットの研究,飯島　晃良,日本大学
+s57-4,4175,s57,4,小型2ストローク対向ピストン型パワーユニットの研究,福島　惇平,日本大学大学院
+s57-4,4175,s57,4,小型2ストローク対向ピストン型パワーユニットの研究,劉　金茹,日本大学大学院
+s58-1,4215,s58,1,液体合成燃料およびOMEの燃焼における熱効率向上とスモーク低減を図るためのインジェクターの最適化,山本　寛也,北海道大学工学院
+s58-1,4215,s58,1,液体合成燃料およびOMEの燃焼における熱効率向上とスモーク低減を図るためのインジェクターの最適化,柴田　元,北海道大学工学院
+s58-1,4215,s58,1,液体合成燃料およびOMEの燃焼における熱効率向上とスモーク低減を図るためのインジェクターの最適化,小川　英之,北海道大学工学院
+s58-1,4215,s58,1,液体合成燃料およびOMEの燃焼における熱効率向上とスモーク低減を図るためのインジェクターの最適化,蒋　子健,北海道大学工学院
+s58-1,4215,s58,1,液体合成燃料およびOMEの燃焼における熱効率向上とスモーク低減を図るためのインジェクターの最適化,田中　柊輔,北海道大学工学院
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Marcus Gohl,APL Automobil-Prueftechnik Landau GmbH
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Mathias Braun,APL Automobil-Prueftechnik Landau GmbH
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Michael Guenthner,Rheinland-Pfaelzische Technische Universitaet
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Peter Scholl,TotalEnergies Lubrifiants SA
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Philipp Emanuel Jung,Rheinland-Pfaelzische Technische Universitaet
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Pierre Chapelot,TotalEnergies Lubrifiants SA
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Robert Wulff,APL Automobil-Prueftechnik Landau GmbH
+s58-2,4224,s58,2,Influence of the oil formulation on the oil consumption mechanisms and the emission behavior of hydrogen combustion engines,Thorsten Fuchs,Rheinland-Pfaelzische Technische Universitaet
+s58-3,4233,s58,3,軽油組成や蒸留性状がPM生成に及ぼす影響に関する実験的検討,香取　広平,出光興産
+s58-3,4233,s58,3,軽油組成や蒸留性状がPM生成に及ぼす影響に関する実験的検討,瀬尾　昌裕,出光興産
+s58-3,4233,s58,3,軽油組成や蒸留性状がPM生成に及ぼす影響に関する実験的検討,長谷川　勉,出光興産
+s58-3,4233,s58,3,軽油組成や蒸留性状がPM生成に及ぼす影響に関する実験的検討,髙橋　剛,出光興産
+s58-4,4242,s58,4,ディーゼル代替アルコール拡散燃焼技術（第1報）<br>-着火手段の比較および最小火種要件-,近藤　照明,豊田中央研究所
+s58-4,4242,s58,4,ディーゼル代替アルコール拡散燃焼技術（第1報）<br>-着火手段の比較および最小火種要件-,植田　玲子,豊田中央研究所
+s58-4,4242,s58,4,ディーゼル代替アルコール拡散燃焼技術（第1報）<br>-着火手段の比較および最小火種要件-,政所　良行,豊田中央研究所
+s58-4,4242,s58,4,ディーゼル代替アルコール拡散燃焼技術（第1報）<br>-着火手段の比較および最小火種要件-,西川　一明,豊田中央研究所
+s58-4,4242,s58,4,ディーゼル代替アルコール拡散燃焼技術（第1報）<br>-着火手段の比較および最小火種要件-,冬頭　孝之,豊田中央研究所
+s58-4,4242,s58,4,ディーゼル代替アルコール拡散燃焼技術（第1報）<br>-着火手段の比較および最小火種要件-,福井　健二,豊田中央研究所
+s58-4,4242,s58,4,ディーゼル代替アルコール拡散燃焼技術（第1報）<br>-着火手段の比較および最小火種要件-,脇坂　佳史,豊田中央研究所
+s58-5,4251,s58,5,ディーゼル代替アルコール拡散燃焼技術（第2報）<br>-メタノール単一燃料によるパイロット点火・メイン拡散燃焼-,近藤　照明,豊田中央研究所
+s58-5,4251,s58,5,ディーゼル代替アルコール拡散燃焼技術（第2報）<br>-メタノール単一燃料によるパイロット点火・メイン拡散燃焼-,植田　玲子,豊田中央研究所
+s58-5,4251,s58,5,ディーゼル代替アルコール拡散燃焼技術（第2報）<br>-メタノール単一燃料によるパイロット点火・メイン拡散燃焼-,政所　良行,豊田中央研究所
+s58-5,4251,s58,5,ディーゼル代替アルコール拡散燃焼技術（第2報）<br>-メタノール単一燃料によるパイロット点火・メイン拡散燃焼-,西川　一明,豊田中央研究所
+s58-5,4251,s58,5,ディーゼル代替アルコール拡散燃焼技術（第2報）<br>-メタノール単一燃料によるパイロット点火・メイン拡散燃焼-,冬頭　孝之,豊田中央研究所
+s58-5,4251,s58,5,ディーゼル代替アルコール拡散燃焼技術（第2報）<br>-メタノール単一燃料によるパイロット点火・メイン拡散燃焼-,福井　健二,豊田中央研究所
+s58-5,4251,s58,5,ディーゼル代替アルコール拡散燃焼技術（第2報）<br>-メタノール単一燃料によるパイロット点火・メイン拡散燃焼-,脇坂　佳史,豊田中央研究所
+s58-6,4260,s58,6,吸気バルブデポジットに影響するガソリン成分の特定,Henry Du,Lubrizol Management
+s58-6,4260,s58,6,吸気バルブデポジットに影響するガソリン成分の特定,戸邊　祥太,SUBARU
+s59-1,4300,s59,1,ウルトラファインバブルを含むエンジン油がピストン系摩擦損失低減に与える効果<br>-シリンダボア面性状及び潤滑油の粘度変化と摩擦低減の関係-,岩田　拓実,東京都市大学大学院
+s59-1,4300,s59,1,ウルトラファインバブルを含むエンジン油がピストン系摩擦損失低減に与える効果<br>-シリンダボア面性状及び潤滑油の粘度変化と摩擦低減の関係-,及川　昌訓,東京都市大学 総合研究所 HEET
+s59-1,4300,s59,1,ウルトラファインバブルを含むエンジン油がピストン系摩擦損失低減に与える効果<br>-シリンダボア面性状及び潤滑油の粘度変化と摩擦低減の関係-,三原　雄司,東京都市大学 総合研究所 HEET
+s59-1,4300,s59,1,ウルトラファインバブルを含むエンジン油がピストン系摩擦損失低減に与える効果<br>-シリンダボア面性状及び潤滑油の粘度変化と摩擦低減の関係-,星野　秀介,東京都市大学大学院
+s59-1,4300,s59,1,ウルトラファインバブルを含むエンジン油がピストン系摩擦損失低減に与える効果<br>-シリンダボア面性状及び潤滑油の粘度変化と摩擦低減の関係-,堀場　海,東京都市大学大学院
+s59-2,4309,s59,2,ウルトラファインバブルを含むエンジン油がエンジン軸受の摩擦低減に与える効果<br>-発生密度およびオイル粘度の影響-,岩田　拓実,東京都市大学大学院
+s59-2,4309,s59,2,ウルトラファインバブルを含むエンジン油がエンジン軸受の摩擦低減に与える効果<br>-発生密度およびオイル粘度の影響-,及川　昌訓,東京都市大学 総合研究所 HEET
+s59-2,4309,s59,2,ウルトラファインバブルを含むエンジン油がエンジン軸受の摩擦低減に与える効果<br>-発生密度およびオイル粘度の影響-,三原　雄司,東京都市大学 総合研究所 HEET
+s59-2,4309,s59,2,ウルトラファインバブルを含むエンジン油がエンジン軸受の摩擦低減に与える効果<br>-発生密度およびオイル粘度の影響-,星野　秀介,東京都市大学大学院
+s59-2,4309,s59,2,ウルトラファインバブルを含むエンジン油がエンジン軸受の摩擦低減に与える効果<br>-発生密度およびオイル粘度の影響-,堀場　海,東京都市大学大学院
+s59-3,4318,s59,3,ピストンスカート形状が摺動部の油膜体積におよぼす影響,伊東　明美,東京都市大学
+s59-3,4318,s59,3,ピストンスカート形状が摺動部の油膜体積におよぼす影響,山下　健一,いすゞ中央研究所
+s59-3,4318,s59,3,ピストンスカート形状が摺動部の油膜体積におよぼす影響,石川　泰裕,東京都市大学
+s59-3,4318,s59,3,ピストンスカート形状が摺動部の油膜体積におよぼす影響,又吉　琉翔,東京都市大学
+s59-4,4327,s59,4,水素エンジンにおいて乳化したエンジンオイルの水分蒸発特性に関する研究,伊東　明美,東京都市大学
+s59-4,4327,s59,4,水素エンジンにおいて乳化したエンジンオイルの水分蒸発特性に関する研究,市村　凌裕,東京都市大学
+s59-4,4327,s59,4,水素エンジンにおいて乳化したエンジンオイルの水分蒸発特性に関する研究,本宮　一稀,東京都市大学
+s59-4,4327,s59,4,水素エンジンにおいて乳化したエンジンオイルの水分蒸発特性に関する研究,檜山　大輔,東京都市大学
+s59-5,4336,s59,5,再精製基油を用いた自動車用低粘度省燃費エンジン油の検討,羽生田　清,シェルルブリカンツジャパン
+s59-5,4336,s59,5,再精製基油を用いた自動車用低粘度省燃費エンジン油の検討,佐川　琢円,シェルルブリカンツジャパン
+s59-5,4336,s59,5,再精製基油を用いた自動車用低粘度省燃費エンジン油の検討,大塚　彩乃,シェルルブリカンツジャパン
+s59-5,4336,s59,5,再精製基油を用いた自動車用低粘度省燃費エンジン油の検討,渡部　裕太,シェルルブリカンツジャパン
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,加藤　悠志,ENEOS株式会社
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,玉野　篤央,トヨタ自動車
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,江龍　翔瑚,ENEOS株式会社
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,山守　一雄,トヨタ自動車
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,植松　裕太,トヨタ自動車
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,須藤　淳一,トヨタ自動車
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,石崎　超矢,トヨタ自動車
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,奈良　俊佑,トヨタ自動車
+s59-6,4345,s59,6,省燃費フラット粘度オイル JASO GLV-2油 0W-16の開発,平野　聡伺,トヨタ自動車
+s59-7,4354,s59,7,低粘度EVフルードにおける添加剤の変質と摩擦特性の関係,荒木　祥和,日産アーク
+s59-7,4354,s59,7,低粘度EVフルードにおける添加剤の変質と摩擦特性の関係,沼田　俊充,日産アーク
+s59-7,4354,s59,7,低粘度EVフルードにおける添加剤の変質と摩擦特性の関係,中村　清隆,日産アーク
+s59-7,4354,s59,7,低粘度EVフルードにおける添加剤の変質と摩擦特性の関係,藤井　由利子,日産アーク
+s60-1,4394,s60,1,デジタル認証やカーボンニュートラルへの支援技術<br>-デジタル認証プロトコルにおけるシミュレーション・セットアップ-,JSOL,""
+s60-1,4394,s60,1,デジタル認証やカーボンニュートラルへの支援技術<br>-デジタル認証プロトコルにおけるシミュレーション・セットアップ-,デジタルツインズ,""
+s60-1,4394,s60,1,デジタル認証やカーボンニュートラルへの支援技術<br>-デジタル認証プロトコルにおけるシミュレーション・セットアップ-,岡村　昌浩,(株
+s60-1,4394,s60,1,デジタル認証やカーボンニュートラルへの支援技術<br>-デジタル認証プロトコルにおけるシミュレーション・セットアップ-,加藤　利次,同志社大学
+s60-1,4394,s60,1,デジタル認証やカーボンニュートラルへの支援技術<br>-デジタル認証プロトコルにおけるシミュレーション・セットアップ-,辻　公壽,(株
+s60-1,4394,s60,1,デジタル認証やカーボンニュートラルへの支援技術<br>-デジタル認証プロトコルにおけるシミュレーション・セットアップ-,齋藤　恒洋,AGC(株
+s60-2,4403,s60,2,デジタルツインによるバーチャルテストとそれを用いたデジタル認証への取り組みII<br>-包括的CO2削減と新たなものづくりの仕組み-,岡村　昌浩,株式会社 JSOL
+s60-2,4403,s60,2,デジタルツインによるバーチャルテストとそれを用いたデジタル認証への取り組みII<br>-包括的CO2削減と新たなものづくりの仕組み-,加藤　利次,同志社大学
+s60-2,4403,s60,2,デジタルツインによるバーチャルテストとそれを用いたデジタル認証への取り組みII<br>-包括的CO2削減と新たなものづくりの仕組み-,辻　公壽,デジタルツインズ
+s60-2,4403,s60,2,デジタルツインによるバーチャルテストとそれを用いたデジタル認証への取り組みII<br>-包括的CO2削減と新たなものづくりの仕組み-,齊藤　恒洋,AGC
+s60-3,4412,s60,3,暗号化ハッシュ関数を用いたモデルトレーサビリティーに関する検討と提案,岡村　昌浩,JSOL
+s60-3,4412,s60,3,暗号化ハッシュ関数を用いたモデルトレーサビリティーに関する検討と提案,加藤　利次,同志社大学
+s60-3,4412,s60,3,暗号化ハッシュ関数を用いたモデルトレーサビリティーに関する検討と提案,辻　公壽,デジタルツインズ
+s60-3,4412,s60,3,暗号化ハッシュ関数を用いたモデルトレーサビリティーに関する検討と提案,野山　英人,三菱重工サーマルシステムズ
+s60-3,4412,s60,3,暗号化ハッシュ関数を用いたモデルトレーサビリティーに関する検討と提案,齊藤　恒洋,AGC
+s60-4,4421,s60,4,EV車両モデルを用いた自動車ガラスのOCCに関する検討と提案（第2報）<br>-EVキャビン熱モデルによるデジタル認証プロトコルのPOC-,岡村　昌浩,JSOL
+s60-4,4421,s60,4,EV車両モデルを用いた自動車ガラスのOCCに関する検討と提案（第2報）<br>-EVキャビン熱モデルによるデジタル認証プロトコルのPOC-,加藤　利次,同志社大学
+s60-4,4421,s60,4,EV車両モデルを用いた自動車ガラスのOCCに関する検討と提案（第2報）<br>-EVキャビン熱モデルによるデジタル認証プロトコルのPOC-,辻　公壽,デジタルツインズ
+s60-4,4421,s60,4,EV車両モデルを用いた自動車ガラスのOCCに関する検討と提案（第2報）<br>-EVキャビン熱モデルによるデジタル認証プロトコルのPOC-,野山　英人,三菱重工サーマルシステムズ
+s60-4,4421,s60,4,EV車両モデルを用いた自動車ガラスのOCCに関する検討と提案（第2報）<br>-EVキャビン熱モデルによるデジタル認証プロトコルのPOC-,齊藤　恒洋,AGC
+s60-5,4430,s60,5,電動化車両における，インバータ，モータの各設計変更に伴うCN（Carbon Neutral）の相互影響予測,岩月　健,アイシン
+s60-5,4430,s60,5,電動化車両における，インバータ，モータの各設計変更に伴うCN（Carbon Neutral）の相互影響予測,辻　公壽,デジタルツインズ
+s60-5,4430,s60,5,電動化車両における，インバータ，モータの各設計変更に伴うCN（Carbon Neutral）の相互影響予測,有本　志峰,日立Astemo
+s60-6,4439,s60,6,マルチツールをオンライン連成するCo-Simulation環境の構築（第6報）<br>-機械学習を用いた1Dサーマルプラントモデルのサロゲートモデル構築-,高畑　智規,本田技研工業
+s60-6,4439,s60,6,マルチツールをオンライン連成するCo-Simulation環境の構築（第6報）<br>-機械学習を用いた1Dサーマルプラントモデルのサロゲートモデル構築-,緒方　健一郎,本田技研工業
+s60-6,4439,s60,6,マルチツールをオンライン連成するCo-Simulation環境の構築（第6報）<br>-機械学習を用いた1Dサーマルプラントモデルのサロゲートモデル構築-,小出　景二郎,本田技研工業
+s60-6,4439,s60,6,マルチツールをオンライン連成するCo-Simulation環境の構築（第6報）<br>-機械学習を用いた1Dサーマルプラントモデルのサロゲートモデル構築-,田中　浩平,本田技研工業
+s60-6,4439,s60,6,マルチツールをオンライン連成するCo-Simulation環境の構築（第6報）<br>-機械学習を用いた1Dサーマルプラントモデルのサロゲートモデル構築-,渡部　一晃,本田技研工業
+s6-1,386,s6,1,高速度赤外線カメラを用いたディーゼルエンジンピストン表面の時系列温度分布計測,宮下　和也,いすゞ中央研究所
+s6-1,386,s6,1,高速度赤外線カメラを用いたディーゼルエンジンピストン表面の時系列温度分布計測,古川　伸哉,いすゞ中央研究所
+s6-1,386,s6,1,高速度赤外線カメラを用いたディーゼルエンジンピストン表面の時系列温度分布計測,小澤　恒,いすゞ中央研究所
+s6-1,386,s6,1,高速度赤外線カメラを用いたディーゼルエンジンピストン表面の時系列温度分布計測,石井　義範,いすゞ中央研究所
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,稲葉　雅司,デンソー
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,向山　大索,ルビコン
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,江上　孝夫,ACテクノロジーズ
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,篠田　卓也,デンソー
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,上田　雅生,シーメンス
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,池田　佳子,東芝デバイス&amp;ストレージ
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,中溝　裕己,東京科学大学
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,土方　亘,東京科学大学
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,藤田　英明,東京科学大学
+s61-1,4479,s61,1,エレメカ連成1Dモデルを用いたTier1，Tier2サプライヤの連携による回路解析手法の精度検証,有賀　善紀,コーア
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,安井　龍太,東京科学大学
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,稲葉　雅司,デンソー
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,橋本　一成,デンソー
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,向山　大索,ルビコン
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,江上　孝夫,ACテクノロジーズ
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,篠田　卓也,デンソー
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,上田　雅生,シーメンス
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,池田　佳子,東芝デバイス＆テクノロジーズ
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,伏信　一慶,東京科学大学
+s61-2,4488,s61,2,MBDを利用した放熱材料配置のロバスト設計の精度検証,有賀　善紀,KOA
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,稲葉　雅司,デンソー
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,橋本　一成,デンソー
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,向山　大索,ルビコン
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,江上　孝夫,ACテクノロジーズ
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,山本　真義,名古屋大学
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,篠田　卓也,デンソー
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,上田　雅生,シーメンス
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,城ノ口　秀樹,名古屋工業大学
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,池田　佳子,東芝デバイス＆ストレージ
+s61-3,4497,s61,3,低温でのアクチュエータ駆動実機評価 - アルミ電解コンデンサ低温特性の影響調査 -,有賀　善紀,KOA
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,稲葉　雅司,デンソー
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,向山　大索,ルビコン
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,江上　孝夫,ACテクノロジーズ
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,篠田　卓也,デンソー
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,上田　雅生,シーメンス
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,城ノ口　秀樹,名古屋工業大学
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,池田　佳子,東芝デバイスアンドストレージ
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,中溝　裕己,東京科学大学
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,武井　春樹,シーメンス
+s61-4,4506,s61,4,MBDによるTier1 Tier2連携のための抵抗器及び基板モデリング,有賀　善紀,KOA
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,稲葉　雅司,デンソー
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,橋本　一成,デンソー
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,向山　大索,ルビコン
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,江上　孝夫,ACテクノロジーズ株式会社
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,篠田　卓也,デンソー
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,上田　雅生,シーメンス
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,城ノ口　秀樹,名古屋工業大学
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,池田　佳子,東芝デバイス＆ストレージ
+s61-5,4515,s61,5,Tier1 Tier2間のMBD連携の為の半導体モデル精度の影響とアクチュエーター駆動回路動作への適用検討,有賀　善紀,KOA
+s6-2,395,s6,2,ディーゼルエンジンにおける筒内水噴射を用いたNOx低減ストラテジー（第2報）<br>-筒内水成層コンセプトの高負荷条件への適用-,稲垣　和久,豊田中央研究所
+s6-2,395,s6,2,ディーゼルエンジンにおける筒内水噴射を用いたNOx低減ストラテジー（第2報）<br>-筒内水成層コンセプトの高負荷条件への適用-,河合　謹,豊田自動織機
+s6-2,395,s6,2,ディーゼルエンジンにおける筒内水噴射を用いたNOx低減ストラテジー（第2報）<br>-筒内水成層コンセプトの高負荷条件への適用-,近藤　照明,豊田中央研究所
+s6-2,395,s6,2,ディーゼルエンジンにおける筒内水噴射を用いたNOx低減ストラテジー（第2報）<br>-筒内水成層コンセプトの高負荷条件への適用-,西川　一明,豊田中央研究所
+s62-1,4555,s62,1,社会と技術の関係から技術者倫理を再定義する,三木　則尚,慶應義塾大学理工学部機械工学科
+s62-2,4564,s62,2,シナリオを用いた自律走行車におけるマイクロ倫理の特性,伊藤　昌夫,ニルソフトウェア
+s62-3,4573,s62,3,交通事故統計データからみた一般道路における高速暴走事故の危険運転性の評価<br>-高速暴走車両の人身傷害への危険性の交通事故統計データによる推測-,関根　康史,福山大学
+s62-4,4582,s62,4,運転者の認知能力に応じた支援コンセプトの導出,岡田　健太,マツダ
+s62-4,4582,s62,4,運転者の認知能力に応じた支援コンセプトの導出,山崎　陽,マツダ
+s62-4,4582,s62,4,運転者の認知能力に応じた支援コンセプトの導出,大林　弘宗,マツダ
+s62-4,4582,s62,4,運転者の認知能力に応じた支援コンセプトの導出,道田　奈々江,マツダ
+s62-4,4582,s62,4,運転者の認知能力に応じた支援コンセプトの導出,本田　正徳,マツダ
+s62-4,4582,s62,4,運転者の認知能力に応じた支援コンセプトの導出,鈴木　邦典,マツダ
+s6-3,404,s6,3,噴孔オフセットノズルを用いた高圧縮比ディーゼル機関の熱効率向上,向山　智之,新エィシーイー
+s6-3,404,s6,3,噴孔オフセットノズルを用いた高圧縮比ディーゼル機関の熱効率向上,内田　登,新エィシーイー
+s63-1,4622,s63,1,自動二輪車の排ガスに含まれる二酸化炭素の直接回収技術に関する研究,植西　徹,北見工業大学
+s63-1,4622,s63,1,自動二輪車の排ガスに含まれる二酸化炭素の直接回収技術に関する研究,平尾　桃菜,北見工業大学
+s63-2,4631,s63,2,車載カーボンリサイクル技術に関する研究,植西　徹,北見工業大学
+s63-2,4631,s63,2,車載カーボンリサイクル技術に関する研究,平尾　桃菜,北見工業大学
+s63-3,4640,s63,3,物理吸着法によるエンジン排気からのCO₂分離・回収<br>-ガソリンエンジンとディーゼルエンジンの排気特性の違いがCO₂の吸着・脱離特性に及ぼす影響-,野内　忠則,静岡理工科大学
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,伊藤　実,キャタラー
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,間所　和彦,ダイハツ工業
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,玉木　竜太郎,ダイハツ工業
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,江原　達哉,ダイハツ工業
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,今西　孝昌,ダイハツ工業
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,篠崎　哲也,キャタラー
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,小川　亮一,キャタラー
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,松田　千尋,ダイハツ工業
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,島村　遼一,ダイハツ工業
+s63-4,4649,s63,4,プラズマとHC吸着材を用いた排ガス後処理システムの開発,内藤　一哉,ダイハツ工業
+s63-5,4658,s63,5,三元触媒ポーラス粒子メンブレンフィルターにおける分子拡散による反応促進機構,花村　克悟,科学技術振興機構
+s63-5,4658,s63,5,三元触媒ポーラス粒子メンブレンフィルターにおける分子拡散による反応促進機構,渡邉　摩理子,上智大学
+s63-6,4667,s63,6,車両シミュレーションに適用するDPFモデルの開発とDPF再生制御の検討（第2報）,山田　裕之,東京電機大学
+s63-6,4667,s63,6,車両シミュレーションに適用するDPFモデルの開発とDPF再生制御の検討（第2報）,水嶋　教文,産業技術総合研究所
+s63-6,4667,s63,6,車両シミュレーションに適用するDPFモデルの開発とDPF再生制御の検討（第2報）,長谷川　堅大,東京電機大学大学院
+s63-6,4667,s63,6,車両シミュレーションに適用するDPFモデルの開発とDPF再生制御の検討（第2報）,木村　汰知,東京電機大学大学院
+s6-4,413,s6,4,ディーゼル機関の高圧縮比下（高雰囲気密度場）における噴霧内濃度分布と壁面干渉に関するモデル解析,吉川　稜人,同志社大学大学院
+s6-4,413,s6,4,ディーゼル機関の高圧縮比下（高雰囲気密度場）における噴霧内濃度分布と壁面干渉に関するモデル解析,松村　恵理子,同志社大学
+s6-4,413,s6,4,ディーゼル機関の高圧縮比下（高雰囲気密度場）における噴霧内濃度分布と壁面干渉に関するモデル解析,千田　二郎,同志社大学
+s6-4,413,s6,4,ディーゼル機関の高圧縮比下（高雰囲気密度場）における噴霧内濃度分布と壁面干渉に関するモデル解析,保野　優輝,同志社大学大学院
+s64-1,4707,s64,1,Modeling of gasoline particulate filters with combined use of membrane and catalyst coatings,Dimitrios Karamitros,Emisia SA
+s64-1,4707,s64,1,Modeling of gasoline particulate filters with combined use of membrane and catalyst coatings,Elias Mylonidis,Emisia SA
+s64-1,4707,s64,1,Modeling of gasoline particulate filters with combined use of membrane and catalyst coatings,Grigorios Koltsakis,Aristrotle University Thessaloniki
+s64-2,4716,s64,2,Development of optimized GPF performances based on GPF Model,Hyungjun Kim,Hyundai Motor
+s64-2,4716,s64,2,Development of optimized GPF performances based on GPF Model,Jiho Cho,Hyundai Motor
+s64-2,4716,s64,2,Development of optimized GPF performances based on GPF Model,Sangmin Lee,Hyundai Motor
+s64-2,4716,s64,2,Development of optimized GPF performances based on GPF Model,Sungmu Choi,Hyundai Motor
+s64-3,4725,s64,3,2-D Numerical Modeling on the Urea SCR Catalyst Installed in a Diesel Engine,Fuka Yoshida,Waseda University
+s64-3,4725,s64,3,2-D Numerical Modeling on the Urea SCR Catalyst Installed in a Diesel Engine,Jin Kusaka,Waseda University
+s64-4,4734,s64,4,PIV-DDMを用いた尿素SCRシステムにおける噴霧液滴挙動のシミュレーションと性能予測,小野　丈,東海大学
+s64-4,4734,s64,4,PIV-DDMを用いた尿素SCRシステムにおける噴霧液滴挙動のシミュレーションと性能予測,川本　裕樹,東海大学
+s64-4,4734,s64,4,PIV-DDMを用いた尿素SCRシステムにおける噴霧液滴挙動のシミュレーションと性能予測,竹内　那智,東海大学
+s64-4,4734,s64,4,PIV-DDMを用いた尿素SCRシステムにおける噴霧液滴挙動のシミュレーションと性能予測,奈良　祥太朗,東海大学
+s64-4,4734,s64,4,PIV-DDMを用いた尿素SCRシステムにおける噴霧液滴挙動のシミュレーションと性能予測,福島　直哉,東海大学
+s64-4,4734,s64,4,PIV-DDMを用いた尿素SCRシステムにおける噴霧液滴挙動のシミュレーションと性能予測,野原　徹雄,東海大学
+s64-4,4734,s64,4,PIV-DDMを用いた尿素SCRシステムにおける噴霧液滴挙動のシミュレーションと性能予測,落合　成行,東海大学
+s6-5,422,s6,5,圧縮着火機関における噴霧－潤滑油膜壁面干渉過程のモデリング,松村　恵理子,同志社大学
+s6-5,422,s6,5,圧縮着火機関における噴霧－潤滑油膜壁面干渉過程のモデリング,西村　佳那子,同志社大学大学院
+s6-5,422,s6,5,圧縮着火機関における噴霧－潤滑油膜壁面干渉過程のモデリング,中岡　翔斗,同志社大学大学院
+s6-5,422,s6,5,圧縮着火機関における噴霧－潤滑油膜壁面干渉過程のモデリング,中田　悠希,同志社大学大学院
+s65-1,4774,s65,1,双方向電源システムを活用した車載バッテリ耐久性評価に関する効率的な試験方法の開発,高橋　利道,明電舎
+s65-1,4774,s65,1,双方向電源システムを活用した車載バッテリ耐久性評価に関する効率的な試験方法の開発,風見　泰希,菊水電子工業
+s65-2,4783,s65,2,点火時期を遅角した場合の質量燃焼割合50%クランク角度と指圧波形中の低次周波数成分との関係,長島　慶一,本田技術研究所
+s65-2,4783,s65,2,点火時期を遅角した場合の質量燃焼割合50%クランク角度と指圧波形中の低次周波数成分との関係,土屋　一雄,明治大学
+s65-3,4792,s65,3,直噴ガソリンエンジンの冷間および希釈希薄燃焼における予混合乱流火炎の消炎挙動,加藤　真亮,SUBARU
+s65-3,4792,s65,3,直噴ガソリンエンジンの冷間および希釈希薄燃焼における予混合乱流火炎の消炎挙動,津田　雄史,SUBARU
+s65-3,4792,s65,3,直噴ガソリンエンジンの冷間および希釈希薄燃焼における予混合乱流火炎の消炎挙動,椎名　義朗,SUBARU
+s6-6,431,s6,6,車載型の代替計測手法を用いたディーゼル乗用車の排出ガス挙動の評価,川原田　光典,自動車技術総合機構
+s6-6,431,s6,6,車載型の代替計測手法を用いたディーゼル乗用車の排出ガス挙動の評価,鈴木　央一,自動車技術総合機構
+s66-1,4832,s66,1,Euro 7 OBM and solutions to on-board emissions assessment,Ian Short,None
+s66-1,4832,s66,1,Euro 7 OBM and solutions to on-board emissions assessment,Scott Savage,None
+s66-2,4841,s66,2,Analysis of Real Driving Emissions Measurements During Adverse Weather Conditions Using a Laser Spectroscopy Based Portable Emissions Measurement System,Jorge Eduardo Lamas,HORIBA
+s66-2,4841,s66,2,Analysis of Real Driving Emissions Measurements During Adverse Weather Conditions Using a Laser Spectroscopy Based Portable Emissions Measurement System,Kenji Hara,HORIBA
+s66-2,4841,s66,2,Analysis of Real Driving Emissions Measurements During Adverse Weather Conditions Using a Laser Spectroscopy Based Portable Emissions Measurement System,Yoshinori Otsuki,HORIBA
+s66-3,4850,s66,3,Integrated Development of Chassis and Powertrain Systems: Enhancing Vehicle Motion Control through Predictive Dynamics and Virtual Validation,Felix Matthies,IAV
+s66-3,4850,s66,3,Integrated Development of Chassis and Powertrain Systems: Enhancing Vehicle Motion Control through Predictive Dynamics and Virtual Validation,Marcus Perner,IAV
+s66-3,4850,s66,3,Integrated Development of Chassis and Powertrain Systems: Enhancing Vehicle Motion Control through Predictive Dynamics and Virtual Validation,Mark Wielitzka,IAV
+s66-3,4850,s66,3,Integrated Development of Chassis and Powertrain Systems: Enhancing Vehicle Motion Control through Predictive Dynamics and Virtual Validation,Wei Han,IAV
+s66-4,4859,s66,4,振動疲労におけるAE波の振動モードを利用した初期損傷検出技術,金城　利晴,エステック
+s66-4,4859,s66,4,振動疲労におけるAE波の振動モードを利用した初期損傷検出技術,佐藤　嘉實,エステック
+s66-4,4859,s66,4,振動疲労におけるAE波の振動モードを利用した初期損傷検出技術,前田　崇,エステック
+s66-4,4859,s66,4,振動疲労におけるAE波の振動モードを利用した初期損傷検出技術,池田　聡,エステック
+s66-5,4868,s66,5,車両のタイヤハウス内に設置可能な偏平型ダイナモメータを用いた車両台上試験への適用評価,安元　宏平,東洋電機製造
+s66-5,4868,s66,5,車両のタイヤハウス内に設置可能な偏平型ダイナモメータを用いた車両台上試験への適用評価,永徳　航一,東洋電機製造
+s66-5,4868,s66,5,車両のタイヤハウス内に設置可能な偏平型ダイナモメータを用いた車両台上試験への適用評価,近藤　謙太郎,東洋電機製造
+s66-5,4868,s66,5,車両のタイヤハウス内に設置可能な偏平型ダイナモメータを用いた車両台上試験への適用評価,寺田　賢二,東洋電機製造
+s66-5,4868,s66,5,車両のタイヤハウス内に設置可能な偏平型ダイナモメータを用いた車両台上試験への適用評価,小坂井　大輔,東洋電機製造
+s66-5,4868,s66,5,車両のタイヤハウス内に設置可能な偏平型ダイナモメータを用いた車両台上試験への適用評価,鷹崎　悠一,東洋電機製造
+s66-5,4868,s66,5,車両のタイヤハウス内に設置可能な偏平型ダイナモメータを用いた車両台上試験への適用評価,北条　善久,東洋電機製造
+s67-1,4908,s67,1,車室内空気質向上のための車室内微粒子の数値解析,伊藤　和樹,マツダ
+s67-1,4908,s67,1,車室内空気質向上のための車室内微粒子の数値解析,清水　圭吾,マツダ
+s67-1,4908,s67,1,車室内空気質向上のための車室内微粒子の数値解析,中村　優佑,マツダ
+s67-1,4908,s67,1,車室内空気質向上のための車室内微粒子の数値解析,土黒　聖斗,マツダ
+s67-1,4908,s67,1,車室内空気質向上のための車室内微粒子の数値解析,平原　美恵,マツダ
+s67-1,4908,s67,1,車室内空気質向上のための車室内微粒子の数値解析,桝井　茜,マツダ
+s67-1,4908,s67,1,車室内空気質向上のための車室内微粒子の数値解析,國府田　由紀,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,伊藤　和樹,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,河上　晃希,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,研井　暁,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,清水　圭吾,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,中村　優祐,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,土黒　聖斗,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,平原　美恵,マツダ
+s67-2,4917,s67,2,空調効率化と温熱快適に向けた人体各部位への対流熱伝達の検討,桝井　茜,マツダ
+s67-3,4926,s67,3,Thermal manikin for optimizing the cabin climatization control strategy,Daniel Linse (RWTH Aachen University - Chair of Thermodynamics of Mobile Energy Conversion Systems,tme
+s67-3,4926,s67,3,Thermal manikin for optimizing the cabin climatization control strategy,David Hemkemeyer,FEV Europe
+s67-3,4926,s67,3,Thermal manikin for optimizing the cabin climatization control strategy,Kai Franke,tme
+s67-3,4926,s67,3,Thermal manikin for optimizing the cabin climatization control strategy,Noriyuki Muramatsu,FEV Japan
+s67-3,4926,s67,3,Thermal manikin for optimizing the cabin climatization control strategy,Patrick Schutzeich,FEV Vehicle GmbH
+s67-3,4926,s67,3,Thermal manikin for optimizing the cabin climatization control strategy,Simon Schilling,FEV Europe
+s67-4,4935,s67,4,BEVにおける熱マネジメントシステムの1Dモデル開発,Matthew Blom,DENSO Automotive Systems Australia
+s67-4,4935,s67,4,BEVにおける熱マネジメントシステムの1Dモデル開発,安田　陽介,デンソー
+s67-4,4935,s67,4,BEVにおける熱マネジメントシステムの1Dモデル開発,垣田　健,デンソー
+s67-4,4935,s67,4,BEVにおける熱マネジメントシステムの1Dモデル開発,佐藤　裕介,デンソー
+s67-4,4935,s67,4,BEVにおける熱マネジメントシステムの1Dモデル開発,須藤　知宏,デンソー
+s68-1,4975,s68,1,Tread Depth Monitoring for Automotive Tires,Matthias Kreschmann,Continental Automotive Technologies GmbH
+s68-1,4975,s68,1,Tread Depth Monitoring for Automotive Tires,Nicolas Guinart,Continental SCR
+s68-1,4975,s68,1,Tread Depth Monitoring for Automotive Tires,Remi Gobin,Continental SCR
+s68-2,4984,s68,2,Towards a multi-performance real time capable tire model,Benjamin Rieff,Cosin scientific software AG
+s68-2,4984,s68,2,Towards a multi-performance real time capable tire model,Christian Ludwig,Cosin scientific software AG
+s68-3,4993,s68,3,タイヤスリップ特性における水膜厚さ・速度依存性を表現可能なタイヤモデルへの拡張,Carlo Lugaro,Siemens Industry Software and Servises
+s68-3,4993,s68,3,タイヤスリップ特性における水膜厚さ・速度依存性を表現可能なタイヤモデルへの拡張,Willem Versteden,Siemens Industry Software and Servises
+s68-3,4993,s68,3,タイヤスリップ特性における水膜厚さ・速度依存性を表現可能なタイヤモデルへの拡張,日向　俊行,シーメンス
+s68-4,5002,s68,4,機械学習を用いたタイヤのコーナリングフォースカーブ予測手法の構築,三上　裕大,住友ゴム工業
+s68-4,5002,s68,4,機械学習を用いたタイヤのコーナリングフォースカーブ予測手法の構築,鈴木　晴之,住友ゴム工業
+s68-5,5011,s68,5,タイヤ特性を考慮した電動パワーステアリングによる過渡ヨー応答の改善,横井　大亮,スズキ
+s68-5,5011,s68,5,タイヤ特性を考慮した電動パワーステアリングによる過渡ヨー応答の改善,関　泰典,スズキ
+s68-5,5011,s68,5,タイヤ特性を考慮した電動パワーステアリングによる過渡ヨー応答の改善,森元　大樹,スズキ
+s69-1,5051,s69,1,A Study on the Fail-Safe Technology of the Tire Built-in Sensor Using the Tire Deformation Model,HEEYOUNG JO,Illinois Institute of Technology
+s69-1,5051,s69,1,A Study on the Fail-Safe Technology of the Tire Built-in Sensor Using the Tire Deformation Model,KYUWON CHOI,Illinois Institute of Technology
+s69-1,5051,s69,1,A Study on the Fail-Safe Technology of the Tire Built-in Sensor Using the Tire Deformation Model,SUNJE KIM,Chungnam National University
+s69-2,5060,s69,2,Development of Tire and Vehicle Performance Prediction Model using Machine Learning,JinSil Kyeong,Hyundai Motor
+s69-2,5060,s69,2,Development of Tire and Vehicle Performance Prediction Model using Machine Learning,Yeonsang Yoo,Hyundai Motor
+s69-2,5060,s69,2,Development of Tire and Vehicle Performance Prediction Model using Machine Learning,Yongdae Kim,Hyundai Motor
+s69-3,5069,s69,3,3次元デジタル画像相関法を用いたタイヤ試験における振動解析,遠越　光輝,構造計画研究所
+s69-3,5069,s69,3,3次元デジタル画像相関法を用いたタイヤ試験における振動解析,加藤　由幹,高知工科大学
+s69-3,5069,s69,3,3次元デジタル画像相関法を用いたタイヤ試験における振動解析,小田　吉帆,小野測器
+s69-3,5069,s69,3,3次元デジタル画像相関法を用いたタイヤ試験における振動解析,大髙　政祥,小野測器
+s69-3,5069,s69,3,3次元デジタル画像相関法を用いたタイヤ試験における振動解析,綿引　壮真,構造計画研究所
+s69-4,5078,s69,4,前方路面におけるタイヤ・路面間の摩擦特性推定システム構築に関する研究<br>-前方路面の摩擦特性推定システムに向けたセンサ選定とアルゴリズム構築-,金子　哲也,大阪産業大学
+s69-4,5078,s69,4,前方路面におけるタイヤ・路面間の摩擦特性推定システム構築に関する研究<br>-前方路面の摩擦特性推定システムに向けたセンサ選定とアルゴリズム構築-,栗谷川　幸代,日本大学
+s69-4,5078,s69,4,前方路面におけるタイヤ・路面間の摩擦特性推定システム構築に関する研究<br>-前方路面の摩擦特性推定システムに向けたセンサ選定とアルゴリズム構築-,景山　一郎,日本大学
+s69-4,5078,s69,4,前方路面におけるタイヤ・路面間の摩擦特性推定システム構築に関する研究<br>-前方路面の摩擦特性推定システムに向けたセンサ選定とアルゴリズム構築-,原口　哲之理,日本大学
+s69-4,5078,s69,4,前方路面におけるタイヤ・路面間の摩擦特性推定システム構築に関する研究<br>-前方路面の摩擦特性推定システムに向けたセンサ選定とアルゴリズム構築-,西尾　実,アブソリュート株式会社
+s69-4,5078,s69,4,前方路面におけるタイヤ・路面間の摩擦特性推定システム構築に関する研究<br>-前方路面の摩擦特性推定システムに向けたセンサ選定とアルゴリズム構築-,渡辺　淳士,日本大学
+s69-5,5087,s69,5,路面摩擦計測システム構築に向けた新たな取り組み,金子　哲也,大阪産業大学
+s69-5,5087,s69,5,路面摩擦計測システム構築に向けた新たな取り組み,栗谷川　幸代,日本大学
+s69-5,5087,s69,5,路面摩擦計測システム構築に向けた新たな取り組み,景山　一郎,先進路面摩擦データベース研究組合
+s69-5,5087,s69,5,路面摩擦計測システム構築に向けた新たな取り組み,原口　哲之理,日本大学
+s69-5,5087,s69,5,路面摩擦計測システム構築に向けた新たな取り組み,西尾　実（アブソリュート,株
+s69-5,5087,s69,5,路面摩擦計測システム構築に向けた新たな取り組み,渡辺　淳士,日本大学
+s69-6,5096,s69,6,タイヤホイールの変形を利用した車直進走行時の路面接地荷重の測定,横井　大亮,スズキ
+s69-6,5096,s69,6,タイヤホイールの変形を利用した車直進走行時の路面接地荷重の測定,関野　直規,スズキ
+s69-6,5096,s69,6,タイヤホイールの変形を利用した車直進走行時の路面接地荷重の測定,小西　健太,スズキ
+s69-6,5096,s69,6,タイヤホイールの変形を利用した車直進走行時の路面接地荷重の測定,森元　大樹,スズキ
+s69-6,5096,s69,6,タイヤホイールの変形を利用した車直進走行時の路面接地荷重の測定,樋口　理宏,金沢大学
+s69-6,5096,s69,6,タイヤホイールの変形を利用した車直進走行時の路面接地荷重の測定,立矢　宏,金沢大学
+s69-6,5096,s69,6,タイヤホイールの変形を利用した車直進走行時の路面接地荷重の測定,澁谷　輝,金沢大学
+s70-1,5136,s70,1,持続可能な自動車社会の展望<br>-対応の方向性と課題-,前田　義男,早稲田大学 次世代自動車研究機構
+s70-2,5145,s70,2,End-of-Life Automotive Battery Value Chain: Opportunities for Critical Materials Supply Chain Resilience,Hadi Moztarzadeh,Advanced Propulsion Centre UK
+s70-3,5154,s70,3,自動車破砕残渣のマテリアルリサイクル技術の開発,井沢　省吾,名古屋大学
+s70-3,5154,s70,3,自動車破砕残渣のマテリアルリサイクル技術の開発,吉村　彰記,名古屋大学
+s70-3,5154,s70,3,自動車破砕残渣のマテリアルリサイクル技術の開発,漆山　雄太,名古屋大学
+s7-1,461,s7,1,ポスト噴射に由来する窒素酸化物の還元メカニズム,柴田　元,北海道大学 大学院工学研究科
+s7-1,461,s7,1,ポスト噴射に由来する窒素酸化物の還元メカニズム,小川　英之,北海道大学 大学院工学研究科
+s7-1,461,s7,1,ポスト噴射に由来する窒素酸化物の還元メカニズム,渡邉　雪斗,ヤンマーホールディングス
+s7-1,461,s7,1,ポスト噴射に由来する窒素酸化物の還元メカニズム,平岩　洋二,北海道大学大学院
+s71-1,5194,s71,1,Revolutionizing Battery Management: AI-Powered Digital Twin for Predictive Maintenance and Enhanced Performance,Gerhard Schagerl,AVL List
+s71-1,5194,s71,1,Revolutionizing Battery Management: AI-Powered Digital Twin for Predictive Maintenance and Enhanced Performance,Nikolaus Keuth,AVL List
+s71-2,5203,s71,2,4輪インホイールモータのトルク制御に基づくスリップ率推定手法の開発,安島　俊幸,日立製作所
+s71-2,5203,s71,2,4輪インホイールモータのトルク制御に基づくスリップ率推定手法の開発,山崎　勝,日立製作所
+s71-2,5203,s71,2,4輪インホイールモータのトルク制御に基づくスリップ率推定手法の開発,初瀬　渉,日立製作所
+s71-3,5212,s71,3,High fidelity IPMSM model used for sensor-less algorithm comparative study,Marek Lazor,Ricardo PLC
+s71-3,5212,s71,3,High fidelity IPMSM model used for sensor-less algorithm comparative study,Petr Kuchar,Ricardo PLC
+s71-3,5212,s71,3,High fidelity IPMSM model used for sensor-less algorithm comparative study,Xiang Wang,Ricardo PLC
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,鵜飼　洋平,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,郡司　宙輝,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,志岐　一輝,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,成元　椋祐,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,前田　定治,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,倉地　忍,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,村田　直也,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,長倉　朱里,本田技研工業
+s71-4,5221,s71,4,ドライバーの感性とシンクロする次世代e: HEV制御技術の開発,齋藤　雅利,本田技研工業
+s71-5,5230,s71,5,Changes in dQ/dV depending on battery abnormalities,Hyunjun Jang,Hyundai Motor
+s71-5,5230,s71,5,Changes in dQ/dV depending on battery abnormalities,Hyunjun Jo,Hyundai Motor
+s71-5,5230,s71,5,Changes in dQ/dV depending on battery abnormalities,Sijoong Kim,Hyundai Motor
+s71-5,5230,s71,5,Changes in dQ/dV depending on battery abnormalities,Taekyu Kang,Hyundai Motor
+s7-2,470,s7,2,機械学習を活用したディーゼルエンジン吸気系におけるガス温度の推定,池戸　隆人,豊田中央研究所
+s7-2,470,s7,2,機械学習を活用したディーゼルエンジン吸気系におけるガス温度の推定,脇坂　佳史,豊田中央研究所
+s72-1,5270,s72,1,Future E-Truck Innovation: Next generation e-Powertrain concept for maximum flexibility and cost scaling.,Christoph Danzer,IAV
+s72-1,5270,s72,1,Future E-Truck Innovation: Next generation e-Powertrain concept for maximum flexibility and cost scaling.,Hubertus Christian Ulmer,IAV
+s72-1,5270,s72,1,Future E-Truck Innovation: Next generation e-Powertrain concept for maximum flexibility and cost scaling.,Rico Resch,IAV
+s72-1,5270,s72,1,Future E-Truck Innovation: Next generation e-Powertrain concept for maximum flexibility and cost scaling.,Volker Ambrosius,IAV
+s72-2,5279,s72,2,1D車両システムモデルを活用したハイブリッド車両の最適な熱及びパワーマネージメント制御の検討,佐藤　圭峰,マツダ
+s72-2,5279,s72,2,1D車両システムモデルを活用したハイブリッド車両の最適な熱及びパワーマネージメント制御の検討,紙屋　雄史,早稲田大学
+s72-2,5279,s72,2,1D車両システムモデルを活用したハイブリッド車両の最適な熱及びパワーマネージメント制御の検討,波頭　佑哉,早稲田大学
+s72-2,5279,s72,2,1D車両システムモデルを活用したハイブリッド車両の最適な熱及びパワーマネージメント制御の検討,楊　イ翔,早稲田大学
+s72-2,5279,s72,2,1D車両システムモデルを活用したハイブリッド車両の最適な熱及びパワーマネージメント制御の検討,廣田　壽男,早稲田大学
+s72-3,5288,s72,3,重量EVにおける一充電走行距離の算出手法の検討<br>-試験時間短縮および回生制動特性の考慮-,奥井　伸宜,自動車技術総合機構
+s72-3,5288,s72,3,重量EVにおける一充電走行距離の算出手法の検討<br>-試験時間短縮および回生制動特性の考慮-,吉川　真司,自動車技術総合機構
+s72-4,5297,s72,4,xEV の性能評価に用いる4WDシャシダイナモメータ評価手法の検討（第2報）<br>--4WDシャシダイナモメータ性能要件の電費影響を考慮した評価パラメータの検討--,井上　勇,小野測器
+s72-4,5297,s72,4,xEV の性能評価に用いる4WDシャシダイナモメータ評価手法の検討（第2報）<br>--4WDシャシダイナモメータ性能要件の電費影響を考慮した評価パラメータの検討--,古田　智信,明電舎
+s72-4,5297,s72,4,xEV の性能評価に用いる4WDシャシダイナモメータ評価手法の検討（第2報）<br>--4WDシャシダイナモメータ性能要件の電費影響を考慮した評価パラメータの検討--,小川　恭広,堀場製作所
+s72-4,5297,s72,4,xEV の性能評価に用いる4WDシャシダイナモメータ評価手法の検討（第2報）<br>--4WDシャシダイナモメータ性能要件の電費影響を考慮した評価パラメータの検討--,中手　紀昭,日本自動車輸送技術協会
+s72-4,5297,s72,4,xEV の性能評価に用いる4WDシャシダイナモメータ評価手法の検討（第2報）<br>--4WDシャシダイナモメータ性能要件の電費影響を考慮した評価パラメータの検討--,鈴木　央一,自動車技術総合機構
+s72-5,5306,s72,5,Driving Efficiency and Innovation in BEVs<br>-Next-Generation Electronics-,Ayman Ayad,Schaeffler AG
+s72-5,5306,s72,5,Driving Efficiency and Innovation in BEVs<br>-Next-Generation Electronics-,Philip Brockerhoff,Schaeffler AG
+s72-5,5306,s72,5,Driving Efficiency and Innovation in BEVs<br>-Next-Generation Electronics-,Takuya Mimori,Schaeffler Japan Co. Ltd
+s7-3,479,s7,3,Proof of advanced emission control systems and thermal strategies for future NRMM regulations,Bernhard Raser,AVL List
+s7-3,479,s7,3,Proof of advanced emission control systems and thermal strategies for future NRMM regulations,Dirk Bosteels,AECC
+s7-3,479,s7,3,Proof of advanced emission control systems and thermal strategies for future NRMM regulations,Hannes Noll,AVL List
+s7-3,479,s7,3,Proof of advanced emission control systems and thermal strategies for future NRMM regulations,Joachim Demuynck,AECC
+s73-1,5346,s73,1,潜熱蓄熱技術を用いたEV用蓄電池保温に関する研究,大橋　達之,エフ・シー・シー
+s73-1,5346,s73,1,潜熱蓄熱技術を用いたEV用蓄電池保温に関する研究,中村　友一,北海道大学
+s73-1,5346,s73,1,潜熱蓄熱技術を用いたEV用蓄電池保温に関する研究,能村　貴宏,北海道大学
+s73-1,5346,s73,1,潜熱蓄熱技術を用いたEV用蓄電池保温に関する研究,飯島　春幸,エフ・シー・シー
+s73-2,5355,s73,2,Development of Battery Data Generation Technology <br />Using Time Series Wasserstein GAN based on Deep Learning.,Hyunjun Jang,Hyundai Motor
+s73-2,5355,s73,2,Development of Battery Data Generation Technology <br />Using Time Series Wasserstein GAN based on Deep Learning.,Taekyu Kang,Hyundai Motor
+s73-2,5355,s73,2,Development of Battery Data Generation Technology <br />Using Time Series Wasserstein GAN based on Deep Learning.,WOOSUNG KIM,Hyundai Motor
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,伊藤　淳貴,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,永松　敏樹,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,加藤　直也,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,光田　徹治,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,紺野　由希,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,山口　浩司,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,石原　光浩,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,大杉　拓也,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,大島　圭市,デンソー
+s73-3,5364,s73,3,走行中給電による省エネ，省資源社会への貢献,谷　恵亮,デンソー
+s73-4,5373,s73,4,Early fault detection in lithium-ion batteries using machine learning,Ethelbert Ezemobi,FEV Europe
+s73-4,5373,s73,4,Early fault detection in lithium-ion batteries using machine learning,Lennart Bauer,FEV Europe
+s73-4,5373,s73,4,Early fault detection in lithium-ion batteries using machine learning,Maximilian Kloock,FEV Europe
+s73-4,5373,s73,4,Early fault detection in lithium-ion batteries using machine learning,Seyedmehdi Hosseininasab,FEV Europe
+s7-4,488,s7,4,尿素エマルジョン燃料噴霧による混合気形成の光学的解析,小田　大介,東北学院大学
+s7-4,488,s7,4,尿素エマルジョン燃料噴霧による混合気形成の光学的解析,城戸　章宏,東北学院大学
+s7-4,488,s7,4,尿素エマルジョン燃料噴霧による混合気形成の光学的解析,竹田　涼介,東北学院大学
+s74-1,5413,s74,1,自動車技術会車外騒音部門委員会の活動概要,山崎　徹,神奈川大学
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,横山　栄,小林理学研究所
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,横島　潤紀,神奈川県環境科学センター/神奈川大学
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,山崎　徹,神奈川大学
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,小林　知尋,小林理学研究所
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,森長　誠,大同大学
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,土肥　哲也,小林理学研究所
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,牧野　康一,小林理学研究所
+s74-2,5422,s74,2,低周波数成分を含む自動車単体騒音に対する主観評価,籔内　和真,神奈川大学大学院
+s74-3,5431,s74,3,道路交通騒音による中途覚醒の客観的評価<br>-ウェアラブルデバイスを用いた試み-,横島　潤紀,神奈川県環境科学センター／神奈川大学
+s74-3,5431,s74,3,道路交通騒音による中途覚醒の客観的評価<br>-ウェアラブルデバイスを用いた試み-,山崎　徹,神奈川大学
+s74-3,5431,s74,3,道路交通騒音による中途覚醒の客観的評価<br>-ウェアラブルデバイスを用いた試み-,森長　誠,大同大学
+s74-3,5431,s74,3,道路交通騒音による中途覚醒の客観的評価<br>-ウェアラブルデバイスを用いた試み-,梅崎　良樹,社会システム
+s74-4,5440,s74,4,生成AI技術を活用した交通騒音データ生成に関する検討<br>-潜在空間のパラメータ操作による交通騒音生成の可能性-,松永　立樹,沼津高専専攻科
+s74-4,5440,s74,4,生成AI技術を活用した交通騒音データ生成に関する検討<br>-潜在空間のパラメータ操作による交通騒音生成の可能性-,鄭　萬溶,沼津高専
+s74-5,5449,s74,5,道路交通騒音予測モデル“ASJ RTN-Model2023”の概要,岡田　恭明,名城大理工
+s74-5,5449,s74,5,道路交通騒音予測モデル“ASJ RTN-Model2023”の概要,坂本　慎一,東大生研
+s74-5,5449,s74,5,道路交通騒音予測モデル“ASJ RTN-Model2023”の概要,山内　勝也,九州大芸工
+s7-5,497,s7,5,副室式ディーゼルエンジン車を用いたシャシダイナモメータ試験による尿素エマルジョン燃料の性能評価,小田　大介,東北学院大学
+s7-5,497,s7,5,副室式ディーゼルエンジン車を用いたシャシダイナモメータ試験による尿素エマルジョン燃料の性能評価,城戸　章宏,東北学院大学
+s7-5,497,s7,5,副室式ディーゼルエンジン車を用いたシャシダイナモメータ試験による尿素エマルジョン燃料の性能評価,竹田　涼介,東北学院大学
+s75-1,5479,s75,1,Application of the Momentum Algorithm for Active Noise Control<br>-Fast Convergence for the HVAC Compressor Noise in an Autonomous Bus-,Doyeon Kim,Inha University Department of Mechanical Engineering
+s75-1,5479,s75,1,Application of the Momentum Algorithm for Active Noise Control<br>-Fast Convergence for the HVAC Compressor Noise in an Autonomous Bus-,Junseok Choi,Inha University Department of Mechanical Engineering
+s75-1,5479,s75,1,Application of the Momentum Algorithm for Active Noise Control<br>-Fast Convergence for the HVAC Compressor Noise in an Autonomous Bus-,Sang-Kwon Lee,Inha University Department of Mechanical Engineering
+s75-1,5479,s75,1,Application of the Momentum Algorithm for Active Noise Control<br>-Fast Convergence for the HVAC Compressor Noise in an Autonomous Bus-,Seongyeol Kim,Inha University Department of Mechanical Engineering
+s75-2,5488,s75,2,eNVH Analysis of a PM Motor with Uneven Magnetization and Rotor Eccentricity,Mario Felice,virsolTech Engineering Consulting LLC
+s75-2,5488,s75,2,eNVH Analysis of a PM Motor with Uneven Magnetization and Rotor Eccentricity,Rabah Hadjit,ESI
+s75-2,5488,s75,2,eNVH Analysis of a PM Motor with Uneven Magnetization and Rotor Eccentricity,Sumeet Singh,EM Works
+s75-3,5497,s75,3,ハブナットクランプ式車両拘束装置が車両に与える振動の影響（第2報）,河関　年成,明電舎
+s75-3,5497,s75,3,ハブナットクランプ式車両拘束装置が車両に与える振動の影響（第2報）,古澤　政生,F-MAコンサルティング
+s75-3,5497,s75,3,ハブナットクランプ式車両拘束装置が車両に与える振動の影響（第2報）,高橋　利道,明電舎
+s76-1,5537,s76,1,アクティブな内傾機構を備えたパーソナルモビリティビークル(PMV)の制動を伴う障害物回避性能の考察,金子　哲也,大阪産業大学
+s76-1,5537,s76,1,アクティブな内傾機構を備えたパーソナルモビリティビークル(PMV)の制動を伴う障害物回避性能の考察,原口　哲之理,名古屋大学/日本大学
+s76-2,5546,s76,2,日本語タイトル：<br>内傾機構を備えたパーソナルモビリティビークル(PMV)の制動を伴う障害物回避性能のシミュレーション解析,金子　哲也,大阪産業業大学
+s76-2,5546,s76,2,日本語タイトル：<br>内傾機構を備えたパーソナルモビリティビークル(PMV)の制動を伴う障害物回避性能のシミュレーション解析,景山　一郎,日本大学
+s76-2,5546,s76,2,日本語タイトル：<br>内傾機構を備えたパーソナルモビリティビークル(PMV)の制動を伴う障害物回避性能のシミュレーション解析,原口　哲之理,名古屋大学
+s76-3,5555,s76,3,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析,吉野　貴彦,久留米工業大学
+s76-3,5555,s76,3,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析,原岡　怜也,久留米工業大学
+s76-3,5555,s76,3,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析,片山　硬,久留米工業大学
+s76-3,5555,s76,3,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析,明用　将典,久留米工業大学
+s76-4,5564,s76,4,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析（第2報）<br>-柔軟性を表す指標の応用例-,吉野　貴彦,久留米工業大学
+s76-4,5564,s76,4,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析（第2報）<br>-柔軟性を表す指標の応用例-,原岡　怜也,久留米工業大学
+s76-4,5564,s76,4,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析（第2報）<br>-柔軟性を表す指標の応用例-,片山　硬,久留米工業大学
+s76-4,5564,s76,4,二輪車の力学的要素がフレームの柔軟性に及ぼす影響の解析（第2報）<br>-柔軟性を表す指標の応用例-,明用　将典,久留米工業大学
+s77-1,5604,s77,1,全天球画像による自動二輪車の位置計測における適切なカメラ配置の検討,平澤　順治,茨城工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,高見　昭康,松江工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,山根　周介,松江工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,小吹　健志,松江工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,泉　大樹,松江工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,藤岡　美博,松江工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,福島　志斗,松江工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,片山　優,松江工業高等専門学校
+s77-2,5613,s77,2,自動二輪車走行時におけるライダーの姿勢・視線・操作と車両運動の同期解析,友定　将和,松江工業高等専門学校
+s77-3,5622,s77,3,走行中の運動センシングデータを時間スケールを含んだシンボル列へ変換する手法の提案<br>-バイクの歌を聴く-,曽根　卓朗,静岡大学
+s77-3,5622,s77,3,走行中の運動センシングデータを時間スケールを含んだシンボル列へ変換する手法の提案<br>-バイクの歌を聴く-,木谷　友哉,静岡大学
+s77-3,5622,s77,3,走行中の運動センシングデータを時間スケールを含んだシンボル列へ変換する手法の提案<br>-バイクの歌を聴く-,矢田　陽太郎,静岡大学
+s78-1,5662,s78,1,Development of Sub System Sled-Based Lateral Pole Impact Test,Alba Marquez,Applus+ IDIADA
+s78-1,5662,s78,1,Development of Sub System Sled-Based Lateral Pole Impact Test,Alessandro Gravina,Applus+ IDIADA
+s78-1,5662,s78,1,Development of Sub System Sled-Based Lateral Pole Impact Test,Carles Vidal,Applus+ IDIADA
+s78-1,5662,s78,1,Development of Sub System Sled-Based Lateral Pole Impact Test,Genis Mensa,Applus+ IDIADA
+s78-1,5662,s78,1,Development of Sub System Sled-Based Lateral Pole Impact Test,Gustavo Maturana,Applus+ IDIADA
+s78-1,5662,s78,1,Development of Sub System Sled-Based Lateral Pole Impact Test,Jordi Vinas,Applus+ IDIADA
+s78-1,5662,s78,1,Development of Sub System Sled-Based Lateral Pole Impact Test,Victor Garcia,Applus+ IDIADA
+s78-2,5671,s78,2,A Comprehensive Approach to Hydrogen Vehicle Crash Testing Challenges,Carles Vidal Aguado,Applus+ IDIADA
+s78-2,5671,s78,2,A Comprehensive Approach to Hydrogen Vehicle Crash Testing Challenges,Genis Mensa Vendrell,Applus+ IDIADA
+s78-2,5671,s78,2,A Comprehensive Approach to Hydrogen Vehicle Crash Testing Challenges,Miguel Angel Gallego Ruiz,Applus+ IDIADA
+s78-2,5671,s78,2,A Comprehensive Approach to Hydrogen Vehicle Crash Testing Challenges,Victor Garcia Santamaria,Applus+ IDIADA
+s78-3,5680,s78,3,Raising the bar for heavy quadricycles safety in urban mobility<br>-Structure and occupant protection assessment of a L7-e vehicle through Euro NCAP tailored crash test protocols-,Carles Vidal Aguado,Applus+ IDIADA
+s78-3,5680,s78,3,Raising the bar for heavy quadricycles safety in urban mobility<br>-Structure and occupant protection assessment of a L7-e vehicle through Euro NCAP tailored crash test protocols-,EMILIA Romero Tienda,Applus+ IDIADA
+s78-3,5680,s78,3,Raising the bar for heavy quadricycles safety in urban mobility<br>-Structure and occupant protection assessment of a L7-e vehicle through Euro NCAP tailored crash test protocols-,Genis Mensa Vendrell,Applus+ IDIADA
+s78-3,5680,s78,3,Raising the bar for heavy quadricycles safety in urban mobility<br>-Structure and occupant protection assessment of a L7-e vehicle through Euro NCAP tailored crash test protocols-,Jordi Salvat Pamies,Applus+ IDIADA
+s78-3,5680,s78,3,Raising the bar for heavy quadricycles safety in urban mobility<br>-Structure and occupant protection assessment of a L7-e vehicle through Euro NCAP tailored crash test protocols-,Victor Garcia Santamaria,Applus+ IDIADA
+s78-4,5689,s78,4,Evaluation of ATD and Human Body Model Responses in Rear Impact Scenarios,Pablo Lozano,IDIADA Spain
+s78-4,5689,s78,4,Evaluation of ATD and Human Body Model Responses in Rear Impact Scenarios,Sergio Crespo,IDIADA Spain
+s78-4,5689,s78,4,Evaluation of ATD and Human Body Model Responses in Rear Impact Scenarios,Simona Roka,IDIADA Spain
+s78-4,5689,s78,4,Evaluation of ATD and Human Body Model Responses in Rear Impact Scenarios,XuFeng Li,IDIADA China
+s78-5,5698,s78,5,前突時のシート位置による乗員下肢傷害の研究,永野　翔悟,トヨタ自動車
+s78-5,5698,s78,5,前突時のシート位置による乗員下肢傷害の研究,今井　裕明,トヨタ自動車
+s78-5,5698,s78,5,前突時のシート位置による乗員下肢傷害の研究,根岸　俊充,トヨタ自動車
+s78-5,5698,s78,5,前突時のシート位置による乗員下肢傷害の研究,糟谷　勇太,トヨタ自動車
+s78-5,5698,s78,5,前突時のシート位置による乗員下肢傷害の研究,中根　裕司,トヨタ自動車
+s78-5,5698,s78,5,前突時のシート位置による乗員下肢傷害の研究,林　重希,トヨタ自動車
+s78-6,5707,s78,6,THUMSを用いた歩行者衝突における筋活性の影響調査,宮崎　浩,トヨタ自動車
+s78-6,5707,s78,6,THUMSを用いた歩行者衝突における筋活性の影響調査,宮﨑　拓真,トヨタ自動車
+s78-6,5707,s78,6,THUMSを用いた歩行者衝突における筋活性の影響調査,高比良　与志樹,トヨタ自動車
+s78-6,5707,s78,6,THUMSを用いた歩行者衝突における筋活性の影響調査,今井　裕明,トヨタ自動車
+s78-6,5707,s78,6,THUMSを用いた歩行者衝突における筋活性の影響調査,中根　裕司,トヨタ自動車
+s78-6,5707,s78,6,THUMSを用いた歩行者衝突における筋活性の影響調査,飯塚　洋二朗,トヨタ自動車
+s78-6,5707,s78,6,THUMSを用いた歩行者衝突における筋活性の影響調査,林　重希,トヨタ自動車
+s79-1,5747,s79,1,平均体型女性バーチャル人体モデルの開発,松田　貴男,トヨタ自動車
+s79-1,5747,s79,1,平均体型女性バーチャル人体モデルの開発,藤田　騎行,トヨタ自動車
+s79-1,5747,s79,1,平均体型女性バーチャル人体モデルの開発,北川　裕一,トヨタ自動車
+s79-2,5756,s79,2,単胎妊婦乗員モデル開発および当該モデルを用いた衝突時の胎盤剥離傷害予測,一杉　正仁,滋賀医科
+s79-2,5756,s79,2,単胎妊婦乗員モデル開発および当該モデルを用いた衝突時の胎盤剥離傷害予測,泉山　朋大,マツダ
+s79-2,5756,s79,2,単胎妊婦乗員モデル開発および当該モデルを用いた衝突時の胎盤剥離傷害予測,朝日　龍介,マツダ
+s79-2,5756,s79,2,単胎妊婦乗員モデル開発および当該モデルを用いた衝突時の胎盤剥離傷害予測,辻　温乃,マツダ
+s79-2,5756,s79,2,単胎妊婦乗員モデル開発および当該モデルを用いた衝突時の胎盤剥離傷害予測,立岡　弓子,滋賀医科
+s79-3,5765,s79,3,車椅子乗員の安全確保に向けた拘束装置の提案,一杉　正仁,滋賀医科大学
+s79-3,5765,s79,3,車椅子乗員の安全確保に向けた拘束装置の提案,桑原　歩夢,滋賀医科大学
+s79-4,5774,s79,4,ファーサイド側突事故における胸腹部の傷害の影響因子と傷害低減の検討,井田　等,豊田合成
+s79-4,5774,s79,4,ファーサイド側突事故における胸腹部の傷害の影響因子と傷害低減の検討,一杉　正仁,滋賀医科大学
+s79-4,5774,s79,4,ファーサイド側突事故における胸腹部の傷害の影響因子と傷害低減の検討,青木　雅司,豊田合成
+s79-4,5774,s79,4,ファーサイド側突事故における胸腹部の傷害の影響因子と傷害低減の検討,浅岡　道久,豊田合成
+s79-4,5774,s79,4,ファーサイド側突事故における胸腹部の傷害の影響因子と傷害低減の検討,楠原　由人,豊田合成
+s79-5,5783,s79,5,人体有限要素モデルを用いた電動キックボード事故時の傷害メカニズムの検討,伊藤　大輔,関西大学
+s79-5,5783,s79,5,人体有限要素モデルを用いた電動キックボード事故時の傷害メカニズムの検討,藤島　舜,関西大学
+s80-1,5823,s80,1,自動車の安全基準に関する国際・国内動向,松坂　真史,国土交通省
+s80-2,5832,s80,2,ミクロ調査におけるイベントデータレコーダ(EDR)等によるペダル誤操作事故の実態及び傾向に関する検討,岩田　剛和,交通事故総合分析センター
+s80-2,5832,s80,2,ミクロ調査におけるイベントデータレコーダ(EDR)等によるペダル誤操作事故の実態及び傾向に関する検討,松村　英樹,自動車技術総合機構
+s80-2,5832,s80,2,ミクロ調査におけるイベントデータレコーダ(EDR)等によるペダル誤操作事故の実態及び傾向に関する検討,杉山　幹,交通事故総合分析センター
+s80-3,5841,s80,3,Advancing Automated Driving Systems development and safety evaluation with the Automated Mobility Partnership,Alex Hatchett,Global Center for Automotive Performance Simulation
+s80-3,5841,s80,3,Advancing Automated Driving Systems development and safety evaluation with the Automated Mobility Partnership,Gibran Ali,Virginia Tech Transportation Institute
+s80-3,5841,s80,3,Advancing Automated Driving Systems development and safety evaluation with the Automated Mobility Partnership,Jacobo Antona-Makoshi,Virginia Tech Transportation Institute
+s80-3,5841,s80,3,Advancing Automated Driving Systems development and safety evaluation with the Automated Mobility Partnership,Kaye Sullivan,Virginia Tech Transportation Institute
+s80-3,5841,s80,3,Advancing Automated Driving Systems development and safety evaluation with the Automated Mobility Partnership,Kevin Kefauver,Virginia Tech Transportation Institute
+s80-3,5841,s80,3,Advancing Automated Driving Systems development and safety evaluation with the Automated Mobility Partnership,Vicki Williams,Virginia Tech Transportation Institute
+s80-4,5850,s80,4,Construction of Traffic Accident Risk Assessment Method for Road Alignment Using Digital Road Map,Hiroshi Kuniyuki,Suwa University of Science
+s80-4,5850,s80,4,Construction of Traffic Accident Risk Assessment Method for Road Alignment Using Digital Road Map,Katsuma Ando,Suwa University of Science
+s80-4,5850,s80,4,Construction of Traffic Accident Risk Assessment Method for Road Alignment Using Digital Road Map,Ryoma Ohtani,Suwa University of Science
+s80-4,5850,s80,4,Construction of Traffic Accident Risk Assessment Method for Road Alignment Using Digital Road Map,Ryoya Hara,Suwa University of Science
+s80-5,5859,s80,5,Analysis of Causes for Single Motorcycle Accidents in Hilly and Mountainous Areas Using Motorcycle Driving Simulator,Hiroshi Kuniyuki,Suwa University of Science
+s80-5,5859,s80,5,Analysis of Causes for Single Motorcycle Accidents in Hilly and Mountainous Areas Using Motorcycle Driving Simulator,Taisei Kitagawa,Suwa University of Science
+s80-5,5859,s80,5,Analysis of Causes for Single Motorcycle Accidents in Hilly and Mountainous Areas Using Motorcycle Driving Simulator,Yusuke Numao,Suwa University of Science
+s80-5,5859,s80,5,Analysis of Causes for Single Motorcycle Accidents in Hilly and Mountainous Areas Using Motorcycle Driving Simulator,Yuta Katayama,Suwa University of Science
+s8-1,537,s8,1,冠水路走行時のアンダーフロア部品破損予測のためのCAE手法開発,宮崎　純,日産自動車
+s8-1,537,s8,1,冠水路走行時のアンダーフロア部品破損予測のためのCAE手法開発,赤坂　啓,日産自動車
+s8-1,537,s8,1,冠水路走行時のアンダーフロア部品破損予測のためのCAE手法開発,黛　英伯,日産自動車
+s8-1,537,s8,1,冠水路走行時のアンダーフロア部品破損予測のためのCAE手法開発,中里　公亮,日産自動車
+s81-1,5889,s81,1,高密度実装電子部品の製造品質を担保するためのロバスト設計の検討と考察,古川　智之,トヨタ自動車
+s81-1,5889,s81,1,高密度実装電子部品の製造品質を担保するためのロバスト設計の検討と考察,柴田　靖文,トヨタ自動車
+s81-1,5889,s81,1,高密度実装電子部品の製造品質を担保するためのロバスト設計の検討と考察,西森　久雄,トヨタ自動車
+s81-1,5889,s81,1,高密度実装電子部品の製造品質を担保するためのロバスト設計の検討と考察,折中　ミイユ,トヨタ自動車
+s81-1,5889,s81,1,高密度実装電子部品の製造品質を担保するためのロバスト設計の検討と考察,武藤　潤,トヨタ自動車
+s81-2,5898,s81,2,重回帰モデルによるエンジンの物理量センサー値の予測,小林　謙太,マツダ
+s81-2,5898,s81,2,重回帰モデルによるエンジンの物理量センサー値の予測,森実　健一,マツダ
+s81-2,5898,s81,2,重回帰モデルによるエンジンの物理量センサー値の予測,矢野　佑樹,マツダ
+s81-2,5898,s81,2,重回帰モデルによるエンジンの物理量センサー値の予測,柚木　伸夫,マツダ
+s81-2,5898,s81,2,重回帰モデルによるエンジンの物理量センサー値の予測,和田　幸史朗,マツダ
+s81-3,5907,s81,3,ステアバイワイヤEPS用ストロークセンサのロバスト性向上検討,池田　幸雄,プロテリアル
+s81-3,5907,s81,3,ステアバイワイヤEPS用ストロークセンサのロバスト性向上検討,白川　洋平,プロテリアル
+s81-3,5907,s81,3,ステアバイワイヤEPS用ストロークセンサのロバスト性向上検討,柳澤　宜昭,プロテリアル
+s81-4,5916,s81,4,電装部品における実車ノイズ評価予測技術について,芹澤　幸宏,株式会社 Sohwa &amp; Sophia Technologies
+s81-5,5925,s81,5,自動運転用センサ評価に向けた動的気象環境を再現する人工気象室の開発とその評価法（第3報）,榎　浩之,エスペック
+s81-5,5925,s81,5,自動運転用センサ評価に向けた動的気象環境を再現する人工気象室の開発とその評価法（第3報）,赤池　聡士,エスペック
+s81-5,5925,s81,5,自動運転用センサ評価に向けた動的気象環境を再現する人工気象室の開発とその評価法（第3報）,嶋　寿泰,エスペック
+s81-5,5925,s81,5,自動運転用センサ評価に向けた動的気象環境を再現する人工気象室の開発とその評価法（第3報）,齋藤　結莉,エスペック
+s81-6,5934,s81,6,How AI shapes smooth vehicle user experience with Small Language Models - today,Alexander Kugler,FEV.io
+s81-6,5934,s81,6,How AI shapes smooth vehicle user experience with Small Language Models - today,Dr. Dirk Macke,FEV.io
+s81-6,5934,s81,6,How AI shapes smooth vehicle user experience with Small Language Models - today,Dr. Johannes Richenhagen,FEV.io
+s81-6,5934,s81,6,How AI shapes smooth vehicle user experience with Small Language Models - today,Jorg Kottig,FEV.io
+s81-6,5934,s81,6,How AI shapes smooth vehicle user experience with Small Language Models - today,Thomas Hulshorst,FEV.io
+s81-6,5934,s81,6,How AI shapes smooth vehicle user experience with Small Language Models - today,Tobias Schafer,FEV.io
+s81-7,5943,s81,7,AI-based low pressure fuel pump pressure sensor prediction model by Super TML,JUNYOUNG SHIN,Hyundai Motor
+s81-7,5943,s81,7,AI-based low pressure fuel pump pressure sensor prediction model by Super TML,SOOIN LEE,Hyundai Motor
+s81-7,5943,s81,7,AI-based low pressure fuel pump pressure sensor prediction model by Super TML,TACKOON KIM,Hyundai Motor
+s8-2,546,s8,2,Investigation of the Flow Separation from the DrivAer Notchback Rear Window with DDES and LES,Jonas Sebald,Audi
+s8-2,546,s8,2,Investigation of the Flow Separation from the DrivAer Notchback Rear Window with DDES and LES,Luca Bauer,Technical University of Munich
+s8-2,546,s8,2,Investigation of the Flow Separation from the DrivAer Notchback Rear Window with DDES and LES,Philipp Schlichter,Technical University of Munich
+s8-2,546,s8,2,Investigation of the Flow Separation from the DrivAer Notchback Rear Window with DDES and LES,Thomas Indinger,Technical University of Munich
+s82-1,5973,s82,1,Study on Prediction of Roof Rack Performance using Data Learning Finite Elements Analysis Technique,Gyuho Shim,SECO ECOPLASTIC
+s82-1,5973,s82,1,Study on Prediction of Roof Rack Performance using Data Learning Finite Elements Analysis Technique,Jongheon Lee,SECO ECOPLASTIC
+s82-1,5973,s82,1,Study on Prediction of Roof Rack Performance using Data Learning Finite Elements Analysis Technique,Teawon Kim,SECO ECOPLASTIC
+s82-2,5982,s82,2,Manufacturing Process Technology for LiDAR Covers with Self-Healing,Gyeomson Seong,SECO ECOPLASTIC
+s82-2,5982,s82,2,Manufacturing Process Technology for LiDAR Covers with Self-Healing,Teawon Kim,SECO ECOPLASTIC
+s82-2,5982,s82,2,Manufacturing Process Technology for LiDAR Covers with Self-Healing,Wanho Son,SECO ECOPLASTIC
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,CHULWAN PARK,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,HYEONGWON PARK,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,JIHYUN LEE,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,KYEONGJUN BAEK,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,KYUNGHWAN OH,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,MINGYUN CHUNG,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,SOOHWAN KIM,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,TAEGEUN KIM,Hyundai Motor
+s82-3,5991,s82,3,Study on Plastic Materials for FCEV Thermal Management System Components : Comparative Analysis of PA and PP,WOOKIL JANG,Hyundai Motor
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,花輪　和人,SUBARU
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,丸山　真一,群馬大学
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,岩瀬　勉,SUBARU
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,香西　俊彦,SUBARU
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,佐藤　利春,日本発条
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,山口　誉夫,群馬大学
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,神尾　ちひろ,群馬大学
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,朝倉　励,群馬大学
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,茂川　創,日本発条
+s82-4,6000,s82,4,非線形性をもつ自動車シート用ウレタンフォームの動的粘弾性測定,林　達郎,日本発条
+s8-3,555,s8,3,Numerical Investigation of Water Flow in Narrow Gaps of Vehicle Interior Components,Dirk Baeder,Audi
+s8-3,555,s8,3,Numerical Investigation of Water Flow in Narrow Gaps of Vehicle Interior Components,Evelyn Sabella Rugerri,Technical University of Munich
+s8-3,555,s8,3,Numerical Investigation of Water Flow in Narrow Gaps of Vehicle Interior Components,Thomas Indinger,Technical University of Munich
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,安田　周平,マツダ
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,幸　淳史,ダイキョーニシカワ
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,山田　裕紀,マツダ
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,重津　雅彦,広島大学
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,重田　裕人,ダイキョーニシカワ
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,小川　淳一,マツダ
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,石原　裕介,岐阜大学
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,大越　雅之,岐阜大学
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,中村　晴彦,ダイキョーニシカワ
+s83-1,6030,s83,1,耐火構造の違いが繊維強化樹脂複合材料の燃焼性に及ぼす影響,仲井　朝美,岐阜大学
+s83-2,6039,s83,2,繊維配向制御によるCFRTPの強度向上（製品形状の繊維配向への影響）,岩澤　健太,茨城県産業技術イノベーションセンター
+s83-2,6039,s83,2,繊維配向制御によるCFRTPの強度向上（製品形状の繊維配向への影響）,西野　創一郎,茨城大学大学院
+s83-2,6039,s83,2,繊維配向制御によるCFRTPの強度向上（製品形状の繊維配向への影響）,早乙女　秀丸,茨城県産業技術イノベーションセンター
+s83-2,6039,s83,2,繊維配向制御によるCFRTPの強度向上（製品形状の繊維配向への影響）,濱田　陸奥樹,茨城大学大学院
+s83-3,6048,s83,3,繊維強化樹脂の異方性物性に関する機械学習による材料データの拡充,竹内　正和,セラニーズ
+s83-4,6057,s83,4,機械学習を用いた樹脂部品の最適板厚設計手法の開発,岸　浩史,ダイハツ工業
+s83-4,6057,s83,4,機械学習を用いた樹脂部品の最適板厚設計手法の開発,浅山　寛,ダイハツ工業
+s83-4,6057,s83,4,機械学習を用いた樹脂部品の最適板厚設計手法の開発,馬場　和義,ダイハツ工業
+s8-4,564,s8,4,ドラムブレーキにおけるBPEのCFDシミュレーション,伊藤　泰亮,日清紡ブレーキ株式会社
+s8-4,564,s8,4,ドラムブレーキにおけるBPEのCFDシミュレーション,山口　慶之,日清紡ブレーキ株式会社
+s8-4,564,s8,4,ドラムブレーキにおけるBPEのCFDシミュレーション,棚町　脩平,日清紡ブレーキ株式会社
+s8-4,564,s8,4,ドラムブレーキにおけるBPEのCFDシミュレーション,内山　勝宏,日清紡ブレーキ株式会社
+s84-1,6087,s84,1,A Study of Haptic Simulator for Virtual Door Open &amp; Close Feeling Test,Jaehoon Chung,Hyundai Motor
+s84-1,6087,s84,1,A Study of Haptic Simulator for Virtual Door Open &amp; Close Feeling Test,Jisung Kim,KAIST
+s84-1,6087,s84,1,A Study of Haptic Simulator for Virtual Door Open &amp; Close Feeling Test,Kiwook Kyung,KAIST
+s84-2,6096,s84,2,Customized interior lamp control<br />by detecting and determining the condition of passengers,SUNG HO PARK,Hyundai Motor
+s84-3,6105,s84,3,New Euro NCAP Protocol for General Vehicle Controls: Redefining Safety Standards for Driver Interaction Through Vehicle Design,James D. Jackson,Applus IDIADA
+s84-4,6114,s84,4,Assessing Driver Engagement in a Driving Simulator,Cristina Periago Linares,Applus+ IDIADA
+s84-4,6114,s84,4,Assessing Driver Engagement in a Driving Simulator,Elena Castro Gonzalez,Applus+ IDIADA
+s84-4,6114,s84,4,Assessing Driver Engagement in a Driving Simulator,Francesco Deiana,Applus+ IDIADA
+s84-4,6114,s84,4,Assessing Driver Engagement in a Driving Simulator,James Jackson,Applus+ IDIADA
+s84-5,6123,s84,5,A Study on Optimal Energy use for operating moving parts in vehicle,Jaeyoon Ryoo,Hyundai Motor
+s84-5,6123,s84,5,A Study on Optimal Energy use for operating moving parts in vehicle,Kyungsup Chun,Hyundai Motor
+s84-5,6123,s84,5,A Study on Optimal Energy use for operating moving parts in vehicle,MINHYUNG BYUN,Hyundai Motor
+s84-5,6123,s84,5,A Study on Optimal Energy use for operating moving parts in vehicle,Sanghyun Lee,Hyundai Motor
+s84-5,6123,s84,5,A Study on Optimal Energy use for operating moving parts in vehicle,Seokjin Park,Hyundai Motor
+s8-5,573,s8,5,Numerical Implementation of a Leak Testing Method to be applied to High Voltage Batteries,Mathieu Mulmann,Audi
+s8-5,573,s8,5,Numerical Implementation of a Leak Testing Method to be applied to High Voltage Batteries,Matthew Sleight,TUM
+s8-5,573,s8,5,Numerical Implementation of a Leak Testing Method to be applied to High Voltage Batteries,Stefan Adami,TUM
+s8-5,573,s8,5,Numerical Implementation of a Leak Testing Method to be applied to High Voltage Batteries,Thomas Indinger,TUM
+s85-1,6163,s85,1,マルチエージェント交通シミュレーションと交通安全性評価－現状と今後の課題,田島　淳,三咲デザイン
+s85-1,6163,s85,1,マルチエージェント交通シミュレーションと交通安全性評価－現状と今後の課題,鈴木　桂輔,香川大学
+s85-2,6172,s85,2,感情状態およびドライバ特性が二輪車ライダのリスクテイク行動に与える影響,Joohyeong Lee,本田技研
+s85-2,6172,s85,2,感情状態およびドライバ特性が二輪車ライダのリスクテイク行動に与える影響,Kultida Payappanon,Chulalongkorn University
+s85-2,6172,s85,2,感情状態およびドライバ特性が二輪車ライダのリスクテイク行動に与える影響,Nuksit Noomwongs,Chulalongkorn University
+s85-2,6172,s85,2,感情状態およびドライバ特性が二輪車ライダのリスクテイク行動に与える影響,Sunhapos Chantranuwathana,Chulalongkorn University
+s85-2,6172,s85,2,感情状態およびドライバ特性が二輪車ライダのリスクテイク行動に与える影響,西山　直輝,香川大学
+s85-2,6172,s85,2,感情状態およびドライバ特性が二輪車ライダのリスクテイク行動に与える影響,味村　嘉崇,本田技研
+s85-2,6172,s85,2,感情状態およびドライバ特性が二輪車ライダのリスクテイク行動に与える影響,鈴木　桂輔,香川大学
+s85-3,6181,s85,3,歩行者エージェントモデルの構築に向けたMR歩行者シミュレータの開発とシミュレータ実験データベース構築の提案,小田　蛍太,三咲デザイン
+s85-3,6181,s85,3,歩行者エージェントモデルの構築に向けたMR歩行者シミュレータの開発とシミュレータ実験データベース構築の提案,田島　淳,三咲デザイン
+s85-3,6181,s85,3,歩行者エージェントモデルの構築に向けたMR歩行者シミュレータの開発とシミュレータ実験データベース構築の提案,鈴木　桂輔,香川大学
+s85-4,6190,s85,4,マルチエージェント交通シミュレーションと複数台DS連携による高速道路合流に対する支援方策の有効性検証,吉岡　透,マツダ株式会社，香川大学
+s85-4,6190,s85,4,マルチエージェント交通シミュレーションと複数台DS連携による高速道路合流に対する支援方策の有効性検証,田島　淳,三咲デザイン合同会社
+s85-4,6190,s85,4,マルチエージェント交通シミュレーションと複数台DS連携による高速道路合流に対する支援方策の有効性検証,鈴木　桂輔,香川大学
+s85-4,6190,s85,4,マルチエージェント交通シミュレーションと複数台DS連携による高速道路合流に対する支援方策の有効性検証,鈴木　宏典,東洋大学
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,河野　寛,ペンストン
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,吉岡　透,香川大学
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,宮本　航希,香川大学
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,新酒　秀樹,ペンストン
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,泉口　拓哉,ペンストン
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,米良　賢人,ペンストン
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,鈴木　桂輔,香川大学
+s85-5,6199,s85,5,安心感の高い視認支援デバイスの設計方法<br>-マルチエージェントシミュレーションRe:simの活用-,髙木　誠之,ペンストン
+s85-6,6208,s85,6,電動キックボードのメタ認知運転教育の提案と効果検証,吉川　凜太郎,香川大学
+s85-6,6208,s85,6,電動キックボードのメタ認知運転教育の提案と効果検証,馬詰　健輔,あいおいニッセイ同和損害保険株式会社
+s85-6,6208,s85,6,電動キックボードのメタ認知運転教育の提案と効果検証,鈴木　桂輔,香川大学
+s8-6,582,s8,6,CFDを用いたワイパー作動時のウォッシャ液流れ予測手法,Gabriel Pichon,ダッソーシステムズ株式会社
+s8-6,582,s8,6,CFDを用いたワイパー作動時のウォッシャ液流れ予測手法,安岡　志朗,トヨタ自動車
+s8-6,582,s8,6,CFDを用いたワイパー作動時のウォッシャ液流れ予測手法,伊藤　祐太,トヨタ自動車
+s8-6,582,s8,6,CFDを用いたワイパー作動時のウォッシャ液流れ予測手法,山田　悟,ダッソーシステムズ株式会社
+s8-6,582,s8,6,CFDを用いたワイパー作動時のウォッシャ液流れ予測手法,水谷　有沙,トヨタ自動車
+s8-6,582,s8,6,CFDを用いたワイパー作動時のウォッシャ液流れ予測手法,中村　竣,トヨタ自動車
+s86-1,6248,s86,1,マルチエージェント交通流シミュレーションと自動運転車を接続した仮想評価環境と高度化技法の研究,遠藤　駿,日本自動車研究所
+s86-1,6248,s86,1,マルチエージェント交通流シミュレーションと自動運転車を接続した仮想評価環境と高度化技法の研究,奥野　唯,OS企画
+s86-1,6248,s86,1,マルチエージェント交通流シミュレーションと自動運転車を接続した仮想評価環境と高度化技法の研究,山崎　邦夫,日本自動車研究所
+s86-1,6248,s86,1,マルチエージェント交通流シミュレーションと自動運転車を接続した仮想評価環境と高度化技法の研究,菅沼　直樹,金沢大学
+s86-1,6248,s86,1,マルチエージェント交通流シミュレーションと自動運転車を接続した仮想評価環境と高度化技法の研究,田島　淳,三咲デザイン
+s86-1,6248,s86,1,マルチエージェント交通流シミュレーションと自動運転車を接続した仮想評価環境と高度化技法の研究,内田　信行,日本自動車研究所
+s86-1,6248,s86,1,マルチエージェント交通流シミュレーションと自動運転車を接続した仮想評価環境と高度化技法の研究,北島　創,日本自動車研究所
+s86-2,6257,s86,2,論題：　マルチエージェント交通シミュレーションにおける交通参加者エージェントの統<br>一的な経路計画アルゴリズムと実データからのパラメータ推定,田島　淳,三咲デザイン
+s86-2,6257,s86,2,論題：　マルチエージェント交通シミュレーションにおける交通参加者エージェントの統<br>一的な経路計画アルゴリズムと実データからのパラメータ推定,鈴木　宏典,東洋大学
+s86-3,6266,s86,3,ドライブレコーダ映像とマルチエージェント交通シミュレーションとの連携技術の実現に向けて<br>-デジタル都市モデルを活用した3D位置再構成技術の開発-,荒川　俊也,日本工業大学
+s86-3,6266,s86,3,ドライブレコーダ映像とマルチエージェント交通シミュレーションとの連携技術の実現に向けて<br>-デジタル都市モデルを活用した3D位置再構成技術の開発-,丹羽　洋典,合同会社nitro
+s86-3,6266,s86,3,ドライブレコーダ映像とマルチエージェント交通シミュレーションとの連携技術の実現に向けて<br>-デジタル都市モデルを活用した3D位置再構成技術の開発-,田島　淳,三咲デザイン合同会社
+s86-4,6275,s86,4,マルチエージェント交通シミュレーションにより生成される交通流の下での同一被験者による長期間にわたるシミュレータ走行データの取得と分析,田島　淳,瀬戸内シミュレータ
+s86-4,6275,s86,4,マルチエージェント交通シミュレーションにより生成される交通流の下での同一被験者による長期間にわたるシミュレータ走行データの取得と分析,木村　年晶,京都橘大学
+s86-4,6275,s86,4,マルチエージェント交通シミュレーションにより生成される交通流の下での同一被験者による長期間にわたるシミュレータ走行データの取得と分析,鈴木　宏典,東洋大学
+s86-5,6284,s86,5,災害避難時における「車両乗り捨て」をもたらす要因分析,荒川　俊也,日本工業大学
+s86-5,6284,s86,5,災害避難時における「車両乗り捨て」をもたらす要因分析,青山　航典,前：日本工業大学
+s86-5,6284,s86,5,災害避難時における「車両乗り捨て」をもたらす要因分析,増渕　遥斗,日本工業大学
+s86-6,6293,s86,6,マルチエージェント交通シミュレーションを用いた，メーカーの自動運転事故の法的リスク管理,友近　直寛,もみのき・友近法律事務所
+s9-1,622,s9,1,Research on Aerodynamic Performance Enhancement of an Automobile Through Utilization of Cooling Ventilation,Feiyi Chen,Hiroshima University
+s9-1,622,s9,1,Research on Aerodynamic Performance Enhancement of an Automobile Through Utilization of Cooling Ventilation,Hidemi Mutsuda,Hiroshima University
+s9-1,622,s9,1,Research on Aerodynamic Performance Enhancement of an Automobile Through Utilization of Cooling Ventilation,Keigo Shimizu,Mazda
+s9-1,622,s9,1,Research on Aerodynamic Performance Enhancement of an Automobile Through Utilization of Cooling Ventilation,Takenori Hiraoka,Hiroshima University
+s9-1,622,s9,1,Research on Aerodynamic Performance Enhancement of an Automobile Through Utilization of Cooling Ventilation,Takuji Nakashima,Hiroshima University
+s9-1,622,s9,1,Research on Aerodynamic Performance Enhancement of an Automobile Through Utilization of Cooling Ventilation,Yusuke Nakamura,Mazda
+s9-2,631,s9,2,トンネル入口緩衝工に設けられた開口部と車両周りの流れの関係,加藤　直人,宇都宮大学大学院
+s9-2,631,s9,2,トンネル入口緩衝工に設けられた開口部と車両周りの流れの関係,吉田　圭佑,株式会社トヨタ ガズーレーシング ディベロップメント
+s9-2,631,s9,2,トンネル入口緩衝工に設けられた開口部と車両周りの流れの関係,大川　萌里,宇都宮大学大学院
+s9-2,631,s9,2,トンネル入口緩衝工に設けられた開口部と車両周りの流れの関係,長谷川　裕晃,宇都宮大学大学院
+s9-3,640,s9,3,グラフ構造化分析を用いた自動車の空気抵抗に寄与する流れ場の同定,今川　翔平,広島大学
+s9-3,640,s9,3,グラフ構造化分析を用いた自動車の空気抵抗に寄与する流れ場の同定,瀬尾　晃平,マツダ
+s9-3,640,s9,3,グラフ構造化分析を用いた自動車の空気抵抗に寄与する流れ場の同定,清水　圭吾,マツダ
+s9-3,640,s9,3,グラフ構造化分析を用いた自動車の空気抵抗に寄与する流れ場の同定,中村　優佑,マツダ
+s9-3,640,s9,3,グラフ構造化分析を用いた自動車の空気抵抗に寄与する流れ場の同定,中島　卓司,広島大学
+s9-3,640,s9,3,グラフ構造化分析を用いた自動車の空気抵抗に寄与する流れ場の同定,平岡　武宜,マツダ
+s9-3,640,s9,3,グラフ構造化分析を用いた自動車の空気抵抗に寄与する流れ場の同定,目良　貢,マツダ
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,若松　純一,日産自動車
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,上脇　崇弘,日産自動車
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,池田　隼,日産自動車
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,中里　公亮,日産自動車
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,坪倉　誠,神戸大学/理化学研究所
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,田島　厚志,神戸大学
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,平田　匠,日産自動車
+s9-4,649,s9,4,自然風の変動を再現した数値解析による変調する空力騒音の低減メカニズム検討,李　崇綱,理化学研究所
+s9-5,658,s9,5,風切り音性能開発を目的とした，Aピラー周りの剥離点予測に必要なCFD空間解像度の検討,安孫子　和弥,オートテクニックジャパン
+s9-5,658,s9,5,風切り音性能開発を目的とした，Aピラー周りの剥離点予測に必要なCFD空間解像度の検討,寺川　毅,ホンダテクノフォート
+s9-5,658,s9,5,風切り音性能開発を目的とした，Aピラー周りの剥離点予測に必要なCFD空間解像度の検討,張　嘉義,パーソルクロステクノロジー
+s9-5,658,s9,5,風切り音性能開発を目的とした，Aピラー周りの剥離点予測に必要なCFD空間解像度の検討,渡会　昌之,本田技研工業
+s9-5,658,s9,5,風切り音性能開発を目的とした，Aピラー周りの剥離点予測に必要なCFD空間解像度の検討,樋渡　一晃,本田技研工業
+s9-5,658,s9,5,風切り音性能開発を目的とした，Aピラー周りの剥離点予測に必要なCFD空間解像度の検討,米満　竜太,本田技研工業
